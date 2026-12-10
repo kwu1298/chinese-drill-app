@@ -1,0 +1,359 @@
+{
+ "date": "2026-12-10-3",
+ "kind": "chengyu",
+ "title_py": "sài wēng shī mǎ",
+ "title_hz": "塞翁失马",
+ "tale": {
+  "hz": "塞翁失马",
+  "py": "sài wēng shī mǎ",
+  "en": "A loss can turn out to be a blessing (塞翁失马，焉知非福).",
+  "literal": "the old man at the frontier loses his horse"
+ },
+ "new": [
+  {
+   "hz": "塞翁失马",
+   "py": "sài wēng shī mǎ",
+   "en": "A loss can turn out to be a blessing (塞翁失马，焉知非福).",
+   "literal": "the old man at the frontier loses his horse"
+  },
+  {
+   "hz": "掉下",
+   "py": "diào xià",
+   "en": "fall down"
+  },
+  {
+   "hz": "腿病了",
+   "py": "tuǐ bìng le",
+   "en": "have an injured leg"
+  },
+  {
+   "hz": "当兵",
+   "py": "dāng bīng",
+   "en": "become a soldier"
+  },
+  {
+   "hz": "死了",
+   "py": "sǐ le",
+   "en": "die"
+  }
+ ],
+ "sentences": [
+  {
+   "hz": "边上有一个老人，他有马。",
+   "py": "Biān shàng yǒu yí ge lǎorén tā yǒu mǎ",
+   "en": "There was an old man at the frontier who had a horse",
+   "audio": "e6ce228f7ad1.mp3",
+   "words": [
+    {
+     "hz": "边上",
+     "py": "biān shàng"
+    },
+    {
+     "hz": "有",
+     "py": "yǒu"
+    },
+    {
+     "hz": "一个",
+     "py": "yí ge"
+    },
+    {
+     "hz": "老人",
+     "py": "lǎorén"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "有",
+     "py": "yǒu"
+    },
+    {
+     "hz": "马",
+     "py": "mǎ"
+    }
+   ]
+  },
+  {
+   "hz": "一天，马没了，很多人来问他，他说，这事好不好不能说。",
+   "py": "Yì tiān mǎ méi le hěn duō rén lái wèn tā tā shuō zhè shì hǎo bù hǎo bù néng shuō",
+   "en": "One day the horse was gone. Many people came to ask him, and he said, It is hard to say whether this is good or bad",
+   "audio": "d18866ee3528.mp3",
+   "words": [
+    {
+     "hz": "一天",
+     "py": "yì tiān"
+    },
+    {
+     "hz": "马",
+     "py": "mǎ"
+    },
+    {
+     "hz": "没了",
+     "py": "méi le"
+    },
+    {
+     "hz": "很多人",
+     "py": "hěn duō rén"
+    },
+    {
+     "hz": "来",
+     "py": "lái"
+    },
+    {
+     "hz": "问",
+     "py": "wèn"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "这事",
+     "py": "zhè shì"
+    },
+    {
+     "hz": "好不好",
+     "py": "hǎo bù hǎo"
+    },
+    {
+     "hz": "不能",
+     "py": "bù néng"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    }
+   ]
+  },
+  {
+   "hz": "后来，马回来了，跟来好马，他说，这事好不好不能说。",
+   "py": "Hòulái mǎ huí lái le gēn lái hǎo mǎ tā shuō zhè shì hǎo bù hǎo bù néng shuō",
+   "en": "Later the horse returned with a fine horse, and he said, It is hard to say whether this is good or bad",
+   "audio": "1a76272fa58e.mp3",
+   "words": [
+    {
+     "hz": "后来",
+     "py": "hòulái"
+    },
+    {
+     "hz": "马",
+     "py": "mǎ"
+    },
+    {
+     "hz": "回来了",
+     "py": "huí lái le"
+    },
+    {
+     "hz": "跟来",
+     "py": "gēn lái"
+    },
+    {
+     "hz": "好马",
+     "py": "hǎo mǎ"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "这事",
+     "py": "zhè shì"
+    },
+    {
+     "hz": "好不好",
+     "py": "hǎo bù hǎo"
+    },
+    {
+     "hz": "不能",
+     "py": "bù néng"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    }
+   ]
+  },
+  {
+   "hz": "儿子爱坐在马上，后来从马上掉下，腿病了，老人说，这事好不好不能说。",
+   "py": "Érzi ài zuò zài mǎ shàng hòulái cóng mǎ shàng diào xià tuǐ bìng le lǎorén shuō zhè shì hǎo bù hǎo bù néng shuō",
+   "en": "The son loved riding the horse. Later he fell from it and hurt his leg. The old man said, It is hard to say whether this is good or bad",
+   "audio": "351c4e6c2548.mp3",
+   "words": [
+    {
+     "hz": "儿子",
+     "py": "érzi"
+    },
+    {
+     "hz": "爱",
+     "py": "ài"
+    },
+    {
+     "hz": "坐在",
+     "py": "zuò zài"
+    },
+    {
+     "hz": "马上",
+     "py": "mǎ shàng"
+    },
+    {
+     "hz": "后来",
+     "py": "hòulái"
+    },
+    {
+     "hz": "从",
+     "py": "cóng"
+    },
+    {
+     "hz": "马上",
+     "py": "mǎ shàng"
+    },
+    {
+     "hz": "掉下",
+     "py": "diào xià"
+    },
+    {
+     "hz": "腿病了",
+     "py": "tuǐ bìng le"
+    },
+    {
+     "hz": "老人",
+     "py": "lǎorén"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "这事",
+     "py": "zhè shì"
+    },
+    {
+     "hz": "好不好",
+     "py": "hǎo bù hǎo"
+    },
+    {
+     "hz": "不能",
+     "py": "bù néng"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    }
+   ]
+  },
+  {
+   "hz": "国有事，很多人去当兵，后来多人死了，儿子腿不好，没去。",
+   "py": "Guó yǒu shì hěn duō rén qù dāng bīng hòulái duō rén sǐ le érzi tuǐ bù hǎo méi qù",
+   "en": "When trouble came to the country many people became soldiers and later died, but the son did not go because his leg was bad",
+   "audio": "04891a65c931.mp3",
+   "words": [
+    {
+     "hz": "国",
+     "py": "guó"
+    },
+    {
+     "hz": "有事",
+     "py": "yǒu shì"
+    },
+    {
+     "hz": "很多人",
+     "py": "hěn duō rén"
+    },
+    {
+     "hz": "去",
+     "py": "qù"
+    },
+    {
+     "hz": "当兵",
+     "py": "dāng bīng"
+    },
+    {
+     "hz": "后来",
+     "py": "hòulái"
+    },
+    {
+     "hz": "多人",
+     "py": "duō rén"
+    },
+    {
+     "hz": "死了",
+     "py": "sǐ le"
+    },
+    {
+     "hz": "儿子",
+     "py": "érzi"
+    },
+    {
+     "hz": "腿不好",
+     "py": "tuǐ bù hǎo"
+    },
+    {
+     "hz": "没去",
+     "py": "méi qù"
+    }
+   ]
+  },
+  {
+   "hz": "这就是塞翁失马。",
+   "py": "Zhè jiù shì sài wēng shī mǎ",
+   "en": "This is the story of 塞翁失马",
+   "audio": "23d21ce51910.mp3",
+   "words": [
+    {
+     "hz": "这就是",
+     "py": "zhè jiù shì"
+    },
+    {
+     "hz": "塞翁失马",
+     "py": "sài wēng shī mǎ"
+    }
+   ]
+  },
+  {
+   "hz": "今天，塞翁失马是说，失去会有好事。",
+   "py": "Jīn tiān sài wēng shī mǎ shì shuō shī qù huì yǒu hǎo shì",
+   "en": "Today 塞翁失马 means that a loss can turn out to be a blessing",
+   "audio": "4df1e41744ea.mp3",
+   "words": [
+    {
+     "hz": "今天",
+     "py": "jīn tiān"
+    },
+    {
+     "hz": "塞翁失马",
+     "py": "sài wēng shī mǎ"
+    },
+    {
+     "hz": "是说",
+     "py": "shì shuō"
+    },
+    {
+     "hz": "失去",
+     "py": "shī qù"
+    },
+    {
+     "hz": "会",
+     "py": "huì"
+    },
+    {
+     "hz": "有",
+     "py": "yǒu"
+    },
+    {
+     "hz": "好事",
+     "py": "hǎo shì"
+    }
+   ],
+   "moral": true
+  }
+ ]
+}

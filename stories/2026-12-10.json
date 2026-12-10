@@ -1,0 +1,245 @@
+{
+ "date": "2026-12-10",
+ "kind": "scene",
+ "title_py": "míng zǎo qī diǎn",
+ "title_hz": "明早七点",
+ "chapter": "b3-12",
+ "sentences": [
+  {
+   "hz": "太阳在西边，妈妈问我怎么这么早就睡？",
+   "py": "Tài yáng zài xī biān, mā ma wèn wǒ zěn me zhè me zǎo jiù shuì?",
+   "en": "The sun is in the west, and Mom asks why I am going to bed so early.",
+   "audio": "2c6030652ac4.mp3",
+   "words": [
+    {
+     "hz": "太阳",
+     "py": "tài yáng"
+    },
+    {
+     "hz": "在",
+     "py": "zài"
+    },
+    {
+     "hz": "西边",
+     "py": "xī biān"
+    },
+    {
+     "hz": "妈妈",
+     "py": "mā ma"
+    },
+    {
+     "hz": "问",
+     "py": "wèn"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "怎么",
+     "py": "zěn me"
+    },
+    {
+     "hz": "这么",
+     "py": "zhè me"
+    },
+    {
+     "hz": "早",
+     "py": "zǎo"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "睡",
+     "py": "shuì"
+    }
+   ]
+  },
+  {
+   "hz": "我说经理生气了，说明早八点不到公司，就不能来。",
+   "py": "Wǒ shuō jīng lǐ shēng qì le, shuō míng zǎo bā diǎn bú dào gōng sī, jiù bù néng lái.",
+   "en": "I say the manager got angry and said that if I am not at the company by eight tomorrow morning, I cannot come.",
+   "audio": "fe0721e21abc.mp3",
+   "words": [
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "经理",
+     "py": "jīng lǐ"
+    },
+    {
+     "hz": "生气",
+     "py": "shēng qì"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "明早",
+     "py": "míng zǎo"
+    },
+    {
+     "hz": "八点",
+     "py": "bā diǎn"
+    },
+    {
+     "hz": "不到",
+     "py": "bú dào"
+    },
+    {
+     "hz": "公司",
+     "py": "gōng sī"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "不能",
+     "py": "bù néng"
+    },
+    {
+     "hz": "来",
+     "py": "lái"
+    }
+   ]
+  },
+  {
+   "hz": "衣服在包里，饭和水在包里，妈妈叫我自己先睡。",
+   "py": "Yī fu zài bāo lǐ, fàn hé shuǐ zài bāo lǐ, mā ma jiào wǒ zì jǐ xiān shuì.",
+   "en": "The clothes, food, and water are in the bag, and Mom tells me to sleep first by myself.",
+   "audio": "05be960e56c9.mp3",
+   "words": [
+    {
+     "hz": "衣服",
+     "py": "yī fu"
+    },
+    {
+     "hz": "在",
+     "py": "zài"
+    },
+    {
+     "hz": "包里",
+     "py": "bāo lǐ"
+    },
+    {
+     "hz": "饭",
+     "py": "fàn"
+    },
+    {
+     "hz": "和",
+     "py": "hé"
+    },
+    {
+     "hz": "水",
+     "py": "shuǐ"
+    },
+    {
+     "hz": "在",
+     "py": "zài"
+    },
+    {
+     "hz": "包里",
+     "py": "bāo lǐ"
+    },
+    {
+     "hz": "妈妈",
+     "py": "mā ma"
+    },
+    {
+     "hz": "叫",
+     "py": "jiào"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "自己",
+     "py": "zì jǐ"
+    },
+    {
+     "hz": "先",
+     "py": "xiān"
+    },
+    {
+     "hz": "睡",
+     "py": "shuì"
+    }
+   ]
+  },
+  {
+   "hz": "我七点就坐出租车去公司，司机说早上好，我说早上好。",
+   "py": "Wǒ qī diǎn jiù zuò chū zū chē qù gōng sī, sī jī shuō zǎo shàng hǎo, wǒ shuō zǎo shàng hǎo.",
+   "en": "At seven I take a taxi to the company, and the driver says good morning; I say good morning too.",
+   "audio": "2c0cfd235ff0.mp3",
+   "words": [
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "七点",
+     "py": "qī diǎn"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "坐",
+     "py": "zuò"
+    },
+    {
+     "hz": "出租车",
+     "py": "chū zū chē"
+    },
+    {
+     "hz": "去",
+     "py": "qù"
+    },
+    {
+     "hz": "公司",
+     "py": "gōng sī"
+    },
+    {
+     "hz": "司机",
+     "py": "sī jī"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "早上好",
+     "py": "zǎo shàng hǎo"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "早上好",
+     "py": "zǎo shàng hǎo"
+    }
+   ]
+  }
+ ]
+}

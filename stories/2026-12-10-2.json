@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-10-2",
+ "kind": "parable",
+ "title_py": "shǒu zhū dài tù",
+ "title_hz": "守株待兔",
+ "tale": {
+  "hz": "守株待兔",
+  "py": "shǒu zhū dài tù",
+  "en": "Waiting for luck to repeat itself instead of working for it.",
+  "literal": "guard a tree stump, waiting for rabbits"
+ },
+ "new": [
+  {
+   "hz": "守株待兔",
+   "py": "shǒu zhū dài tù",
+   "en": "Waiting for luck to repeat itself instead of working for it.",
+   "literal": "guard a tree stump, waiting for rabbits"
+  },
+  {
+   "hz": "宋国",
+   "py": "Sòng guó",
+   "en": "the state of Song"
+  },
+  {
+   "hz": "田中",
+   "py": "tián zhōng",
+   "en": "in the field"
+  },
+  {
+   "hz": "撞株",
+   "py": "zhuàng zhū",
+   "en": "hit a stump"
+  },
+  {
+   "hz": "死了",
+   "py": "sǐ le",
+   "en": "died"
+  },
+  {
+   "hz": "草",
+   "py": "cǎo",
+   "en": "grass"
+  },
+  {
+   "hz": "笑",
+   "py": "xiào",
+   "en": "laugh"
+  }
+ ],
+ "sentences": [
+  {
+   "hz": "宋国有一人，天天在田中作事。",
+   "py": "Sòng guó yǒu yī rén, tiān tiān zài tián zhōng zuò shì.",
+   "en": "In Song there was a man who worked in the fields every day.",
+   "audio": "f63388457862.mp3",
+   "words": [
+    {
+     "hz": "宋国",
+     "py": "Sòng guó"
+    },
+    {
+     "hz": "有",
+     "py": "yǒu"
+    },
+    {
+     "hz": "一人",
+     "py": "yī rén"
+    },
+    {
+     "hz": "天天",
+     "py": "tiān tiān"
+    },
+    {
+     "hz": "在",
+     "py": "zài"
+    },
+    {
+     "hz": "田中",
+     "py": "tián zhōng"
+    },
+    {
+     "hz": "作事",
+     "py": "zuò shì"
+    }
+   ]
+  },
+  {
+   "hz": "一天，一兔从田边来，撞株死了。",
+   "py": "Yì tiān, yī tù cóng tián biān lái, zhuàng zhū sǐ le.",
+   "en": "One day, a rabbit came from the edge of the field, hit a stump, and died.",
+   "audio": "b32faa068d11.mp3",
+   "words": [
+    {
+     "hz": "一天",
+     "py": "yì tiān"
+    },
+    {
+     "hz": "一兔",
+     "py": "yī tù"
+    },
+    {
+     "hz": "从",
+     "py": "cóng"
+    },
+    {
+     "hz": "田边",
+     "py": "tián biān"
+    },
+    {
+     "hz": "来",
+     "py": "lái"
+    },
+    {
+     "hz": "撞株",
+     "py": "zhuàng zhū"
+    },
+    {
+     "hz": "死了",
+     "py": "sǐ le"
+    }
+   ]
+  },
+  {
+   "hz": "他看见兔，放下作事，坐在株边，天天守株待兔。",
+   "py": "Tā kàn jiàn tù, fàng xià zuò shì, zuò zài zhū biān, tiān tiān shǒu zhū dài tù.",
+   "en": "He saw the rabbit, put down his work, sat by the stump, and waited there every day for another rabbit.",
+   "audio": "000f90d1e414.mp3",
+   "words": [
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "看见",
+     "py": "kàn jiàn"
+    },
+    {
+     "hz": "兔",
+     "py": "tù"
+    },
+    {
+     "hz": "放下",
+     "py": "fàng xià"
+    },
+    {
+     "hz": "作事",
+     "py": "zuò shì"
+    },
+    {
+     "hz": "坐在",
+     "py": "zuò zài"
+    },
+    {
+     "hz": "株边",
+     "py": "zhū biān"
+    },
+    {
+     "hz": "天天",
+     "py": "tiān tiān"
+    },
+    {
+     "hz": "守株待兔",
+     "py": "shǒu zhū dài tù"
+    }
+   ]
+  },
+  {
+   "hz": "他不再回田中，田中有草。",
+   "py": "Tā bú zài huí tián zhōng, tián zhōng yǒu cǎo.",
+   "en": "He no longer returned to the field, and grass grew there.",
+   "audio": "3850530c5a5d.mp3",
+   "words": [
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "不再",
+     "py": "bú zài"
+    },
+    {
+     "hz": "回",
+     "py": "huí"
+    },
+    {
+     "hz": "田中",
+     "py": "tián zhōng"
+    },
+    {
+     "hz": "田中",
+     "py": "tián zhōng"
+    },
+    {
+     "hz": "有",
+     "py": "yǒu"
+    },
+    {
+     "hz": "草",
+     "py": "cǎo"
+    }
+   ]
+  },
+  {
+   "hz": "后来没有兔再来，田中草多。",
+   "py": "Hòu lái méi yǒu tù zài lái, tián zhōng cǎo duō.",
+   "en": "Later, no more rabbits came, and the field filled with grass.",
+   "audio": "848d991057e0.mp3",
+   "words": [
+    {
+     "hz": "后来",
+     "py": "hòu lái"
+    },
+    {
+     "hz": "没有",
+     "py": "méi yǒu"
+    },
+    {
+     "hz": "兔",
+     "py": "tù"
+    },
+    {
+     "hz": "再来",
+     "py": "zài lái"
+    },
+    {
+     "hz": "田中",
+     "py": "tián zhōng"
+    },
+    {
+     "hz": "草",
+     "py": "cǎo"
+    },
+    {
+     "hz": "多",
+     "py": "duō"
+    }
+   ]
+  },
+  {
+   "hz": "宋国人看见他，都笑他。",
+   "py": "Sòng guó rén kàn jiàn tā, dōu xiào tā.",
+   "en": "The people of Song saw him and all laughed at him.",
+   "audio": "e1541e6bb91f.mp3",
+   "words": [
+    {
+     "hz": "宋国人",
+     "py": "Sòng guó rén"
+    },
+    {
+     "hz": "看见",
+     "py": "kàn jiàn"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "都",
+     "py": "dōu"
+    },
+    {
+     "hz": "笑",
+     "py": "xiào"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    }
+   ]
+  },
+  {
+   "hz": "不作事，想再有兔，不会有好事。",
+   "py": "Bù zuò shì, xiǎng zài yǒu tù, bú huì yǒu hǎo shì.",
+   "en": "If you do not work and only hope for another rabbit, nothing good will come.",
+   "audio": "7383aa995b0a.mp3",
+   "words": [
+    {
+     "hz": "不作事",
+     "py": "bù zuò shì"
+    },
+    {
+     "hz": "想",
+     "py": "xiǎng"
+    },
+    {
+     "hz": "再有",
+     "py": "zài yǒu"
+    },
+    {
+     "hz": "兔",
+     "py": "tù"
+    },
+    {
+     "hz": "不会",
+     "py": "bú huì"
+    },
+    {
+     "hz": "有",
+     "py": "yǒu"
+    },
+    {
+     "hz": "好事",
+     "py": "hǎo shì"
+    }
+   ],
+   "moral": true
+  }
+ ]
+}

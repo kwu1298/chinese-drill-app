@@ -1,173 +1,31 @@
 {
- "date": "2026-08-06",
- "title_py": "Fàn hòu",
- "title_hz": "饭后",
+ "date": "2026-12-10",
+ "kind": "scene",
+ "title_py": "míng zǎo qī diǎn",
+ "title_hz": "明早七点",
+ "chapter": "b3-12",
  "sentences": [
   {
-   "hz": "爸在家做饭，妈和姐在家里看电视。",
-   "py": "Bà zài jiā zuò fàn, mā hé jiě zài jiālǐ kàn diànshì.",
-   "en": "Dad cooks dinner at home, while Mom and Sis watch television.",
-   "audio": "87eefb3f592a.mp3",
+   "hz": "太阳在西边，妈妈问我怎么这么早就睡？",
+   "py": "Tài yáng zài xī biān, mā ma wèn wǒ zěn me zhè me zǎo jiù shuì?",
+   "en": "The sun is in the west, and Mom asks why I am going to bed so early.",
+   "audio": "2c6030652ac4.mp3",
    "words": [
     {
-     "hz": "爸",
-     "py": "bà"
+     "hz": "太阳",
+     "py": "tài yáng"
     },
     {
      "hz": "在",
      "py": "zài"
     },
     {
-     "hz": "家",
-     "py": "jiā"
+     "hz": "西边",
+     "py": "xī biān"
     },
     {
-     "hz": "做饭",
-     "py": "zuò fàn"
-    },
-    {
-     "hz": "妈",
-     "py": "mā"
-    },
-    {
-     "hz": "和",
-     "py": "hé"
-    },
-    {
-     "hz": "姐",
-     "py": "jiě"
-    },
-    {
-     "hz": "在",
-     "py": "zài"
-    },
-    {
-     "hz": "家里",
-     "py": "jiālǐ"
-    },
-    {
-     "hz": "看电视",
-     "py": "kàn diànshì"
-    }
-   ]
-  },
-  {
-   "hz": "小猫在椅子下，狗在家中喝水。",
-   "py": "Xiǎo māo zài yǐzi xià, gǒu zài jiāzhōng hē shuǐ.",
-   "en": "The kitten is under the chair, and the dog drinks water indoors.",
-   "audio": "bdec35f76791.mp3",
-   "words": [
-    {
-     "hz": "小猫",
-     "py": "xiǎo māo"
-    },
-    {
-     "hz": "在",
-     "py": "zài"
-    },
-    {
-     "hz": "椅子",
-     "py": "yǐzi"
-    },
-    {
-     "hz": "下",
-     "py": "xià"
-    },
-    {
-     "hz": "狗",
-     "py": "gǒu"
-    },
-    {
-     "hz": "在",
-     "py": "zài"
-    },
-    {
-     "hz": "家中",
-     "py": "jiāzhōng"
-    },
-    {
-     "hz": "喝水",
-     "py": "hē shuǐ"
-    }
-   ]
-  },
-  {
-   "hz": "饭好后，大家坐在一起吃饭，我和爸喝热茶。",
-   "py": "Fàn hǎo hòu, dàjiā zuò zài yìqǐ chīfàn, wǒ hé bà hē rè chá.",
-   "en": "When dinner is ready, everyone sits together to eat, and Dad and I drink hot tea.",
-   "audio": "896699202d69.mp3",
-   "words": [
-    {
-     "hz": "饭好后",
-     "py": "fàn hǎo hòu"
-    },
-    {
-     "hz": "大家",
-     "py": "dàjiā"
-    },
-    {
-     "hz": "坐",
-     "py": "zuò"
-    },
-    {
-     "hz": "在",
-     "py": "zài"
-    },
-    {
-     "hz": "一起",
-     "py": "yìqǐ"
-    },
-    {
-     "hz": "吃饭",
-     "py": "chīfàn"
-    },
-    {
-     "hz": "我",
-     "py": "wǒ"
-    },
-    {
-     "hz": "和",
-     "py": "hé"
-    },
-    {
-     "hz": "爸",
-     "py": "bà"
-    },
-    {
-     "hz": "喝",
-     "py": "hē"
-    },
-    {
-     "hz": "热茶",
-     "py": "rè chá"
-    }
-   ]
-  },
-  {
-   "hz": "妈说菜很好，姐问我学校好吗。",
-   "py": "Mā shuō cài hěn hǎo, jiě wèn wǒ xuéxiào hǎo ma.",
-   "en": "Mom says the food is very good, and Sis asks me whether school is good.",
-   "audio": "7ee2ab4f42af.mp3",
-   "words": [
-    {
-     "hz": "妈",
-     "py": "mā"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    },
-    {
-     "hz": "菜",
-     "py": "cài"
-    },
-    {
-     "hz": "很好",
-     "py": "hěn hǎo"
-    },
-    {
-     "hz": "姐",
-     "py": "jiě"
+     "hz": "妈妈",
+     "py": "mā ma"
     },
     {
      "hz": "问",
@@ -178,40 +36,208 @@
      "py": "wǒ"
     },
     {
-     "hz": "学校",
-     "py": "xuéxiào"
+     "hz": "怎么",
+     "py": "zěn me"
     },
     {
-     "hz": "好吗",
-     "py": "hǎo ma"
+     "hz": "这么",
+     "py": "zhè me"
+    },
+    {
+     "hz": "早",
+     "py": "zǎo"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "睡",
+     "py": "shuì"
     }
    ]
   },
   {
-   "hz": "家里有爱，大家都高兴。",
-   "py": "Jiālǐ yǒu ài, dàjiā dōu gāoxìng.",
-   "en": "There is love at home, and everyone is happy.",
-   "audio": "8509fb5253bb.mp3",
+   "hz": "我说经理生气了，说明早八点不到公司，就不能来。",
+   "py": "Wǒ shuō jīng lǐ shēng qì le, shuō míng zǎo bā diǎn bú dào gōng sī, jiù bù néng lái.",
+   "en": "I say the manager got angry and said that if I am not at the company by eight tomorrow morning, I cannot come.",
+   "audio": "fe0721e21abc.mp3",
    "words": [
     {
-     "hz": "家里",
-     "py": "jiālǐ"
+     "hz": "我",
+     "py": "wǒ"
     },
     {
-     "hz": "有爱",
-     "py": "yǒu ài"
+     "hz": "说",
+     "py": "shuō"
     },
     {
-     "hz": "大家",
-     "py": "dàjiā"
+     "hz": "经理",
+     "py": "jīng lǐ"
     },
     {
-     "hz": "都",
-     "py": "dōu"
+     "hz": "生气",
+     "py": "shēng qì"
     },
     {
-     "hz": "高兴",
-     "py": "gāoxìng"
+     "hz": "了",
+     "py": "le"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "明早",
+     "py": "míng zǎo"
+    },
+    {
+     "hz": "八点",
+     "py": "bā diǎn"
+    },
+    {
+     "hz": "不到",
+     "py": "bú dào"
+    },
+    {
+     "hz": "公司",
+     "py": "gōng sī"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "不能",
+     "py": "bù néng"
+    },
+    {
+     "hz": "来",
+     "py": "lái"
+    }
+   ]
+  },
+  {
+   "hz": "衣服在包里，饭和水在包里，妈妈叫我自己先睡。",
+   "py": "Yī fu zài bāo lǐ, fàn hé shuǐ zài bāo lǐ, mā ma jiào wǒ zì jǐ xiān shuì.",
+   "en": "The clothes, food, and water are in the bag, and Mom tells me to sleep first by myself.",
+   "audio": "05be960e56c9.mp3",
+   "words": [
+    {
+     "hz": "衣服",
+     "py": "yī fu"
+    },
+    {
+     "hz": "在",
+     "py": "zài"
+    },
+    {
+     "hz": "包里",
+     "py": "bāo lǐ"
+    },
+    {
+     "hz": "饭",
+     "py": "fàn"
+    },
+    {
+     "hz": "和",
+     "py": "hé"
+    },
+    {
+     "hz": "水",
+     "py": "shuǐ"
+    },
+    {
+     "hz": "在",
+     "py": "zài"
+    },
+    {
+     "hz": "包里",
+     "py": "bāo lǐ"
+    },
+    {
+     "hz": "妈妈",
+     "py": "mā ma"
+    },
+    {
+     "hz": "叫",
+     "py": "jiào"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "自己",
+     "py": "zì jǐ"
+    },
+    {
+     "hz": "先",
+     "py": "xiān"
+    },
+    {
+     "hz": "睡",
+     "py": "shuì"
+    }
+   ]
+  },
+  {
+   "hz": "我七点就坐出租车去公司，司机说早上好，我说早上好。",
+   "py": "Wǒ qī diǎn jiù zuò chū zū chē qù gōng sī, sī jī shuō zǎo shàng hǎo, wǒ shuō zǎo shàng hǎo.",
+   "en": "At seven I take a taxi to the company, and the driver says good morning; I say good morning too.",
+   "audio": "2c0cfd235ff0.mp3",
+   "words": [
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "七点",
+     "py": "qī diǎn"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "坐",
+     "py": "zuò"
+    },
+    {
+     "hz": "出租车",
+     "py": "chū zū chē"
+    },
+    {
+     "hz": "去",
+     "py": "qù"
+    },
+    {
+     "hz": "公司",
+     "py": "gōng sī"
+    },
+    {
+     "hz": "司机",
+     "py": "sī jī"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "早上好",
+     "py": "zǎo shàng hǎo"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "早上好",
+     "py": "zǎo shàng hǎo"
     }
    ]
   }

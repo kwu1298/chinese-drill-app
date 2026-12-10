@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-10-4",
+ "kind": "slang",
+ "title_py": "jīn tiān chī fàn",
+ "title_hz": "今天吃饭",
+ "new": [
+  {
+   "hz": "夯爆了",
+   "py": "hāng bào le",
+   "en": "absolutely top-tier; amazing",
+   "note": "Over-the-top praise for food, a show, a look or a design. 夯 is the top rung of the joke tier list 夯 > 顶级 > 人上人 > NPC > 拉. Use only the praise end: the 拉 end is crude.",
+   "slang": true
+  },
+  {
+   "hz": "爱你老己",
+   "py": "ài nǐ lǎo jǐ",
+   "en": "love you, me (be kind to yourself)",
+   "note": "Warm, self-mocking self-care: 老己 means 'my old self', like an old friend. Often 爱你老己，明天见, said after a small treat or a rough day.",
+   "slang": true
+  },
+  {
+   "hz": "手搓",
+   "py": "shǒu cuō",
+   "en": "handmade, done by hand (not AI)",
+   "note": "Said with pride or as a joke about a PPT, poster or piece of writing made fully by hand, in contrast with AI-generated output.",
+   "slang": true
+  },
+  {
+   "hz": "有空",
+   "py": "yǒu kòng",
+   "en": ""
+  },
+  {
+   "hz": "好累",
+   "py": "hǎo lèi",
+   "en": ""
+  },
+  {
+   "hz": "吧",
+   "py": "ba",
+   "en": ""
+  }
+ ],
+ "sentences": [
+  {
+   "hz": "我说“今天有空吗？去店里吃饭，再看电影。”",
+   "py": "Wǒ shuō “jīn tiān yǒu kòng ma？qù diàn lǐ chī fàn，zài kàn diàn yǐng。”",
+   "en": "I said, “Are you free today? Let’s eat at the restaurant, then watch a movie.”",
+   "audio": "f425e15b740b.mp3",
+   "words": [
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "今天",
+     "py": "jīn tiān"
+    },
+    {
+     "hz": "有空",
+     "py": "yǒu kòng"
+    },
+    {
+     "hz": "吗",
+     "py": "ma"
+    },
+    {
+     "hz": "去",
+     "py": "qù"
+    },
+    {
+     "hz": "店里",
+     "py": "diàn lǐ"
+    },
+    {
+     "hz": "吃饭",
+     "py": "chī fàn"
+    },
+    {
+     "hz": "再",
+     "py": "zài"
+    },
+    {
+     "hz": "看电影",
+     "py": "kàn diàn yǐng"
+    }
+   ]
+  },
+  {
+   "hz": "他说“有，但我今天工作太多，好累啊。”",
+   "py": "Tā shuō “yǒu，dàn wǒ jīn tiān gōng zuò tài duō，hǎo lèi a。”",
+   "en": "He said, “I am, but I had so much work today. I’m exhausted.”",
+   "audio": "e7e02e09105d.mp3",
+   "words": [
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "有",
+     "py": "yǒu"
+    },
+    {
+     "hz": "但",
+     "py": "dàn"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "今天",
+     "py": "jīn tiān"
+    },
+    {
+     "hz": "工作",
+     "py": "gōng zuò"
+    },
+    {
+     "hz": "太多",
+     "py": "tài duō"
+    },
+    {
+     "hz": "好累",
+     "py": "hǎo lèi"
+    },
+    {
+     "hz": "啊",
+     "py": "a"
+    }
+   ]
+  },
+  {
+   "hz": "她说“我很累，但这家店菜夯爆了，去吧。”",
+   "py": "Tā shuō “wǒ hěn lèi，dàn zhè jiā diàn cài hāng bào le，qù ba。”",
+   "en": "She said, “I’m tired too, but this restaurant’s food is absolutely top-tier. Let’s go.”",
+   "audio": "ce545d29cf9f.mp3",
+   "words": [
+    {
+     "hz": "她",
+     "py": "tā"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "很累",
+     "py": "hěn lèi"
+    },
+    {
+     "hz": "但",
+     "py": "dàn"
+    },
+    {
+     "hz": "这家",
+     "py": "zhè jiā"
+    },
+    {
+     "hz": "店",
+     "py": "diàn"
+    },
+    {
+     "hz": "菜",
+     "py": "cài"
+    },
+    {
+     "hz": "夯爆了",
+     "py": "hāng bào le"
+    },
+    {
+     "hz": "去",
+     "py": "qù"
+    },
+    {
+     "hz": "吧",
+     "py": "ba"
+    }
+   ]
+  },
+  {
+   "hz": "我说“我手搓了一个图，请看。”",
+   "py": "Wǒ shuō “wǒ shǒu cuō le yí ge tú，qǐng kàn。”",
+   "en": "I said, “I made a picture by hand. Take a look.”",
+   "audio": "f02c64c119da.mp3",
+   "words": [
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "手搓",
+     "py": "shǒu cuō"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    },
+    {
+     "hz": "一个",
+     "py": "yí ge"
+    },
+    {
+     "hz": "图",
+     "py": "tú"
+    },
+    {
+     "hz": "请",
+     "py": "qǐng"
+    },
+    {
+     "hz": "看",
+     "py": "kàn"
+    }
+   ]
+  },
+  {
+   "hz": "他说“这个图你手搓？太好了。”",
+   "py": "Tā shuō “zhè ge tú nǐ shǒu cuō？tài hǎo le。”",
+   "en": "He said, “You made this picture by hand? That’s great.”",
+   "audio": "0bbeb6e4e922.mp3",
+   "words": [
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "这个",
+     "py": "zhè ge"
+    },
+    {
+     "hz": "图",
+     "py": "tú"
+    },
+    {
+     "hz": "你",
+     "py": "nǐ"
+    },
+    {
+     "hz": "手搓",
+     "py": "shǒu cuō"
+    },
+    {
+     "hz": "太好了",
+     "py": "tài hǎo le"
+    }
+   ]
+  },
+  {
+   "hz": "她说“吃饭就回家，爱你老己，明天见。”",
+   "py": "Tā shuō “chī fàn jiù huí jiā，ài nǐ lǎo jǐ，míng tiān jiàn。”",
+   "en": "She said, “After eating, let’s go home. Love you, me. See you tomorrow.”",
+   "audio": "a9a72a7f7020.mp3",
+   "words": [
+    {
+     "hz": "她",
+     "py": "tā"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "吃饭",
+     "py": "chī fàn"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "回家",
+     "py": "huí jiā"
+    },
+    {
+     "hz": "爱你老己",
+     "py": "ài nǐ lǎo jǐ"
+    },
+    {
+     "hz": "明天",
+     "py": "míng tiān"
+    },
+    {
+     "hz": "见",
+     "py": "jiàn"
+    }
+   ]
+  },
+  {
+   "hz": "夯爆了、爱你老己、手搓。",
+   "py": "hāng bào le, ài nǐ lǎo jǐ, shǒu cuō.",
+   "en": "Slang recap: 夯爆了 = absolutely top-tier; amazing; 爱你老己 = love you, me (be kind to yourself); 手搓 = handmade, done by hand (not AI)",
+   "audio": "f0a7f2ab8b25.mp3",
+   "words": [
+    {
+     "hz": "夯爆了",
+     "py": "hāng bào le"
+    },
+    {
+     "hz": "爱你老己",
+     "py": "ài nǐ lǎo jǐ"
+    },
+    {
+     "hz": "手搓",
+     "py": "shǒu cuō"
+    }
+   ],
+   "recap": true
+  }
+ ]
+}
