@@ -1,109 +1,93 @@
 {
  "date": "2026-12-10-3",
  "kind": "chengyu",
- "title_py": "sài wēng shī mǎ",
- "title_hz": "塞翁失马",
+ "title_py": "huà lóng diǎn jīng",
+ "title_hz": "画龙点睛",
  "tale": {
-  "hz": "塞翁失马",
-  "py": "sài wēng shī mǎ",
-  "en": "A loss can turn out to be a blessing (塞翁失马，焉知非福).",
-  "literal": "the old man at the frontier loses his horse"
+  "hz": "画龙点睛",
+  "py": "huà lóng diǎn jīng",
+  "en": "The finishing touch that brings a piece of work to life.",
+  "literal": "dot the eyes of a painted dragon"
  },
  "new": [
   {
-   "hz": "塞翁失马",
-   "py": "sài wēng shī mǎ",
-   "en": "A loss can turn out to be a blessing (塞翁失马，焉知非福).",
-   "literal": "the old man at the frontier loses his horse"
+   "hz": "画龙点睛",
+   "py": "huà lóng diǎn jīng",
+   "en": "The finishing touch that brings a piece of work to life.",
+   "literal": "dot the eyes of a painted dragon"
   },
   {
-   "hz": "掉下",
-   "py": "diào xià",
-   "en": "fall down"
+   "hz": "张僧繇",
+   "py": "Zhāng Sēngyóu",
+   "en": "Zhang Sengyou"
   },
   {
-   "hz": "腿病了",
-   "py": "tuǐ bìng le",
-   "en": "have an injured leg"
+   "hz": "院墙",
+   "py": "yuànqiáng",
+   "en": "courtyard wall"
   },
   {
-   "hz": "当兵",
-   "py": "dāng bīng",
-   "en": "become a soldier"
+   "hz": "雷",
+   "py": "léi",
+   "en": "thunder"
   },
   {
-   "hz": "死了",
-   "py": "sǐ le",
-   "en": "die"
+   "hz": "四龙",
+   "py": "sì lóng",
+   "en": ""
   }
  ],
  "sentences": [
   {
-   "hz": "边上有一个老人，他有马。",
-   "py": "Biān shàng yǒu yí ge lǎorén tā yǒu mǎ",
-   "en": "There was an old man at the frontier who had a horse",
-   "audio": "e6ce228f7ad1.mp3",
+   "hz": "张僧繇在院墙上画了四龙，但没有画睛。",
+   "py": "Zhāng Sēngyóu zài yuànqiáng shàng huà le sì lóng, dàn méiyǒu huà jīng.",
+   "en": "Zhang Sengyou painted four dragons on a courtyard wall, but did not paint their eyes.",
+   "audio": "f0265c38936a.mp3",
    "words": [
     {
-     "hz": "边上",
-     "py": "biān shàng"
+     "hz": "张僧繇",
+     "py": "Zhāng Sēngyóu"
     },
     {
-     "hz": "有",
-     "py": "yǒu"
+     "hz": "在",
+     "py": "zài"
     },
     {
-     "hz": "一个",
-     "py": "yí ge"
+     "hz": "院墙",
+     "py": "yuànqiáng"
     },
     {
-     "hz": "老人",
-     "py": "lǎorén"
+     "hz": "上",
+     "py": "shàng"
     },
     {
-     "hz": "他",
-     "py": "tā"
+     "hz": "画了",
+     "py": "huà le"
     },
     {
-     "hz": "有",
-     "py": "yǒu"
+     "hz": "四龙",
+     "py": "sì lóng"
     },
     {
-     "hz": "马",
-     "py": "mǎ"
+     "hz": "但",
+     "py": "dàn"
+    },
+    {
+     "hz": "没有",
+     "py": "méiyǒu"
+    },
+    {
+     "hz": "画睛",
+     "py": "huà jīng"
     }
    ]
   },
   {
-   "hz": "一天，马没了，很多人来问他，他说，这事好不好不能说。",
-   "py": "Yì tiān mǎ méi le hěn duō rén lái wèn tā tā shuō zhè shì hǎo bù hǎo bù néng shuō",
-   "en": "One day the horse was gone. Many people came to ask him, and he said, It is hard to say whether this is good or bad",
-   "audio": "d18866ee3528.mp3",
+   "hz": "他说，画上睛，龙就会飞上天。",
+   "py": "Tā shuō, huà shàng jīng, lóng jiù huì fēi shàng tiān.",
+   "en": "He said that if he painted eyes on them, the dragons would fly into the sky.",
+   "audio": "52c47a50034b.mp3",
    "words": [
-    {
-     "hz": "一天",
-     "py": "yì tiān"
-    },
-    {
-     "hz": "马",
-     "py": "mǎ"
-    },
-    {
-     "hz": "没了",
-     "py": "méi le"
-    },
-    {
-     "hz": "很多人",
-     "py": "hěn duō rén"
-    },
-    {
-     "hz": "来",
-     "py": "lái"
-    },
-    {
-     "hz": "问",
-     "py": "wèn"
-    },
     {
      "hz": "他",
      "py": "tā"
@@ -113,244 +97,228 @@
      "py": "shuō"
     },
     {
-     "hz": "这事",
-     "py": "zhè shì"
+     "hz": "画上",
+     "py": "huà shàng"
     },
     {
-     "hz": "好不好",
-     "py": "hǎo bù hǎo"
+     "hz": "睛",
+     "py": "jīng"
     },
     {
-     "hz": "不能",
-     "py": "bù néng"
+     "hz": "龙",
+     "py": "lóng"
     },
     {
-     "hz": "说",
-     "py": "shuō"
-    }
-   ]
-  },
-  {
-   "hz": "后来，马回来了，跟来好马，他说，这事好不好不能说。",
-   "py": "Hòulái mǎ huí lái le gēn lái hǎo mǎ tā shuō zhè shì hǎo bù hǎo bù néng shuō",
-   "en": "Later the horse returned with a fine horse, and he said, It is hard to say whether this is good or bad",
-   "audio": "1a76272fa58e.mp3",
-   "words": [
-    {
-     "hz": "后来",
-     "py": "hòulái"
-    },
-    {
-     "hz": "马",
-     "py": "mǎ"
-    },
-    {
-     "hz": "回来了",
-     "py": "huí lái le"
-    },
-    {
-     "hz": "跟来",
-     "py": "gēn lái"
-    },
-    {
-     "hz": "好马",
-     "py": "hǎo mǎ"
-    },
-    {
-     "hz": "他",
-     "py": "tā"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    },
-    {
-     "hz": "这事",
-     "py": "zhè shì"
-    },
-    {
-     "hz": "好不好",
-     "py": "hǎo bù hǎo"
-    },
-    {
-     "hz": "不能",
-     "py": "bù néng"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    }
-   ]
-  },
-  {
-   "hz": "儿子爱坐在马上，后来从马上掉下，腿病了，老人说，这事好不好不能说。",
-   "py": "Érzi ài zuò zài mǎ shàng hòulái cóng mǎ shàng diào xià tuǐ bìng le lǎorén shuō zhè shì hǎo bù hǎo bù néng shuō",
-   "en": "The son loved riding the horse. Later he fell from it and hurt his leg. The old man said, It is hard to say whether this is good or bad",
-   "audio": "351c4e6c2548.mp3",
-   "words": [
-    {
-     "hz": "儿子",
-     "py": "érzi"
-    },
-    {
-     "hz": "爱",
-     "py": "ài"
-    },
-    {
-     "hz": "坐在",
-     "py": "zuò zài"
-    },
-    {
-     "hz": "马上",
-     "py": "mǎ shàng"
-    },
-    {
-     "hz": "后来",
-     "py": "hòulái"
-    },
-    {
-     "hz": "从",
-     "py": "cóng"
-    },
-    {
-     "hz": "马上",
-     "py": "mǎ shàng"
-    },
-    {
-     "hz": "掉下",
-     "py": "diào xià"
-    },
-    {
-     "hz": "腿病了",
-     "py": "tuǐ bìng le"
-    },
-    {
-     "hz": "老人",
-     "py": "lǎorén"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    },
-    {
-     "hz": "这事",
-     "py": "zhè shì"
-    },
-    {
-     "hz": "好不好",
-     "py": "hǎo bù hǎo"
-    },
-    {
-     "hz": "不能",
-     "py": "bù néng"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    }
-   ]
-  },
-  {
-   "hz": "国有事，很多人去当兵，后来多人死了，儿子腿不好，没去。",
-   "py": "Guó yǒu shì hěn duō rén qù dāng bīng hòulái duō rén sǐ le érzi tuǐ bù hǎo méi qù",
-   "en": "When trouble came to the country many people became soldiers and later died, but the son did not go because his leg was bad",
-   "audio": "04891a65c931.mp3",
-   "words": [
-    {
-     "hz": "国",
-     "py": "guó"
-    },
-    {
-     "hz": "有事",
-     "py": "yǒu shì"
-    },
-    {
-     "hz": "很多人",
-     "py": "hěn duō rén"
-    },
-    {
-     "hz": "去",
-     "py": "qù"
-    },
-    {
-     "hz": "当兵",
-     "py": "dāng bīng"
-    },
-    {
-     "hz": "后来",
-     "py": "hòulái"
-    },
-    {
-     "hz": "多人",
-     "py": "duō rén"
-    },
-    {
-     "hz": "死了",
-     "py": "sǐ le"
-    },
-    {
-     "hz": "儿子",
-     "py": "érzi"
-    },
-    {
-     "hz": "腿不好",
-     "py": "tuǐ bù hǎo"
-    },
-    {
-     "hz": "没去",
-     "py": "méi qù"
-    }
-   ]
-  },
-  {
-   "hz": "这就是塞翁失马。",
-   "py": "Zhè jiù shì sài wēng shī mǎ",
-   "en": "This is the story of 塞翁失马",
-   "audio": "23d21ce51910.mp3",
-   "words": [
-    {
-     "hz": "这就是",
-     "py": "zhè jiù shì"
-    },
-    {
-     "hz": "塞翁失马",
-     "py": "sài wēng shī mǎ"
-    }
-   ]
-  },
-  {
-   "hz": "今天，塞翁失马是说，失去会有好事。",
-   "py": "Jīn tiān sài wēng shī mǎ shì shuō shī qù huì yǒu hǎo shì",
-   "en": "Today 塞翁失马 means that a loss can turn out to be a blessing",
-   "audio": "4df1e41744ea.mp3",
-   "words": [
-    {
-     "hz": "今天",
-     "py": "jīn tiān"
-    },
-    {
-     "hz": "塞翁失马",
-     "py": "sài wēng shī mǎ"
-    },
-    {
-     "hz": "是说",
-     "py": "shì shuō"
-    },
-    {
-     "hz": "失去",
-     "py": "shī qù"
+     "hz": "就",
+     "py": "jiù"
     },
     {
      "hz": "会",
      "py": "huì"
     },
     {
-     "hz": "有",
-     "py": "yǒu"
+     "hz": "飞上天",
+     "py": "fēi shàng tiān"
+    }
+   ]
+  },
+  {
+   "hz": "人们不听，请他画睛。",
+   "py": "Rénmen bù tīng, qǐng tā huà jīng.",
+   "en": "The people did not listen and asked him to paint the eyes.",
+   "audio": "592995d6caa5.mp3",
+   "words": [
+    {
+     "hz": "人们",
+     "py": "rénmen"
     },
     {
-     "hz": "好事",
-     "py": "hǎo shì"
+     "hz": "不听",
+     "py": "bù tīng"
+    },
+    {
+     "hz": "请",
+     "py": "qǐng"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "画睛",
+     "py": "huà jīng"
+    }
+   ]
+  },
+  {
+   "hz": "他只把两龙点了睛。",
+   "py": "Tā zhǐ bǎ liǎng lóng diǎn le jīng.",
+   "en": "He dotted the eyes of only two dragons.",
+   "audio": "161fa0141f25.mp3",
+   "words": [
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "只",
+     "py": "zhǐ"
+    },
+    {
+     "hz": "把",
+     "py": "bǎ"
+    },
+    {
+     "hz": "两龙",
+     "py": "liǎng lóng"
+    },
+    {
+     "hz": "点了睛",
+     "py": "diǎn le jīng"
+    }
+   ]
+  },
+  {
+   "hz": "这时雷大作，两龙飞出墙，飞上天，两龙还在墙上。",
+   "py": "Zhè shí léi dàzuò, liǎng lóng fēichū qiáng, fēi shàng tiān, liǎng lóng hái zài qiáng shàng.",
+   "en": "Then thunder roared. Two dragons flew out of the wall and into the sky, while the other two remained on the wall.",
+   "audio": "741261ec6719.mp3",
+   "words": [
+    {
+     "hz": "这时",
+     "py": "zhè shí"
+    },
+    {
+     "hz": "雷",
+     "py": "léi"
+    },
+    {
+     "hz": "大作",
+     "py": "dàzuò"
+    },
+    {
+     "hz": "两龙",
+     "py": "liǎng lóng"
+    },
+    {
+     "hz": "飞出",
+     "py": "fēichū"
+    },
+    {
+     "hz": "墙",
+     "py": "qiáng"
+    },
+    {
+     "hz": "飞上天",
+     "py": "fēi shàng tiān"
+    },
+    {
+     "hz": "两龙",
+     "py": "liǎng lóng"
+    },
+    {
+     "hz": "还在",
+     "py": "hái zài"
+    },
+    {
+     "hz": "墙上",
+     "py": "qiáng shàng"
+    }
+   ]
+  },
+  {
+   "hz": "后来，人们说，最后一点能使画生动，这就是画龙点睛。",
+   "py": "Hòulái, rénmen shuō, zuìhòu yì diǎn néng shǐ huà shēngdòng, zhè jiù shì huà lóng diǎn jīng.",
+   "en": "Later, people said that the final touch can bring a painting to life; this is 画龙点睛.",
+   "audio": "d3ab3c9c9a50.mp3",
+   "words": [
+    {
+     "hz": "后来",
+     "py": "hòulái"
+    },
+    {
+     "hz": "人们",
+     "py": "rénmen"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "最后",
+     "py": "zuìhòu"
+    },
+    {
+     "hz": "一点",
+     "py": "yì diǎn"
+    },
+    {
+     "hz": "能",
+     "py": "néng"
+    },
+    {
+     "hz": "使",
+     "py": "shǐ"
+    },
+    {
+     "hz": "画",
+     "py": "huà"
+    },
+    {
+     "hz": "生动",
+     "py": "shēngdòng"
+    },
+    {
+     "hz": "这",
+     "py": "zhè"
+    },
+    {
+     "hz": "就是",
+     "py": "jiù shì"
+    },
+    {
+     "hz": "画龙点睛",
+     "py": "huà lóng diǎn jīng"
+    }
+   ]
+  },
+  {
+   "hz": "今天，画龙点睛是最后一点使画生动。",
+   "py": "Jīntiān, huà lóng diǎn jīng shì zuìhòu yì diǎn shǐ huà shēngdòng.",
+   "en": "Today, 画龙点睛 means the finishing touch that brings a painting to life.",
+   "audio": "391b6adbd9a4.mp3",
+   "words": [
+    {
+     "hz": "今天",
+     "py": "jīntiān"
+    },
+    {
+     "hz": "画龙点睛",
+     "py": "huà lóng diǎn jīng"
+    },
+    {
+     "hz": "是",
+     "py": "shì"
+    },
+    {
+     "hz": "最后",
+     "py": "zuìhòu"
+    },
+    {
+     "hz": "一点",
+     "py": "yì diǎn"
+    },
+    {
+     "hz": "使",
+     "py": "shǐ"
+    },
+    {
+     "hz": "画",
+     "py": "huà"
+    },
+    {
+     "hz": "生动",
+     "py": "shēngdòng"
     }
    ],
    "moral": true

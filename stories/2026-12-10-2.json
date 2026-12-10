@@ -1,306 +1,327 @@
 {
  "date": "2026-12-10-2",
  "kind": "parable",
- "title_py": "shǒu zhū dài tù",
- "title_hz": "守株待兔",
+ "title_py": "huà shé tiān zú",
+ "title_hz": "画蛇添足",
  "tale": {
-  "hz": "守株待兔",
-  "py": "shǒu zhū dài tù",
-  "en": "Waiting for luck to repeat itself instead of working for it.",
-  "literal": "guard a tree stump, waiting for rabbits"
+  "hz": "画蛇添足",
+  "py": "huà shé tiān zú",
+  "en": "Ruining something by overdoing it; adding what is not needed.",
+  "literal": "draw a snake and add feet"
  },
  "new": [
   {
-   "hz": "守株待兔",
-   "py": "shǒu zhū dài tù",
-   "en": "Waiting for luck to repeat itself instead of working for it.",
-   "literal": "guard a tree stump, waiting for rabbits"
+   "hz": "画蛇添足",
+   "py": "huà shé tiān zú",
+   "en": "Ruining something by overdoing it; adding what is not needed.",
+   "literal": "draw a snake and add feet"
   },
   {
-   "hz": "宋国",
-   "py": "Sòng guó",
-   "en": "the state of Song"
+   "hz": "楚地",
+   "py": "chǔ dì",
+   "en": "the land of Chu"
   },
   {
-   "hz": "田中",
-   "py": "tián zhōng",
-   "en": "in the field"
+   "hz": "一壶酒",
+   "py": "yì hú jiǔ",
+   "en": "a jug of wine"
   },
   {
-   "hz": "撞株",
-   "py": "zhuàng zhū",
-   "en": "hit a stump"
-  },
-  {
-   "hz": "死了",
-   "py": "sǐ le",
-   "en": "died"
-  },
-  {
-   "hz": "草",
-   "py": "cǎo",
-   "en": "grass"
-  },
-  {
-   "hz": "笑",
-   "py": "xiào",
-   "en": "laugh"
+   "hz": "拿壶",
+   "py": "ná hú",
+   "en": "take the jug"
   }
  ],
  "sentences": [
   {
-   "hz": "宋国有一人，天天在田中作事。",
-   "py": "Sòng guó yǒu yī rén, tiān tiān zài tián zhōng zuò shì.",
-   "en": "In Song there was a man who worked in the fields every day.",
-   "audio": "f63388457862.mp3",
+   "hz": "楚地有一壶酒，几个人分着喝，酒太少，不能人人都喝。",
+   "py": "Chǔ dì yǒu yì hú jiǔ，jǐ ge rén fēn zhe hē，jiǔ tài shǎo，bù néng rén rén dōu hē。",
+   "en": "In Chu there was a jug of wine Several people shared it but there was too little for everyone",
+   "audio": "66ec616a6bdb.mp3",
    "words": [
     {
-     "hz": "宋国",
-     "py": "Sòng guó"
+     "hz": "楚地",
+     "py": "chǔ dì"
     },
     {
      "hz": "有",
      "py": "yǒu"
     },
     {
-     "hz": "一人",
-     "py": "yī rén"
+     "hz": "一壶酒",
+     "py": "yì hú jiǔ"
     },
     {
-     "hz": "天天",
-     "py": "tiān tiān"
+     "hz": "几个人",
+     "py": "jǐ ge rén"
+    },
+    {
+     "hz": "分着喝",
+     "py": "fēn zhe hē"
+    },
+    {
+     "hz": "酒",
+     "py": "jiǔ"
+    },
+    {
+     "hz": "太少",
+     "py": "tài shǎo"
+    },
+    {
+     "hz": "不能",
+     "py": "bù néng"
+    },
+    {
+     "hz": "人人",
+     "py": "rén rén"
+    },
+    {
+     "hz": "都喝",
+     "py": "dōu hē"
+    }
+   ]
+  },
+  {
+   "hz": "他们说，谁先在地上画成蛇，谁就得酒。",
+   "py": "Tā men shuō，shéi xiān zài dì shàng huà chéng shé，shéi jiù dé jiǔ。",
+   "en": "They said whoever first drew a snake on the ground would get the wine",
+   "audio": "a109736fb1e1.mp3",
+   "words": [
+    {
+     "hz": "他们",
+     "py": "tā men"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "谁",
+     "py": "shéi"
+    },
+    {
+     "hz": "先",
+     "py": "xiān"
     },
     {
      "hz": "在",
      "py": "zài"
     },
     {
-     "hz": "田中",
-     "py": "tián zhōng"
+     "hz": "地上",
+     "py": "dì shàng"
     },
     {
-     "hz": "作事",
-     "py": "zuò shì"
+     "hz": "画成",
+     "py": "huà chéng"
+    },
+    {
+     "hz": "蛇",
+     "py": "shé"
+    },
+    {
+     "hz": "谁",
+     "py": "shéi"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "得酒",
+     "py": "dé jiǔ"
     }
    ]
   },
   {
-   "hz": "一天，一兔从田边来，撞株死了。",
-   "py": "Yì tiān, yī tù cóng tián biān lái, zhuàng zhū sǐ le.",
-   "en": "One day, a rabbit came from the edge of the field, hit a stump, and died.",
-   "audio": "b32faa068d11.mp3",
+   "hz": "一人先画成蛇，已经画好，还想叫大家看他的本事。",
+   "py": "Yì rén xiān huà chéng shé，yǐ jīng huà hǎo，hái xiǎng jiào dà jiā kàn tā de běn shi。",
+   "en": "One man drew a snake first and finished but still wanted everyone to see his skill",
+   "audio": "ca0d612bb44e.mp3",
    "words": [
     {
-     "hz": "一天",
-     "py": "yì tiān"
+     "hz": "一人",
+     "py": "yī rén"
     },
     {
-     "hz": "一兔",
-     "py": "yī tù"
+     "hz": "先",
+     "py": "xiān"
     },
     {
-     "hz": "从",
-     "py": "cóng"
+     "hz": "画成蛇",
+     "py": "huà chéng shé"
     },
     {
-     "hz": "田边",
-     "py": "tián biān"
+     "hz": "已经",
+     "py": "yǐ jīng"
     },
     {
-     "hz": "来",
-     "py": "lái"
+     "hz": "画好",
+     "py": "huà hǎo"
     },
     {
-     "hz": "撞株",
-     "py": "zhuàng zhū"
+     "hz": "还想",
+     "py": "hái xiǎng"
     },
     {
-     "hz": "死了",
-     "py": "sǐ le"
+     "hz": "叫大家",
+     "py": "jiào dà jiā"
+    },
+    {
+     "hz": "看",
+     "py": "kàn"
+    },
+    {
+     "hz": "他的",
+     "py": "tā de"
+    },
+    {
+     "hz": "本事",
+     "py": "běn shi"
     }
    ]
   },
   {
-   "hz": "他看见兔，放下作事，坐在株边，天天守株待兔。",
-   "py": "Tā kàn jiàn tù, fàng xià zuò shì, zuò zài zhū biān, tiān tiān shǒu zhū dài tù.",
-   "en": "He saw the rabbit, put down his work, sat by the stump, and waited there every day for another rabbit.",
-   "audio": "000f90d1e414.mp3",
-   "words": [
-    {
-     "hz": "他",
-     "py": "tā"
-    },
-    {
-     "hz": "看见",
-     "py": "kàn jiàn"
-    },
-    {
-     "hz": "兔",
-     "py": "tù"
-    },
-    {
-     "hz": "放下",
-     "py": "fàng xià"
-    },
-    {
-     "hz": "作事",
-     "py": "zuò shì"
-    },
-    {
-     "hz": "坐在",
-     "py": "zuò zài"
-    },
-    {
-     "hz": "株边",
-     "py": "zhū biān"
-    },
-    {
-     "hz": "天天",
-     "py": "tiān tiān"
-    },
-    {
-     "hz": "守株待兔",
-     "py": "shǒu zhū dài tù"
-    }
-   ]
-  },
-  {
-   "hz": "他不再回田中，田中有草。",
-   "py": "Tā bú zài huí tián zhōng, tián zhōng yǒu cǎo.",
-   "en": "He no longer returned to the field, and grass grew there.",
-   "audio": "3850530c5a5d.mp3",
+   "hz": "他又在蛇下画足。",
+   "py": "Tā yòu zài shé xià huà zú。",
+   "en": "He then drew feet under the snake",
+   "audio": "23d398e82ff8.mp3",
    "words": [
     {
      "hz": "他",
      "py": "tā"
     },
     {
-     "hz": "不再",
-     "py": "bú zài"
+     "hz": "又",
+     "py": "yòu"
     },
     {
-     "hz": "回",
-     "py": "huí"
+     "hz": "在",
+     "py": "zài"
     },
     {
-     "hz": "田中",
-     "py": "tián zhōng"
+     "hz": "蛇下",
+     "py": "shé xià"
     },
     {
-     "hz": "田中",
-     "py": "tián zhōng"
-    },
-    {
-     "hz": "有",
-     "py": "yǒu"
-    },
-    {
-     "hz": "草",
-     "py": "cǎo"
+     "hz": "画足",
+     "py": "huà zú"
     }
    ]
   },
   {
-   "hz": "后来没有兔再来，田中草多。",
-   "py": "Hòu lái méi yǒu tù zài lái, tián zhōng cǎo duō.",
-   "en": "Later, no more rabbits came, and the field filled with grass.",
-   "audio": "848d991057e0.mp3",
+   "hz": "后一人也画成蛇，拿壶说，蛇没有足，此不是蛇。",
+   "py": "Hòu yī rén yě huà chéng shé，ná hú shuō，shé méi yǒu zú，cǐ bú shì shé。",
+   "en": "The next man also drew a snake took the jug and said a snake has no feet so this was not a snake",
+   "audio": "d60124de548d.mp3",
    "words": [
     {
-     "hz": "后来",
-     "py": "hòu lái"
+     "hz": "后一人",
+     "py": "hòu yī rén"
+    },
+    {
+     "hz": "也",
+     "py": "yě"
+    },
+    {
+     "hz": "画成蛇",
+     "py": "huà chéng shé"
+    },
+    {
+     "hz": "拿壶",
+     "py": "ná hú"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "蛇",
+     "py": "shé"
     },
     {
      "hz": "没有",
      "py": "méi yǒu"
     },
     {
-     "hz": "兔",
-     "py": "tù"
+     "hz": "足",
+     "py": "zú"
     },
     {
-     "hz": "再来",
-     "py": "zài lái"
+     "hz": "此",
+     "py": "cǐ"
     },
     {
-     "hz": "田中",
-     "py": "tián zhōng"
+     "hz": "不是",
+     "py": "bú shì"
     },
     {
-     "hz": "草",
-     "py": "cǎo"
-    },
-    {
-     "hz": "多",
-     "py": "duō"
+     "hz": "蛇",
+     "py": "shé"
     }
    ]
   },
   {
-   "hz": "宋国人看见他，都笑他。",
-   "py": "Sòng guó rén kàn jiàn tā, dōu xiào tā.",
-   "en": "The people of Song saw him and all laughed at him.",
-   "audio": "e1541e6bb91f.mp3",
+   "hz": "他喝了酒，先画足的人不能喝，过多不好。",
+   "py": "Tā hē le jiǔ，xiān huà zú de rén bù néng hē，guò duō bù hǎo。",
+   "en": "He drank the wine and the man who drew the feet first could not drink Overdoing things is bad",
+   "audio": "0b7017a9c398.mp3",
    "words": [
-    {
-     "hz": "宋国人",
-     "py": "Sòng guó rén"
-    },
-    {
-     "hz": "看见",
-     "py": "kàn jiàn"
-    },
     {
      "hz": "他",
      "py": "tā"
     },
     {
-     "hz": "都",
-     "py": "dōu"
+     "hz": "喝了",
+     "py": "hē le"
     },
     {
-     "hz": "笑",
-     "py": "xiào"
+     "hz": "酒",
+     "py": "jiǔ"
     },
     {
-     "hz": "他",
-     "py": "tā"
+     "hz": "先",
+     "py": "xiān"
+    },
+    {
+     "hz": "画足",
+     "py": "huà zú"
+    },
+    {
+     "hz": "的人",
+     "py": "de rén"
+    },
+    {
+     "hz": "不能喝",
+     "py": "bù néng hē"
+    },
+    {
+     "hz": "过多",
+     "py": "guò duō"
+    },
+    {
+     "hz": "不好",
+     "py": "bù hǎo"
     }
    ]
   },
   {
-   "hz": "不作事，想再有兔，不会有好事。",
-   "py": "Bù zuò shì, xiǎng zài yǒu tù, bú huì yǒu hǎo shì.",
-   "en": "If you do not work and only hope for another rabbit, nothing good will come.",
-   "audio": "7383aa995b0a.mp3",
+   "hz": "做事不可过多。",
+   "py": "Zuò shì bù kě guò duō。",
+   "en": "Do not overdo things",
+   "audio": "e59649a40c8b.mp3",
    "words": [
     {
-     "hz": "不作事",
-     "py": "bù zuò shì"
+     "hz": "做事",
+     "py": "zuò shì"
     },
     {
-     "hz": "想",
-     "py": "xiǎng"
+     "hz": "不可",
+     "py": "bù kě"
     },
     {
-     "hz": "再有",
-     "py": "zài yǒu"
-    },
-    {
-     "hz": "兔",
-     "py": "tù"
-    },
-    {
-     "hz": "不会",
-     "py": "bú huì"
-    },
-    {
-     "hz": "有",
-     "py": "yǒu"
-    },
-    {
-     "hz": "好事",
-     "py": "hǎo shì"
+     "hz": "过多",
+     "py": "guò duō"
     }
    ],
    "moral": true

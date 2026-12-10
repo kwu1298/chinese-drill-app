@@ -1,332 +1,405 @@
 {
  "date": "2026-12-10-4",
  "kind": "slang",
- "title_py": "jīn tiān chī fàn",
- "title_hz": "今天吃饭",
+ "title_py": "Qù bān wèi",
+ "title_hz": "去班味",
  "new": [
   {
-   "hz": "夯爆了",
-   "py": "hāng bào le",
-   "en": "absolutely top-tier; amazing",
-   "note": "Over-the-top praise for food, a show, a look or a design. 夯 is the top rung of the joke tier list 夯 > 顶级 > 人上人 > NPC > 拉. Use only the praise end: the 拉 end is crude.",
+   "hz": "牛马",
+   "py": "niú mǎ",
+   "en": "workhorse; overworked drone (self-mocking)",
+   "note": "Dark-humor self-label for an overworked employee; it has largely replaced 打工人. Use it about yourself. Aimed at someone else it can sound insulting. 2026 spin-off: 青梅牛马 (colleagues who started together).",
    "slang": true
   },
   {
-   "hz": "爱你老己",
-   "py": "ài nǐ lǎo jǐ",
-   "en": "love you, me (be kind to yourself)",
-   "note": "Warm, self-mocking self-care: 老己 means 'my old self', like an old friend. Often 爱你老己，明天见, said after a small treat or a rough day.",
+   "hz": "班味",
+   "py": "bān wèi",
+   "en": "the worn-out 'office worker' look/vibe",
+   "note": "The tired, drained aura work leaves on you. People talk about 去班味 (getting rid of it) on holiday.",
    "slang": true
   },
   {
-   "hz": "手搓",
-   "py": "shǒu cuō",
-   "en": "handmade, done by hand (not AI)",
-   "note": "Said with pride or as a joke about a PPT, poster or piece of writing made fully by hand, in contrast with AI-generated output.",
+   "hz": "不烧心",
+   "py": "bù shāo xīn",
+   "en": "reliable, worry-free, no nasty surprises",
+   "note": "Literally food that doesn't give you heartburn. From late 2026 it is used for people or things you can trust: no traps, no drama. Comes from AI street-food short dramas about honest food-stall owners.",
    "slang": true
   },
   {
-   "hz": "有空",
-   "py": "yǒu kòng",
+   "hz": "晚上",
+   "py": "wǎn shàng",
    "en": ""
   },
   {
-   "hz": "好累",
-   "py": "hǎo lèi",
+   "hz": "真的",
+   "py": "zhēn de",
    "en": ""
   },
   {
-   "hz": "吧",
-   "py": "ba",
+   "hz": "走",
+   "py": "zǒu",
+   "en": ""
+  },
+  {
+   "hz": "笑",
+   "py": "xiào",
    "en": ""
   }
  ],
  "sentences": [
   {
-   "hz": "我说“今天有空吗？去店里吃饭，再看电影。”",
-   "py": "Wǒ shuō “jīn tiān yǒu kòng ma？qù diàn lǐ chī fàn，zài kàn diàn yǐng。”",
-   "en": "I said, “Are you free today? Let’s eat at the restaurant, then watch a movie.”",
-   "audio": "f425e15b740b.mp3",
+   "hz": "小明说“我今天又是牛马，忙到晚上，看着就是班味。”",
+   "py": "Xiǎo Míng shuō “wǒ jīn tiān yòu shì niú mǎ，máng dào wǎn shàng，kàn zhe jiù shì bān wèi。”",
+   "en": "Xiaoming said, “I’m a workhorse again today. I’ll be busy until night, and I already look totally like an office zombie.”",
+   "audio": "c595ab081f48.mp3",
    "words": [
     {
-     "hz": "我",
-     "py": "wǒ"
+     "hz": "小明",
+     "py": "Xiǎo Míng"
     },
     {
      "hz": "说",
      "py": "shuō"
     },
     {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
      "hz": "今天",
      "py": "jīn tiān"
     },
     {
-     "hz": "有空",
-     "py": "yǒu kòng"
+     "hz": "又",
+     "py": "yòu"
     },
     {
-     "hz": "吗",
-     "py": "ma"
+     "hz": "是",
+     "py": "shì"
+    },
+    {
+     "hz": "牛马",
+     "py": "niú mǎ"
+    },
+    {
+     "hz": "忙",
+     "py": "máng"
+    },
+    {
+     "hz": "到",
+     "py": "dào"
+    },
+    {
+     "hz": "晚上",
+     "py": "wǎn shàng"
+    },
+    {
+     "hz": "看着",
+     "py": "kàn zhe"
+    },
+    {
+     "hz": "就是",
+     "py": "jiù shì"
+    },
+    {
+     "hz": "班味",
+     "py": "bān wèi"
+    }
+   ]
+  },
+  {
+   "hz": "小美说“那星期六一起喝茶，去班味，再看电影，怎么样？”",
+   "py": "Xiǎo Měi shuō “nà xīng qī liù yì qǐ hē chá，qù bān wèi，zài kàn diàn yǐng，zěn me yàng？”",
+   "en": "Xiaomei said, “Then let’s have tea on Saturday to get rid of the office vibe, and watch a movie too. How about it?”",
+   "audio": "7442c66f459b.mp3",
+   "words": [
+    {
+     "hz": "小美",
+     "py": "Xiǎo Měi"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "那",
+     "py": "nà"
+    },
+    {
+     "hz": "星期六",
+     "py": "xīng qī liù"
+    },
+    {
+     "hz": "一起",
+     "py": "yì qǐ"
+    },
+    {
+     "hz": "喝茶",
+     "py": "hē chá"
     },
     {
      "hz": "去",
      "py": "qù"
     },
     {
-     "hz": "店里",
-     "py": "diàn lǐ"
-    },
-    {
-     "hz": "吃饭",
-     "py": "chī fàn"
+     "hz": "班味",
+     "py": "bān wèi"
     },
     {
      "hz": "再",
      "py": "zài"
     },
     {
-     "hz": "看电影",
-     "py": "kàn diàn yǐng"
+     "hz": "看",
+     "py": "kàn"
+    },
+    {
+     "hz": "电影",
+     "py": "diàn yǐng"
+    },
+    {
+     "hz": "怎么样",
+     "py": "zěn me yàng"
     }
    ]
   },
   {
-   "hz": "他说“有，但我今天工作太多，好累啊。”",
-   "py": "Tā shuō “yǒu，dàn wǒ jīn tiān gōng zuò tài duō，hǎo lèi a。”",
-   "en": "He said, “I am, but I had so much work today. I’m exhausted.”",
-   "audio": "e7e02e09105d.mp3",
+   "hz": "小亮说“先问问那家店，吃的东西不烧心，老板也实在。”",
+   "py": "Xiǎo Liàng shuō “xiān wèn wen nà jiā diàn，chī de dōng xi bù shāo xīn，lǎo bǎn yě shí zài。”",
+   "en": "Xiaoliang said, “Let’s ask about that place first. Its food is worry-free, and the owner is honest too.”",
+   "audio": "3bfcd6e36ec3.mp3",
    "words": [
     {
-     "hz": "他",
-     "py": "tā"
+     "hz": "小亮",
+     "py": "Xiǎo Liàng"
     },
     {
      "hz": "说",
      "py": "shuō"
     },
     {
-     "hz": "有",
-     "py": "yǒu"
+     "hz": "先",
+     "py": "xiān"
     },
     {
-     "hz": "但",
-     "py": "dàn"
+     "hz": "问问",
+     "py": "wèn wen"
+    },
+    {
+     "hz": "那家店",
+     "py": "nà jiā diàn"
+    },
+    {
+     "hz": "吃的",
+     "py": "chī de"
+    },
+    {
+     "hz": "东西",
+     "py": "dōng xi"
+    },
+    {
+     "hz": "不烧心",
+     "py": "bù shāo xīn"
+    },
+    {
+     "hz": "老板",
+     "py": "lǎo bǎn"
+    },
+    {
+     "hz": "也",
+     "py": "yě"
+    },
+    {
+     "hz": "实在",
+     "py": "shí zài"
+    }
+   ]
+  },
+  {
+   "hz": "小明说“好啊，我只想坐着，什么也不想，手机也不看。”",
+   "py": "Xiǎo Míng shuō “hǎo a，wǒ zhǐ xiǎng zuò zhe，shén me yě bù xiǎng，shǒu jī yě bù kàn。”",
+   "en": "Xiaoming said, “Sure. I just want to sit there, think about nothing, and not even look at my phone.”",
+   "audio": "7f3761783bbb.mp3",
+   "words": [
+    {
+     "hz": "小明",
+     "py": "Xiǎo Míng"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "好啊",
+     "py": "hǎo a"
     },
     {
      "hz": "我",
      "py": "wǒ"
+    },
+    {
+     "hz": "只想",
+     "py": "zhǐ xiǎng"
+    },
+    {
+     "hz": "坐着",
+     "py": "zuò zhe"
+    },
+    {
+     "hz": "什么",
+     "py": "shén me"
+    },
+    {
+     "hz": "也",
+     "py": "yě"
+    },
+    {
+     "hz": "不想",
+     "py": "bù xiǎng"
+    },
+    {
+     "hz": "手机",
+     "py": "shǒu jī"
+    },
+    {
+     "hz": "也",
+     "py": "yě"
+    },
+    {
+     "hz": "不看",
+     "py": "bù kàn"
+    }
+   ]
+  },
+  {
+   "hz": "小美说“听说公司今天开会，真的？我们可以早早走。”",
+   "py": "Xiǎo Měi shuō “tīng shuō gōng sī jīn tiān kāi huì，zhēn de？wǒ men kě yǐ zǎo zǎo zǒu。”",
+   "en": "Xiaomei said, “I heard the company has a meeting today. Really? Then we can leave early.”",
+   "audio": "10035fcfb416.mp3",
+   "words": [
+    {
+     "hz": "小美",
+     "py": "Xiǎo Měi"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "听说",
+     "py": "tīng shuō"
+    },
+    {
+     "hz": "公司",
+     "py": "gōng sī"
     },
     {
      "hz": "今天",
      "py": "jīn tiān"
     },
     {
-     "hz": "工作",
-     "py": "gōng zuò"
+     "hz": "开会",
+     "py": "kāi huì"
     },
     {
-     "hz": "太多",
-     "py": "tài duō"
+     "hz": "真的",
+     "py": "zhēn de"
     },
     {
-     "hz": "好累",
-     "py": "hǎo lèi"
+     "hz": "我们",
+     "py": "wǒ men"
     },
     {
-     "hz": "啊",
-     "py": "a"
+     "hz": "可以",
+     "py": "kě yǐ"
+    },
+    {
+     "hz": "早早",
+     "py": "zǎo zǎo"
+    },
+    {
+     "hz": "走",
+     "py": "zǒu"
     }
    ]
   },
   {
-   "hz": "她说“我很累，但这家店菜夯爆了，去吧。”",
-   "py": "Tā shuō “wǒ hěn lèi，dàn zhè jiā diàn cài hāng bào le，qù ba。”",
-   "en": "She said, “I’m tired too, but this restaurant’s food is absolutely top-tier. Let’s go.”",
-   "audio": "ce545d29cf9f.mp3",
+   "hz": "小亮说“不是，下星期才开会，今天还得上班。我们先笑一会儿。”",
+   "py": "Xiǎo Liàng shuō “bù shì，xià xīng qī cái kāi huì，jīn tiān hái děi shàng bān。wǒ men xiān xiào yí huìr。”",
+   "en": "Xiaoliang said, “No, the meeting is next week. We still have to work today. Let’s laugh for a little while first.”",
+   "audio": "49fa09d9659a.mp3",
    "words": [
     {
-     "hz": "她",
-     "py": "tā"
+     "hz": "小亮",
+     "py": "Xiǎo Liàng"
     },
     {
      "hz": "说",
      "py": "shuō"
     },
     {
-     "hz": "我",
-     "py": "wǒ"
+     "hz": "不是",
+     "py": "bù shì"
     },
     {
-     "hz": "很累",
-     "py": "hěn lèi"
+     "hz": "下星期",
+     "py": "xià xīng qī"
     },
     {
-     "hz": "但",
-     "py": "dàn"
+     "hz": "才",
+     "py": "cái"
     },
     {
-     "hz": "这家",
-     "py": "zhè jiā"
+     "hz": "开会",
+     "py": "kāi huì"
     },
     {
-     "hz": "店",
-     "py": "diàn"
+     "hz": "今天",
+     "py": "jīn tiān"
     },
     {
-     "hz": "菜",
-     "py": "cài"
+     "hz": "还得",
+     "py": "hái děi"
     },
     {
-     "hz": "夯爆了",
-     "py": "hāng bào le"
+     "hz": "上班",
+     "py": "shàng bān"
     },
     {
-     "hz": "去",
-     "py": "qù"
+     "hz": "我们",
+     "py": "wǒ men"
     },
     {
-     "hz": "吧",
-     "py": "ba"
+     "hz": "先",
+     "py": "xiān"
+    },
+    {
+     "hz": "笑",
+     "py": "xiào"
+    },
+    {
+     "hz": "一会儿",
+     "py": "yí huìr"
     }
    ]
   },
   {
-   "hz": "我说“我手搓了一个图，请看。”",
-   "py": "Wǒ shuō “wǒ shǒu cuō le yí ge tú，qǐng kàn。”",
-   "en": "I said, “I made a picture by hand. Take a look.”",
-   "audio": "f02c64c119da.mp3",
+   "hz": "牛马、班味、不烧心。",
+   "py": "niú mǎ, bān wèi, bù shāo xīn.",
+   "en": "Slang recap: 牛马 = workhorse; overworked drone (self-mocking); 班味 = the worn-out 'office worker' look/vibe; 不烧心 = reliable, worry-free, no nasty surprises",
+   "audio": "ef358b39e0b6.mp3",
    "words": [
     {
-     "hz": "我",
-     "py": "wǒ"
+     "hz": "牛马",
+     "py": "niú mǎ"
     },
     {
-     "hz": "说",
-     "py": "shuō"
+     "hz": "班味",
+     "py": "bān wèi"
     },
     {
-     "hz": "我",
-     "py": "wǒ"
-    },
-    {
-     "hz": "手搓",
-     "py": "shǒu cuō"
-    },
-    {
-     "hz": "了",
-     "py": "le"
-    },
-    {
-     "hz": "一个",
-     "py": "yí ge"
-    },
-    {
-     "hz": "图",
-     "py": "tú"
-    },
-    {
-     "hz": "请",
-     "py": "qǐng"
-    },
-    {
-     "hz": "看",
-     "py": "kàn"
-    }
-   ]
-  },
-  {
-   "hz": "他说“这个图你手搓？太好了。”",
-   "py": "Tā shuō “zhè ge tú nǐ shǒu cuō？tài hǎo le。”",
-   "en": "He said, “You made this picture by hand? That’s great.”",
-   "audio": "0bbeb6e4e922.mp3",
-   "words": [
-    {
-     "hz": "他",
-     "py": "tā"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    },
-    {
-     "hz": "这个",
-     "py": "zhè ge"
-    },
-    {
-     "hz": "图",
-     "py": "tú"
-    },
-    {
-     "hz": "你",
-     "py": "nǐ"
-    },
-    {
-     "hz": "手搓",
-     "py": "shǒu cuō"
-    },
-    {
-     "hz": "太好了",
-     "py": "tài hǎo le"
-    }
-   ]
-  },
-  {
-   "hz": "她说“吃饭就回家，爱你老己，明天见。”",
-   "py": "Tā shuō “chī fàn jiù huí jiā，ài nǐ lǎo jǐ，míng tiān jiàn。”",
-   "en": "She said, “After eating, let’s go home. Love you, me. See you tomorrow.”",
-   "audio": "a9a72a7f7020.mp3",
-   "words": [
-    {
-     "hz": "她",
-     "py": "tā"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    },
-    {
-     "hz": "吃饭",
-     "py": "chī fàn"
-    },
-    {
-     "hz": "就",
-     "py": "jiù"
-    },
-    {
-     "hz": "回家",
-     "py": "huí jiā"
-    },
-    {
-     "hz": "爱你老己",
-     "py": "ài nǐ lǎo jǐ"
-    },
-    {
-     "hz": "明天",
-     "py": "míng tiān"
-    },
-    {
-     "hz": "见",
-     "py": "jiàn"
-    }
-   ]
-  },
-  {
-   "hz": "夯爆了、爱你老己、手搓。",
-   "py": "hāng bào le, ài nǐ lǎo jǐ, shǒu cuō.",
-   "en": "Slang recap: 夯爆了 = absolutely top-tier; amazing; 爱你老己 = love you, me (be kind to yourself); 手搓 = handmade, done by hand (not AI)",
-   "audio": "f0a7f2ab8b25.mp3",
-   "words": [
-    {
-     "hz": "夯爆了",
-     "py": "hāng bào le"
-    },
-    {
-     "hz": "爱你老己",
-     "py": "ài nǐ lǎo jǐ"
-    },
-    {
-     "hz": "手搓",
-     "py": "shǒu cuō"
+     "hz": "不烧心",
+     "py": "bù shāo xīn"
     }
    ],
    "recap": true
