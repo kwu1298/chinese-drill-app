@@ -291,20 +291,20 @@
    "audio": "bea967b450e2.mp3"
   },
   "买": {
-   "say": "「买」，买菜的买。下面头发的头。",
+   "say": "「买」，买菜的买。下面手指头的头。",
    "en": "买 mǎi: 头 tóu (bottom)",
    "py": "mǎi",
    "parts": [
     {
      "hz": "头",
-     "name": "头发的头",
+     "name": "手指头的头",
      "pos": "bottom",
      "role": null,
      "py": "tóu",
      "en": "head"
     }
    ],
-   "audio": "a3c45ec2c08b.mp3"
+   "audio": "e2356e0235af.mp3"
   },
   "了": {
    "say": "「了」，了解的了。",
@@ -4634,7 +4634,7 @@
    "audio": "37119ceebb1f.mp3"
   },
   "实": {
-   "say": "「实」，其实的实。上面宝盖头，下面头发的头。",
+   "say": "「实」，其实的实。上面宝盖头，下面手指头的头。",
    "en": "实 shí: 宀 roof (top) + 头 tóu (bottom)",
    "py": "shí",
    "parts": [
@@ -4648,14 +4648,14 @@
     },
     {
      "hz": "头",
-     "name": "头发的头",
+     "name": "手指头的头",
      "pos": "bottom",
      "role": null,
      "py": "tóu",
      "en": "head"
     }
    ],
-   "audio": "8d3a5e7b430e.mp3"
+   "audio": "857d8ebc2b31.mp3"
   },
   "客": {
    "say": "「客」，客人的客。上面宝盖头，下面各种的各。「各」提示读音。",
@@ -15829,1762 +15829,1762 @@
   "一下": {
    "say": "「一下」——一直的一，下午的下。",
    "en": "一 as in 一直 · 下 as in 下午",
-   "audio": null
+   "audio": "48ae2aa0881a.mp3"
   },
   "一个半小时": {
    "say": "「一个半小时」。",
    "en": "一个半小时 yí ge bàn xiǎoshí",
-   "audio": null
+   "audio": "c7d1262b753a.mp3"
   },
   "一些": {
    "say": "「一些」——一直的一，这些的些。",
    "en": "一 as in 一直 · 些 as in 这些",
-   "audio": null
+   "audio": "101a3ea5f35d.mp3"
   },
   "一件": {
    "say": "「一件」——一直的一，事件的件。",
    "en": "一 as in 一直 · 件 as in 事件",
-   "audio": null
+   "audio": "612513ab57bf.mp3"
   },
   "一会儿": {
    "say": "「一会儿」——一直的一，会议的会。",
    "en": "一 as in 一直 · 会 as in 会议",
-   "audio": null
+   "audio": "e66c5ac31783.mp3"
   },
   "一位老人": {
    "say": "「一位老人」——一直的一，位置的位，老师的老，客人的人。",
    "en": "一 as in 一直 · 位 as in 位置 · 老 as in 老师 · 人 as in 客人",
-   "audio": null
+   "audio": "e8c4deb64afc.mp3"
   },
   "一共": {
    "say": "「一共」——一直的一，共同的共。",
    "en": "一 as in 一直 · 共 as in 共同",
-   "audio": null
+   "audio": "03bc4212ed8c.mp3"
   },
   "一共多少钱": {
    "say": "「一共多少钱」。",
    "en": "一共多少钱 yígòng duōshao qián",
-   "audio": null
+   "audio": "deb857b6a866.mp3"
   },
   "一刻钟": {
    "say": "「一刻钟」——一直的一，时刻的刻，分钟的钟。",
    "en": "一 as in 一直 · 刻 as in 时刻 · 钟 as in 分钟",
-   "audio": null
+   "audio": "25ce3de36710.mp3"
   },
   "一千": {
    "say": "「一千」——一直的一，千万的千。",
    "en": "一 as in 一直 · 千 as in 千万",
-   "audio": null
+   "audio": "c4259e2ca84c.mp3"
   },
   "一双筷子": {
    "say": "「一双筷子」——一直的一，双方的双，碗筷的筷，桌子的子。",
    "en": "一 as in 一直 · 双 as in 双方 · 筷 as in 碗筷 · 子 as in 桌子",
-   "audio": null
+   "audio": "96328cb2602b.mp3"
   },
   "一定": {
    "say": "「一定」——一直的一，决定的定。",
    "en": "一 as in 一直 · 定 as in 决定",
-   "audio": null
+   "audio": "78387cb8a4de.mp3"
   },
   "一定要来": {
    "say": "「一定要来」——一直的一，决定的定，需要的要，回来的来。",
    "en": "一 as in 一直 · 定 as in 决定 · 要 as in 需要 · 来 as in 回来",
-   "audio": null
+   "audio": "ec3b04233fa4.mp3"
   },
   "一张照片": {
    "say": "「一张照片」——一直的一，张开的张，照顾的照，相片的片。",
    "en": "一 as in 一直 · 张 as in 张开 · 照 as in 照顾 · 片 as in 相片",
-   "audio": null
+   "audio": "53f19860aaf8.mp3"
   },
   "一把伞": {
    "say": "「一把伞」——一直的一，把手的把，雨伞的伞。",
    "en": "一 as in 一直 · 把 as in 把手 · 伞 as in 雨伞",
-   "audio": null
+   "audio": "d48817436ea3.mp3"
   },
   "一斤": {
    "say": "「一斤」——一直的一，公斤的斤。",
    "en": "一 as in 一直 · 斤 as in 公斤",
-   "audio": null
+   "audio": "f0657afa5549.mp3"
   },
   "一本书": {
    "say": "「一本书」——一直的一，本地的本，看书的书。",
    "en": "一 as in 一直 · 本 as in 本地 · 书 as in 看书",
-   "audio": null
+   "audio": "b823d3c4440f.mp3"
   },
   "一条裙子": {
    "say": "「一条裙子」——一直的一，面条的条，长裙的裙，桌子的子。",
    "en": "一 as in 一直 · 条 as in 面条 · 裙 as in 长裙 · 子 as in 桌子",
-   "audio": null
+   "audio": "4d89e26201a0.mp3"
   },
   "一条裤子": {
    "say": "「一条裤子」——一直的一，面条的条，短裤的裤，桌子的子。",
    "en": "一 as in 一直 · 条 as in 面条 · 裤 as in 短裤 · 子 as in 桌子",
-   "audio": null
+   "audio": "8950059e9cb9.mp3"
   },
   "一样": {
    "say": "「一样」——一直的一，怎么样的样。",
    "en": "一 as in 一直 · 样 as in 怎么样",
-   "audio": null
+   "audio": "8d19e64240bb.mp3"
   },
   "一次": {
    "say": "「一次」——一直的一，每次的次。",
    "en": "一 as in 一直 · 次 as in 每次",
-   "audio": null
+   "audio": "6215bd1167f2.mp3"
   },
   "一段时间": {
    "say": "「一段时间」——一直的一，阶段的段，时候的时，房间的间。",
    "en": "一 as in 一直 · 段 as in 阶段 · 时 as in 时候 · 间 as in 房间",
-   "audio": null
+   "audio": "753a8b7ef563.mp3"
   },
   "一点儿": {
    "say": "「一点儿」——一直的一，有点儿的点。",
    "en": "一 as in 一直 · 点 as in 有点儿",
-   "audio": null
+   "audio": "29a3a3d9c48a.mp3"
   },
   "一瓶啤酒": {
    "say": "「一瓶啤酒」——一直的一，瓶子的瓶，啤酒肚的啤，白酒的酒。",
    "en": "一 as in 一直 · 瓶 as in 瓶子 · 啤 as in 啤酒肚 · 酒 as in 白酒",
-   "audio": null
+   "audio": "cd047fcf7926.mp3"
   },
   "一百": {
    "say": "「一百」——一直的一，百姓的百。",
    "en": "一 as in 一直 · 百 as in 百姓",
-   "audio": null
+   "audio": "82d6fb042556.mp3"
   },
   "一直": {
    "say": "「一直」——一些的一，直接的直。",
    "en": "一 as in 一些 · 直 as in 直接",
-   "audio": null
+   "audio": "ecd5fcf14f9c.mp3"
   },
   "一直走": {
    "say": "「一直走」——一些的一，直接的直，走路的走。",
    "en": "一 as in 一些 · 直 as in 直接 · 走 as in 走路",
-   "audio": null
+   "audio": "55546b025df9.mp3"
   },
   "一碗米饭": {
    "say": "「一碗米饭」——一直的一，饭碗的碗，大米的米，吃饭的饭。",
    "en": "一 as in 一直 · 碗 as in 饭碗 · 米 as in 大米 · 饭 as in 吃饭",
-   "audio": null
+   "audio": "9cf5d5aa0108.mp3"
   },
   "一米八": {
    "say": "「一米八」——一直的一，米饭的米，八十的八。",
    "en": "一 as in 一直 · 米 as in 米饭 · 八 as in 八十",
-   "audio": null
+   "audio": "921dc6f9d153.mp3"
   },
   "一般": {
    "say": "「一般」——一直的一，般配的般。",
    "en": "一 as in 一直 · 般 as in 般配",
-   "audio": null
+   "audio": "22c177bbd519.mp3"
   },
   "一般来说": {
    "say": "「一般来说」——一直的一，般配的般，回来的来，说话的说。",
    "en": "一 as in 一直 · 般 as in 般配 · 来 as in 回来 · 说 as in 说话",
-   "audio": null
+   "audio": "5cd5fd4a2c8c.mp3"
   },
   "一行": {
    "say": "「一行」——一直的一，旅行的行。",
    "en": "一 as in 一直 · 行 as in 旅行",
-   "audio": null
+   "audio": "03062066a46a.mp3"
   },
   "一起": {
    "say": "「一起」——一直的一，起床的起。",
    "en": "一 as in 一直 · 起 as in 起床",
-   "audio": null
+   "audio": "20edd13aa6ed.mp3"
   },
   "一起读": {
    "say": "「一起读」——一直的一，起床的起，读书的读。",
    "en": "一 as in 一直 · 起 as in 起床 · 读 as in 读书",
-   "audio": null
+   "audio": "966038fbe352.mp3"
   },
   "一辆出租车": {
    "say": "「一辆出租车」。",
    "en": "一辆出租车 yí liàng chūzūchē",
-   "audio": null
+   "audio": "352553a40915.mp3"
   },
   "一边": {
    "say": "「一边」——一直的一，外边的边。",
    "en": "一 as in 一直 · 边 as in 外边",
-   "audio": null
+   "audio": "04cf2a193972.mp3"
   },
   "一边走一边说": {
    "say": "「一边走一边说」。",
    "en": "一边走一边说 yìbiān zǒu yìbiān shuō",
-   "audio": null
+   "audio": "981f51a4cdf8.mp3"
   },
   "丈夫": {
    "say": "「丈夫」——丈母娘的丈，夫妻的夫。",
    "en": "丈 as in 丈母娘 · 夫 as in 夫妻",
-   "audio": null
+   "audio": "cf66e941c711.mp3"
   },
   "三十分钟": {
    "say": "「三十分钟」——三次的三，十月的十，分开的分，闹钟的钟。",
    "en": "三 as in 三次 · 十 as in 十月 · 分 as in 分开 · 钟 as in 闹钟",
-   "audio": null
+   "audio": "5f2f50f1f755.mp3"
   },
   "三点来钟": {
    "say": "「三点来钟」——三十的三，一点儿的点，回来的来，分钟的钟。",
    "en": "三 as in 三十 · 点 as in 一点儿 · 来 as in 回来 · 钟 as in 分钟",
-   "audio": null
+   "audio": "d1fab48419fe.mp3"
   },
   "上午": {
    "say": "「上午」——上课的上，中午的午。",
    "en": "上 as in 上课 · 午 as in 中午",
-   "audio": null
+   "audio": "5c4c445d27ab.mp3"
   },
   "上楼": {
    "say": "「上楼」——上课的上，楼上的楼。",
    "en": "上 as in 上课 · 楼 as in 楼上",
-   "audio": null
+   "audio": "a301de41024c.mp3"
   },
   "上班": {
    "say": "「上班」——上课的上，班级的班。",
    "en": "上 as in 上课 · 班 as in 班级",
-   "audio": null
+   "audio": "d6463c4b9cb8.mp3"
   },
   "上班迟到": {
    "say": "「上班迟到」——上课的上，班级的班，迟早的迟，到了的到。",
    "en": "上 as in 上课 · 班 as in 班级 · 迟 as in 迟早 · 到 as in 到了",
-   "audio": null
+   "audio": "f7ef8f3b2002.mp3"
   },
   "上网": {
    "say": "「上网」——上课的上，网球的网。",
    "en": "上 as in 上课 · 网 as in 网球",
-   "audio": null
+   "audio": "65ab916cbc2b.mp3"
   },
   "上课": {
    "say": "「上课」——上午的上，课文的课。",
    "en": "上 as in 上午 · 课 as in 课文",
-   "audio": null
+   "audio": "8e29b6e2e197.mp3"
   },
   "下午": {
    "say": "「下午」——一下的下，上午的午。",
    "en": "下 as in 一下 · 午 as in 上午",
-   "audio": null
+   "audio": "ecb537ab4d94.mp3"
   },
   "下课": {
    "say": "「下课」——一下的下，上课的课。",
    "en": "下 as in 一下 · 课 as in 上课",
-   "audio": null
+   "audio": "a37e45f16b56.mp3"
   },
   "下雨": {
    "say": "「下雨」——一下的下，雨水的雨。",
    "en": "下 as in 一下 · 雨 as in 雨水",
-   "audio": null
+   "audio": "29f96be53ee5.mp3"
   },
   "下雪": {
    "say": "「下雪」——一下的下，滑雪的雪。",
    "en": "下 as in 一下 · 雪 as in 滑雪",
-   "audio": null
+   "audio": "c35f5aa7cfe3.mp3"
   },
   "下面": {
    "say": "「下面」——一下的下，面包的面。",
    "en": "下 as in 一下 · 面 as in 面包",
-   "audio": null
+   "audio": "963a30eece6a.mp3"
   },
   "不但": {
    "say": "「不但」——不客气的不，但是的但。",
    "en": "不 as in 不客气 · 但 as in 但是",
-   "audio": null
+   "audio": "621411145f4b.mp3"
   },
   "不冷不热": {
    "say": "「不冷不热」——不客气的不，冷水的冷，热水的热。",
    "en": "不 as in 不客气 · 冷 as in 冷水 · 热 as in 热水",
-   "audio": null
+   "audio": "8191870d782b.mp3"
   },
   "不到长城非好汉": {
    "say": "「不到长城非好汉」。",
    "en": "不到长城非好汉 bú dào Chángchéng fēi hǎohàn",
-   "audio": null
+   "audio": "e49c32fd1826.mp3"
   },
   "不同意": {
    "say": "「不同意」——不客气的不，同学的同，意思的意。",
    "en": "不 as in 不客气 · 同 as in 同学 · 意 as in 意思",
-   "audio": null
+   "audio": "01b846d7ee9b.mp3"
   },
   "不太好": {
    "say": "「不太好」——不客气的不，太阳的太，好吃的好。",
    "en": "不 as in 不客气 · 太 as in 太阳 · 好 as in 好吃",
-   "audio": null
+   "audio": "cfaab5ba721b.mp3"
   },
   "不客气": {
    "say": "「不客气」——对不起的不，客人的客，天气的气。",
    "en": "不 as in 对不起 · 客 as in 客人 · 气 as in 天气",
-   "audio": null
+   "audio": "60c209334ee3.mp3"
   },
   "不少": {
    "say": "「不少」——不客气的不，多少的少。",
    "en": "不 as in 不客气 · 少 as in 多少",
-   "audio": null
+   "audio": "10ac2d68f727.mp3"
   },
   "不想要": {
    "say": "「不想要」——不客气的不，想到的想，需要的要。",
    "en": "不 as in 不客气 · 想 as in 想到 · 要 as in 需要",
-   "audio": null
+   "audio": "5bfbf638d9aa.mp3"
   },
   "不用谢": {
    "say": "「不用谢」——不客气的不，使用的用，谢谢的谢。",
    "en": "不 as in 不客气 · 用 as in 使用 · 谢 as in 谢谢",
-   "audio": null
+   "audio": "203479f311dd.mp3"
   },
   "不知道": {
    "say": "「不知道」——不客气的不，知识的知，街道的道。",
    "en": "不 as in 不客气 · 知 as in 知识 · 道 as in 街道",
-   "audio": null
+   "audio": "fada177d3167.mp3"
   },
   "不舒服": {
    "say": "「不舒服」——不客气的不，舒心的舒，衣服的服。",
    "en": "不 as in 不客气 · 舒 as in 舒心 · 服 as in 衣服",
-   "audio": null
+   "audio": "f3ea7ccd2594.mp3"
   },
   "不谢": {
    "say": "「不谢」——不客气的不，谢谢的谢。",
    "en": "不 as in 不客气 · 谢 as in 谢谢",
-   "audio": null
+   "audio": "a58c691058c3.mp3"
   },
   "不远": {
    "say": "「不远」——不客气的不，永远的远。",
    "en": "不 as in 不客气 · 远 as in 永远",
-   "audio": null
+   "audio": "5ee56f3d6233.mp3"
   },
   "不错": {
    "say": "「不错」——不客气的不，错过的错。",
    "en": "不 as in 不客气 · 错 as in 错过",
-   "audio": null
+   "audio": "9c2cbe1122ae.mp3"
   },
   "世界": {
    "say": "「世界」——世上的世，界面的界。",
    "en": "世 as in 世上 · 界 as in 界面",
-   "audio": null
+   "audio": "eafa365b0c08.mp3"
   },
   "东京": {
    "say": "「东京」——东西的东，北京的京。",
    "en": "东 as in 东西 · 京 as in 北京",
-   "audio": null
+   "audio": "caad73151a81.mp3"
   },
   "东西": {
    "say": "「东西」——东京的东，西瓜的西。",
    "en": "东 as in 东京 · 西 as in 西瓜",
-   "audio": null
+   "audio": "93e367afc033.mp3"
   },
   "丢人": {
    "say": "「丢人」——丢脸的丢，客人的人。",
    "en": "丢 as in 丢脸 · 人 as in 客人",
-   "audio": null
+   "audio": "545918ca9cbc.mp3"
   },
   "丢脸": {
    "say": "「丢脸」——丢人的丢，洗脸的脸。",
    "en": "丢 as in 丢人 · 脸 as in 洗脸",
-   "audio": null
+   "audio": "dd58d8a14fc8.mp3"
   },
   "两个儿子": {
    "say": "「两个儿子」——两边的两，每个的个，女儿的儿，桌子的子。",
    "en": "两 as in 两边 · 个 as in 每个 · 儿 as in 女儿 · 子 as in 桌子",
-   "audio": null
+   "audio": "6f5da067db18.mp3"
   },
   "两袖清风": {
    "say": "「两袖清风」——两边的两，袖子的袖，清楚的清，刮风的风。",
    "en": "两 as in 两边 · 袖 as in 袖子 · 清 as in 清楚 · 风 as in 刮风",
-   "audio": null
+   "audio": "566c47550b97.mp3"
   },
   "个子": {
    "say": "「个子」——每个的个，桌子的子。",
    "en": "个 as in 每个 · 子 as in 桌子",
-   "audio": null
+   "audio": "8479e953566b.mp3"
   },
   "个子很高": {
    "say": "「个子很高」——每个的个，桌子的子，很是的很，高兴的高。",
    "en": "个 as in 每个 · 子 as in 桌子 · 很 as in 很是 · 高 as in 高兴",
-   "audio": null
+   "audio": "def4164c3d9a.mp3"
   },
   "中午": {
    "say": "「中午」——中国的中，上午的午。",
    "en": "中 as in 中国 · 午 as in 上午",
-   "audio": null
+   "audio": "5bdf460dda4e.mp3"
   },
   "中国": {
    "say": "「中国」——中午的中，国家的国。",
    "en": "中 as in 中午 · 国 as in 国家",
-   "audio": null
+   "audio": "ca73359c3c13.mp3"
   },
   "中国文化": {
    "say": "「中国文化」——中午的中，国家的国，中文的文，变化的化。",
    "en": "中 as in 中午 · 国 as in 国家 · 文 as in 中文 · 化 as in 变化",
-   "audio": null
+   "audio": "e6e3a36f1008.mp3"
   },
   "中国结": {
    "say": "「中国结」——中午的中，国家的国，结婚的结。",
    "en": "中 as in 中午 · 国 as in 国家 · 结 as in 结婚",
-   "audio": null
+   "audio": "5b6c43e7601d.mp3"
   },
   "中国菜": {
    "say": "「中国菜」——中午的中，国家的国，菜单的菜。",
    "en": "中 as in 中午 · 国 as in 国家 · 菜 as in 菜单",
-   "audio": null
+   "audio": "e12cb12b7b21.mp3"
   },
   "中间": {
    "say": "「中间」——中国的中，时间的间。",
    "en": "中 as in 中国 · 间 as in 时间",
-   "audio": null
+   "audio": "4a070171b4f2.mp3"
   },
   "中饭": {
    "say": "「中饭」——中国的中，吃饭的饭。",
    "en": "中 as in 中国 · 饭 as in 吃饭",
-   "audio": null
+   "audio": "42741045f2d5.mp3"
   },
   "为了": {
-   "say": "「为了」——为什么的为，除了的了。",
-   "en": "为 as in 为什么 · 了 as in 除了",
-   "audio": null
+   "say": "「为了」——为什么的为，不了的了。",
+   "en": "为 as in 为什么 · 了 as in 不了",
+   "audio": "40dc000bbaf3.mp3"
   },
   "为什么": {
    "say": "「为什么」——因为的为，怎么的么。",
    "en": "为 as in 因为 · 么 as in 怎么",
-   "audio": null
+   "audio": "2a418679e96e.mp3"
   },
   "为你高兴": {
    "say": "「为你高兴」——为什么的为，你好的你，提高的高，感兴趣的兴。",
    "en": "为 as in 为什么 · 你 as in 你好 · 高 as in 提高 · 兴 as in 感兴趣",
-   "audio": null
+   "audio": "eb89ba88be5b.mp3"
   },
   "主人": {
    "say": "「主人」——主要的主，客人的人。",
    "en": "主 as in 主要 · 人 as in 客人",
-   "audio": null
+   "audio": "b320e3e70972.mp3"
   },
   "主菜": {
    "say": "「主菜」——主人的主，菜单的菜。",
    "en": "主 as in 主人 · 菜 as in 菜单",
-   "audio": null
+   "audio": "8d16514e7f29.mp3"
   },
   "主要": {
    "say": "「主要」——主人的主，需要的要。",
    "en": "主 as in 主人 · 要 as in 需要",
-   "audio": null
+   "audio": "1473dbc5ee36.mp3"
   },
   "举行": {
    "say": "「举行」——举手的举，旅行的行。",
    "en": "举 as in 举手 · 行 as in 旅行",
-   "audio": null
+   "audio": "f10247af2411.mp3"
   },
   "乐器": {
    "say": "「乐器」——音乐的乐，机器的器。",
    "en": "乐 as in 音乐 · 器 as in 机器",
-   "audio": null
+   "audio": "5b71b5042158.mp3"
   },
   "习惯": {
    "say": "「习惯」——学习的习，惯例的惯。",
    "en": "习 as in 学习 · 惯 as in 惯例",
-   "audio": null
+   "audio": "524bb4ff3a03.mp3"
   },
   "乡下人": {
    "say": "「乡下人」——家乡的乡，一下的下，客人的人。",
    "en": "乡 as in 家乡 · 下 as in 一下 · 人 as in 客人",
-   "audio": null
+   "audio": "b38f12ad8172.mp3"
   },
   "书店": {
    "say": "「书店」——看书的书，商店的店。",
    "en": "书 as in 看书 · 店 as in 商店",
-   "audio": null
+   "audio": "2c3df7c56371.mp3"
   },
   "买饮料": {
    "say": "「买饮料」——买菜的买，饮水的饮，材料的料。",
    "en": "买 as in 买菜 · 饮 as in 饮水 · 料 as in 材料",
-   "audio": null
+   "audio": "c39ab6caded8.mp3"
   },
   "了解": {
    "say": "「了解」——不了的了，解决的解。",
    "en": "了 as in 不了 · 解 as in 解决",
-   "audio": null
+   "audio": "ed26f57121a7.mp3"
   },
   "事情": {
    "say": "「事情」——同事的事，心情的情。",
    "en": "事 as in 同事 · 情 as in 心情",
-   "audio": null
+   "audio": "c31d7da883a7.mp3"
   },
   "二十五号": {
    "say": "「二十五号」——二月的二，十分的十，五月的五，号码的号。",
    "en": "二 as in 二月 · 十 as in 十分 · 五 as in 五月 · 号 as in 号码",
-   "audio": null
+   "audio": "4d9b78db4c12.mp3"
   },
   "互相": {
    "say": "「互相」——相互的互，相信的相。",
    "en": "互 as in 相互 · 相 as in 相信",
-   "audio": null
+   "audio": "314d8b66fb61.mp3"
   },
   "五十步笑百步": {
    "say": "「五十步笑百步」。",
    "en": "五十步笑百步 wǔshí bù xiào bǎi bù",
-   "audio": null
+   "audio": "186bdc112a39.mp3"
   },
   "亲情": {
    "say": "「亲情」——亲人的亲，心情的情。",
    "en": "亲 as in 亲人 · 情 as in 心情",
-   "audio": null
+   "audio": "8b70cef050af.mp3"
   },
   "什么": {
    "say": "「什么」——怎么的么。",
    "en": "么 as in 怎么",
-   "audio": null
+   "audio": "3ce67a8d9232.mp3"
   },
   "今天": {
    "say": "「今天」——今年的今，天气的天。",
    "en": "今 as in 今年 · 天 as in 天气",
-   "audio": null
+   "audio": "bcd03d812bb0.mp3"
   },
   "今年": {
    "say": "「今年」——今天的今，去年的年。",
    "en": "今 as in 今天 · 年 as in 去年",
-   "audio": null
+   "audio": "d335d9c8fbd7.mp3"
   },
   "介绍": {
    "say": "「介绍」——介意的介，绍兴的绍。",
    "en": "介 as in 介意 · 绍 as in 绍兴",
-   "audio": null
+   "audio": "fcf28b1696f0.mp3"
   },
   "从前": {
    "say": "「从前」——从来的从，前面的前。",
    "en": "从 as in 从来 · 前 as in 前面",
-   "audio": null
+   "audio": "6f10db4a45aa.mp3"
   },
   "以前": {
    "say": "「以前」——可以的以，前面的前。",
    "en": "以 as in 可以 · 前 as in 前面",
-   "audio": null
+   "audio": "18f3841b2ed0.mp3"
   },
   "以后": {
    "say": "「以后」——可以的以，后面的后。",
    "en": "以 as in 可以 · 后 as in 后面",
-   "audio": null
+   "audio": "5c8520a2dbcc.mp3"
   },
   "休息": {
    "say": "「休息」——休假的休，消息的息。",
    "en": "休 as in 休假 · 息 as in 消息",
-   "audio": null
+   "audio": "67e0d7ced733.mp3"
   },
   "会议": {
    "say": "「会议」——机会的会，建议的议。",
    "en": "会 as in 机会 · 议 as in 建议",
-   "audio": null
+   "audio": "ed954a7d078a.mp3"
   },
   "传奇": {
    "say": "「传奇」——传说的传，奇怪的奇。",
    "en": "传 as in 传说 · 奇 as in 奇怪",
-   "audio": null
+   "audio": "da46798d9f34.mp3"
   },
   "伯乐": {
-   "say": "「伯乐」——伯伯的伯，快乐的乐。",
-   "en": "伯 as in 伯伯 · 乐 as in 快乐",
-   "audio": null
+   "say": "「伯乐」——伯伯的伯。",
+   "en": "伯 as in 伯伯",
+   "audio": "661b357191b7.mp3"
   },
   "但是": {
    "say": "「但是」——不但的但，总是的是。",
    "en": "但 as in 不但 · 是 as in 总是",
-   "audio": null
+   "audio": "5c4bfa797c2d.mp3"
   },
   "体育": {
    "say": "「体育」——身体的体，教育的育。",
    "en": "体 as in 身体 · 育 as in 教育",
-   "audio": null
+   "audio": "c118b490579b.mp3"
   },
   "体育场": {
    "say": "「体育场」——身体的体，教育的育，市场的场。",
    "en": "体 as in 身体 · 育 as in 教育 · 场 as in 市场",
-   "audio": null
+   "audio": "0954a856ff0f.mp3"
   },
   "体育课": {
    "say": "「体育课」——身体的体，教育的育，上课的课。",
    "en": "体 as in 身体 · 育 as in 教育 · 课 as in 上课",
-   "audio": null
+   "audio": "6aabdd9710e1.mp3"
   },
   "作业": {
    "say": "「作业」——工作的作，毕业的业。",
    "en": "作 as in 工作 · 业 as in 毕业",
-   "audio": null
+   "audio": "edb268da4d35.mp3"
   },
   "作为": {
    "say": "「作为」——工作的作。",
    "en": "作 as in 工作",
-   "audio": null
+   "audio": "bd807136165a.mp3"
   },
   "你呢": {
    "say": "「你呢」——你好的你，着呢的呢。",
    "en": "你 as in 你好 · 呢 as in 着呢",
-   "audio": null
+   "audio": "fb04acdc4b73.mp3"
   },
   "你好吗": {
    "say": "「你好吗」——你们的你，不是吗的吗。",
    "en": "你 as in 你们 · 吗 as in 不是吗",
-   "audio": null
+   "audio": "340d1b6acaa2.mp3"
   },
   "你是谁": {
    "say": "「你是谁」——你好的你，但是的是，谁知道的谁。",
    "en": "你 as in 你好 · 是 as in 但是 · 谁 as in 谁知道",
-   "audio": null
+   "audio": "69ff5b3e2f4e.mp3"
   },
   "便宜": {
    "say": "「便宜」——宜家的宜。",
    "en": "宜 as in 宜家",
-   "audio": null
+   "audio": "dee3e5073d78.mp3"
   },
   "信用卡": {
    "say": "「信用卡」——相信的信，使用的用，卡片的卡。",
    "en": "信 as in 相信 · 用 as in 使用 · 卡 as in 卡片",
-   "audio": null
+   "audio": "db2bb6a19cd1.mp3"
   },
   "借给你": {
    "say": "「借给你」——借钱的借，送给的给，你好的你。",
    "en": "借 as in 借钱 · 给 as in 送给 · 你 as in 你好",
-   "audio": null
+   "audio": "0645772ce91e.mp3"
   },
   "做决定": {
    "say": "「做决定」——做饭的做，解决的决，一定的定。",
    "en": "做 as in 做饭 · 决 as in 解决 · 定 as in 一定",
-   "audio": null
+   "audio": "6cd19be1da67.mp3"
   },
   "做完": {
    "say": "「做完」——做饭的做，完全的完。",
    "en": "做 as in 做饭 · 完 as in 完全",
-   "audio": null
+   "audio": "8e334024774e.mp3"
   },
   "做饭": {
    "say": "「做饭」——做完的做，吃饭的饭。",
    "en": "做 as in 做完 · 饭 as in 吃饭",
-   "audio": null
+   "audio": "45dce237406c.mp3"
   },
   "停止": {
    "say": "「停止」——停车的停，禁止的止。",
    "en": "停 as in 停车 · 止 as in 禁止",
-   "audio": null
+   "audio": "408550d1ad7a.mp3"
   },
   "健康": {
    "say": "「健康」——健身的健，康复的康。",
    "en": "健 as in 健身 · 康 as in 康复",
-   "audio": null
+   "audio": "e05606a7ff4e.mp3"
   },
   "儿子": {
    "say": "「儿子」——女儿的儿，桌子的子。",
    "en": "儿 as in 女儿 · 子 as in 桌子",
-   "audio": null
+   "audio": "7764845aef45.mp3"
   },
   "先生": {
    "say": "「先生」——首先的先，医生的生。",
    "en": "先 as in 首先 · 生 as in 医生",
-   "audio": null
+   "audio": "030457bda459.mp3"
   },
   "免费": {
    "say": "「免费」——免得的免，费用的费。",
    "en": "免 as in 免得 · 费 as in 费用",
-   "audio": null
+   "audio": "adc4d774ead9.mp3"
   },
   "兔子": {
    "say": "「兔子」——兔年的兔，桌子的子。",
    "en": "兔 as in 兔年 · 子 as in 桌子",
-   "audio": null
+   "audio": "1e9ebd8688ed.mp3"
   },
   "公共汽车": {
    "say": "「公共汽车」——公司的公，一共的共，汽水的汽，开车的车。",
    "en": "公 as in 公司 · 共 as in 一共 · 汽 as in 汽水 · 车 as in 开车",
-   "audio": null
+   "audio": "e1d33dce89cd.mp3"
   },
   "公司": {
    "say": "「公司」——公园的公，司机的司。",
    "en": "公 as in 公园 · 司 as in 司机",
-   "audio": null
+   "audio": "560461b61b13.mp3"
   },
   "公园": {
    "say": "「公园」——公司的公，花园的园。",
    "en": "公 as in 公司 · 园 as in 花园",
-   "audio": null
+   "audio": "0cf0cb90d140.mp3"
   },
   "公斤": {
    "say": "「公斤」——公司的公，斤两的斤。",
    "en": "公 as in 公司 · 斤 as in 斤两",
-   "audio": null
+   "audio": "b5242614bf21.mp3"
   },
   "六口人": {
    "say": "「六口人」——六月的六，口渴的口，客人的人。",
    "en": "六 as in 六月 · 口 as in 口渴 · 人 as in 客人",
-   "audio": null
+   "audio": "873fea9041c9.mp3"
   },
   "关于": {
    "say": "「关于」——关系的关，终于的于。",
    "en": "关 as in 关系 · 于 as in 终于",
-   "audio": null
+   "audio": "91735648ae8f.mp3"
   },
   "关于这件事": {
    "say": "「关于这件事」。",
    "en": "关于这件事 guānyú zhè jiàn shì",
-   "audio": null
+   "audio": "0de4f6df76ce.mp3"
   },
   "关心": {
    "say": "「关心」——关系的关，放心的心。",
    "en": "关 as in 关系 · 心 as in 放心",
-   "audio": null
+   "audio": "fcdda7e4897d.mp3"
   },
   "关心别人": {
    "say": "「关心别人」——关系的关，放心的心，特别的别，客人的人。",
    "en": "关 as in 关系 · 心 as in 放心 · 别 as in 特别 · 人 as in 客人",
-   "audio": null
+   "audio": "5f9be94b63e6.mp3"
   },
   "关灯": {
    "say": "「关灯」——关系的关，开灯的灯。",
    "en": "关 as in 关系 · 灯 as in 开灯",
-   "audio": null
+   "audio": "74e7092c5033.mp3"
   },
   "关系": {
    "say": "「关系」——关心的关，系统的系。",
    "en": "关 as in 关心 · 系 as in 系统",
-   "audio": null
+   "audio": "7dfb507801d1.mp3"
   },
   "关系很好": {
    "say": "「关系很好」——关心的关，系统的系，很是的很，好吃的好。",
    "en": "关 as in 关心 · 系 as in 系统 · 很 as in 很是 · 好 as in 好吃",
-   "audio": null
+   "audio": "9ff0678b5913.mp3"
   },
   "关节": {
    "say": "「关节」——关系的关，季节的节。",
    "en": "关 as in 关系 · 节 as in 季节",
-   "audio": null
+   "audio": "66dc07af3363.mp3"
   },
   "其他": {
    "say": "「其他」——其实的其，他们的他。",
    "en": "其 as in 其实 · 他 as in 他们",
-   "audio": null
+   "audio": "c35ffc8e7478.mp3"
   },
   "其实": {
    "say": "「其实」——其他的其，实在的实。",
    "en": "其 as in 其他 · 实 as in 实在",
-   "audio": null
+   "audio": "db6eabd8843a.mp3"
   },
   "典礼": {
    "say": "「典礼」——词典的典，礼物的礼。",
    "en": "典 as in 词典 · 礼 as in 礼物",
-   "audio": null
+   "audio": "af84df0c607e.mp3"
   },
   "再见": {
    "say": "「再见」——再说的再，看见的见。",
    "en": "再 as in 再说 · 见 as in 看见",
-   "audio": null
+   "audio": "ae324df5f1da.mp3"
   },
   "再读一遍": {
    "say": "「再读一遍」——再见的再，读书的读，一直的一，遍地的遍。",
    "en": "再 as in 再见 · 读 as in 读书 · 一 as in 一直 · 遍 as in 遍地",
-   "audio": null
+   "audio": "9557127c1653.mp3"
   },
   "写作业": {
    "say": "「写作业」——写字的写，工作的作，毕业的业。",
    "en": "写 as in 写字 · 作 as in 工作 · 业 as in 毕业",
-   "audio": null
+   "audio": "c794f640f112.mp3"
   },
   "农村人": {
    "say": "「农村人」——农民的农，村子的村，客人的人。",
    "en": "农 as in 农民 · 村 as in 村子 · 人 as in 客人",
-   "audio": null
+   "audio": "07039eed8d25.mp3"
   },
   "冬天": {
    "say": "「冬天」——冬瓜的冬，今天的天。",
    "en": "冬 as in 冬瓜 · 天 as in 今天",
-   "audio": null
+   "audio": "bfa60524c682.mp3"
   },
   "冬瓜": {
    "say": "「冬瓜」——冬天的冬，西瓜的瓜。",
    "en": "冬 as in 冬天 · 瓜 as in 西瓜",
-   "audio": null
+   "audio": "6847411b5277.mp3"
   },
   "冰箱": {
    "say": "「冰箱」——冰块的冰，行李箱的箱。",
    "en": "冰 as in 冰块 · 箱 as in 行李箱",
-   "audio": null
+   "audio": "769139246b61.mp3"
   },
   "冰雹": {
    "say": "「冰雹」——冰箱的冰，雹子的雹。",
    "en": "冰 as in 冰箱 · 雹 as in 雹子",
-   "audio": null
+   "audio": "7fe71b6fe181.mp3"
   },
   "决定": {
    "say": "「决定」——解决的决，一定的定。",
    "en": "决 as in 解决 · 定 as in 一定",
-   "audio": null
+   "audio": "d4a29377c086.mp3"
   },
   "准备": {
    "say": "「准备」——准确的准，备份的备。",
    "en": "准 as in 准确 · 备 as in 备份",
-   "audio": null
+   "audio": "617f063a391f.mp3"
   },
   "准备午饭": {
    "say": "「准备午饭」——准确的准，备份的备，上午的午，吃饭的饭。",
    "en": "准 as in 准确 · 备 as in 备份 · 午 as in 上午 · 饭 as in 吃饭",
-   "audio": null
+   "audio": "790d3670f8d1.mp3"
   },
   "几个": {
    "say": "「几个」——几点的几，每个的个。",
    "en": "几 as in 几点 · 个 as in 每个",
-   "audio": null
+   "audio": "86bd7f0f4d52.mp3"
   },
   "几乎": {
    "say": "「几乎」——似乎的乎。",
    "en": "乎 as in 似乎",
-   "audio": null
+   "audio": "da3d620a6ca0.mp3"
   },
   "几乎没有": {
    "say": "「几乎没有」——似乎的乎，没关系的没，有点儿的有。",
    "en": "乎 as in 似乎 · 没 as in 没关系 · 有 as in 有点儿",
-   "audio": null
+   "audio": "e3b3bad222d1.mp3"
   },
   "几号": {
    "say": "「几号」——几个的几，号码的号。",
    "en": "几 as in 几个 · 号 as in 号码",
-   "audio": null
+   "audio": "c100018eed13.mp3"
   },
   "几岁": {
    "say": "「几岁」——几个的几，岁数的岁。",
    "en": "几 as in 几个 · 岁 as in 岁数",
-   "audio": null
+   "audio": "5e63d6641afc.mp3"
   },
   "几点": {
    "say": "「几点」——几个的几，一点儿的点。",
    "en": "几 as in 几个 · 点 as in 一点儿",
-   "audio": null
+   "audio": "684cc6bd5763.mp3"
   },
   "出去": {
    "say": "「出去」——出现的出，过去的去。",
    "en": "出 as in 出现 · 去 as in 过去",
-   "audio": null
+   "audio": "506f9cafc1ea.mp3"
   },
   "出国留学": {
    "say": "「出国留学」——出去的出，中国的国，留下的留，放学的学。",
    "en": "出 as in 出去 · 国 as in 中国 · 留 as in 留下 · 学 as in 放学",
-   "audio": null
+   "audio": "5de4217f9a4d.mp3"
   },
   "出差": {
    "say": "「出差」——出去的出。",
    "en": "出 as in 出去",
-   "audio": null
+   "audio": "a760d87d52e4.mp3"
   },
   "出现": {
    "say": "「出现」——出去的出，现在的现。",
    "en": "出 as in 出去 · 现 as in 现在",
-   "audio": null
+   "audio": "157c0248acc1.mp3"
   },
   "出租车": {
    "say": "「出租车」——出去的出，租房的租，开车的车。",
    "en": "出 as in 出去 · 租 as in 租房 · 车 as in 开车",
-   "audio": null
+   "audio": "2ef22b4ccf67.mp3"
   },
   "出租车司机": {
    "say": "「出租车司机」。",
    "en": "出租车司机 chūzūchē sījī",
-   "audio": null
+   "audio": "d4444421f730.mp3"
   },
   "分钟": {
    "say": "「分钟」——分开的分，闹钟的钟。",
    "en": "分 as in 分开 · 钟 as in 闹钟",
-   "audio": null
+   "audio": "621152aaaef4.mp3"
   },
   "刘备": {
    "say": "「刘备」——刘海的刘，准备的备。",
    "en": "刘 as in 刘海 · 备 as in 准备",
-   "audio": null
+   "audio": "cb84eb40852a.mp3"
   },
   "刘姥姥进大观园": {
    "say": "「刘姥姥进大观园」。",
    "en": "刘姥姥进大观园 Liu laolao jin Daguanyuan",
-   "audio": null
+   "audio": "ea44bfc6bc61.mp3"
   },
   "刚刚": {
    "say": "「刚刚」——刚才的刚。",
    "en": "刚 as in 刚才",
-   "audio": null
+   "audio": "b80454e0d6ad.mp3"
   },
   "刚才": {
    "say": "「刚才」——刚刚的刚，人才的才。",
    "en": "刚 as in 刚刚 · 才 as in 人才",
-   "audio": null
+   "audio": "7ddcdc4e3208.mp3"
   },
   "别人": {
    "say": "「别人」——特别的别，客人的人。",
    "en": "别 as in 特别 · 人 as in 客人",
-   "audio": null
+   "audio": "28ec4ecf197a.mp3"
   },
   "别人的东西": {
    "say": "「别人的东西」。",
    "en": "别人的东西 biérén de dōngxi",
-   "audio": null
+   "audio": "d81a8d134250.mp3"
   },
   "别找了": {
-   "say": "「别找了」——别人的别，找到的找，除了的了。",
-   "en": "别 as in 别人 · 找 as in 找到 · 了 as in 除了",
-   "audio": null
+   "say": "「别找了」——别人的别，找到的找，不了的了。",
+   "en": "别 as in 别人 · 找 as in 找到 · 了 as in 不了",
+   "audio": "5090db8d6c36.mp3"
   },
   "别担心": {
    "say": "「别担心」——别人的别，担任的担，放心的心。",
    "en": "别 as in 别人 · 担 as in 担任 · 心 as in 放心",
-   "audio": null
+   "audio": "4cf5b9a01df3.mp3"
   },
   "别生气": {
    "say": "「别生气」——别人的别，医生的生，不客气的气。",
    "en": "别 as in 别人 · 生 as in 医生 · 气 as in 不客气",
-   "audio": null
+   "audio": "243bcb65cd64.mp3"
   },
   "别着急": {
-   "say": "「别着急」——别人的别，睡着的着，急忙的急。",
-   "en": "别 as in 别人 · 着 as in 睡着 · 急 as in 急忙",
-   "audio": null
+   "say": "「别着急」——别人的别，急忙的急。",
+   "en": "别 as in 别人 · 急 as in 急忙",
+   "audio": "cccef4a79c54.mp3"
   },
   "别走": {
    "say": "「别走」——别人的别，走路的走。",
    "en": "别 as in 别人 · 走 as in 走路",
-   "audio": null
+   "audio": "0920686cd965.mp3"
   },
   "别针": {
    "say": "「别针」——别人的别，针线的针。",
    "en": "别 as in 别人 · 针 as in 针线",
-   "audio": null
+   "audio": "1cf94ec2c1ea.mp3"
   },
   "刮风": {
    "say": "「刮风」——刮胡子的刮，风筝的风。",
    "en": "刮 as in 刮胡子 · 风 as in 风筝",
-   "audio": null
+   "audio": "a8af9cad0a53.mp3"
   },
   "到了": {
-   "say": "「到了」——到家的到，除了的了。",
-   "en": "到 as in 到家 · 了 as in 除了",
-   "audio": null
+   "say": "「到了」——到家的到，不了的了。",
+   "en": "到 as in 到家 · 了 as in 不了",
+   "audio": "23123c145d66.mp3"
   },
   "刷信用卡": {
    "say": "「刷信用卡」——刷牙的刷，相信的信，使用的用，卡片的卡。",
    "en": "刷 as in 刷牙 · 信 as in 相信 · 用 as in 使用 · 卡 as in 卡片",
-   "audio": null
+   "audio": "e439590c1dac.mp3"
   },
   "刷牙": {
    "say": "「刷牙」——刷卡的刷，牙齿的牙。",
    "en": "刷 as in 刷卡 · 牙 as in 牙齿",
-   "audio": null
+   "audio": "16bb87784278.mp3"
   },
   "刷牙洗脸": {
    "say": "「刷牙洗脸」——刷卡的刷，牙齿的牙，洗手的洗，脸蛋的脸。",
    "en": "刷 as in 刷卡 · 牙 as in 牙齿 · 洗 as in 洗手 · 脸 as in 脸蛋",
-   "audio": null
+   "audio": "a8d64242f857.mp3"
   },
   "刻舟求剑": {
    "say": "「刻舟求剑」——一刻钟的刻，龙舟的舟，要求的求，宝剑的剑。",
    "en": "刻 as in 一刻钟 · 舟 as in 龙舟 · 求 as in 要求 · 剑 as in 宝剑",
-   "audio": null
+   "audio": "4a4dd658b66d.mp3"
   },
   "前天": {
    "say": "「前天」——前面的前，今天的天。",
    "en": "前 as in 前面 · 天 as in 今天",
-   "audio": null
+   "audio": "abcf32cc652d.mp3"
   },
   "前边": {
    "say": "「前边」——前面的前，外边的边。",
    "en": "前 as in 前面 · 边 as in 外边",
-   "audio": null
+   "audio": "244f578517cb.mp3"
   },
   "前面": {
    "say": "「前面」——以前的前，面包的面。",
    "en": "前 as in 以前 · 面 as in 面包",
-   "audio": null
+   "audio": "71cc32ffb712.mp3"
   },
   "力量": {
    "say": "「力量」——努力的力，数量的量。",
    "en": "力 as in 努力 · 量 as in 数量",
-   "audio": null
+   "audio": "c66373217a19.mp3"
   },
   "办事": {
    "say": "「办事」——办法的办，事情的事。",
    "en": "办 as in 办法 · 事 as in 事情",
-   "audio": null
+   "audio": "1328f06113af.mp3"
   },
   "办公室": {
    "say": "「办公室」——办法的办，公司的公，教室的室。",
    "en": "办 as in 办法 · 公 as in 公司 · 室 as in 教室",
-   "audio": null
+   "audio": "c27ac8f91dbf.mp3"
   },
   "办护照": {
    "say": "「办护照」——办法的办，保护的护，照顾的照。",
    "en": "办 as in 办法 · 护 as in 保护 · 照 as in 照顾",
-   "audio": null
+   "audio": "26ddd19a96b1.mp3"
   },
   "办法": {
    "say": "「办法」——办公室的办，方法的法。",
    "en": "办 as in 办公室 · 法 as in 方法",
-   "audio": null
+   "audio": "0a12dc4bd886.mp3"
   },
   "办白事": {
    "say": "「办白事」——办法的办，明白的白，事情的事。",
    "en": "办 as in 办法 · 白 as in 明白 · 事 as in 事情",
-   "audio": null
+   "audio": "1907d6bc7cbd.mp3"
   },
   "动物": {
    "say": "「动物」——运动的动，礼物的物。",
    "en": "动 as in 运动 · 物 as in 礼物",
-   "audio": null
+   "audio": "2916b17e3e0d.mp3"
   },
   "努力": {
    "say": "「努力」——努嘴的努，力量的力。",
    "en": "努 as in 努嘴 · 力 as in 力量",
-   "audio": null
+   "audio": "22220f99d31f.mp3"
   },
   "努力工作": {
    "say": "「努力工作」——努嘴的努，力量的力，工人的工，作业的作。",
    "en": "努 as in 努嘴 · 力 as in 力量 · 工 as in 工人 · 作 as in 作业",
-   "audio": null
+   "audio": "f24cabccea5e.mp3"
   },
   "北京": {
    "say": "「北京」——北方的北，南京的京。",
    "en": "北 as in 北方 · 京 as in 南京",
-   "audio": null
+   "audio": "986126afe653.mp3"
   },
   "北方": {
    "say": "「北方」——北京的北，方向的方。",
    "en": "北 as in 北京 · 方 as in 方向",
-   "audio": null
+   "audio": "2eaaa83c6684.mp3"
   },
   "北方人": {
    "say": "「北方人」——北京的北，方向的方，客人的人。",
    "en": "北 as in 北京 · 方 as in 方向 · 人 as in 客人",
-   "audio": null
+   "audio": "ddd4acead223.mp3"
   },
   "医生": {
    "say": "「医生」——医院的医，生病的生。",
    "en": "医 as in 医院 · 生 as in 生病",
-   "audio": null
+   "audio": "8cf106ed8381.mp3"
   },
   "医院": {
    "say": "「医院」——医生的医，院子的院。",
    "en": "医 as in 医生 · 院 as in 院子",
-   "audio": null
+   "audio": "d01dd8f44373.mp3"
   },
   "十点十分": {
    "say": "「十点十分」——十月的十，一点儿的点，分钟的分。",
    "en": "十 as in 十月 · 点 as in 一点儿 · 分 as in 分钟",
-   "audio": null
+   "audio": "bb1125e5eb2d.mp3"
   },
   "十点半": {
    "say": "「十点半」——十分的十，一点儿的点，一半的半。",
    "en": "十 as in 十分 · 点 as in 一点儿 · 半 as in 一半",
-   "audio": null
+   "audio": "85df599acea8.mp3"
   },
   "午饭": {
    "say": "「午饭」——上午的午，吃饭的饭。",
    "en": "午 as in 上午 · 饭 as in 吃饭",
-   "audio": null
+   "audio": "92172b317acd.mp3"
   },
   "半斤八两": {
    "say": "「半斤八两」——一半的半，公斤的斤，八十的八，两边的两。",
    "en": "半 as in 一半 · 斤 as in 公斤 · 八 as in 八十 · 两 as in 两边",
-   "audio": null
+   "audio": "6906b65f5428.mp3"
   },
   "半途而废": {
    "say": "「半途而废」——一半的半，途中的途，而且的而，废物的废。",
    "en": "半 as in 一半 · 途 as in 途中 · 而 as in 而且 · 废 as in 废物",
-   "audio": null
+   "audio": "37aab606f090.mp3"
   },
   "南京": {
    "say": "「南京」——南方的南，北京的京。",
    "en": "南 as in 南方 · 京 as in 北京",
-   "audio": null
+   "audio": "60f0aadbf7a5.mp3"
   },
   "南方": {
    "say": "「南方」——南边的南，方向的方。",
    "en": "南 as in 南边 · 方 as in 方向",
-   "audio": null
+   "audio": "1d42f650a209.mp3"
   },
   "南瓜": {
    "say": "「南瓜」——南方的南，西瓜的瓜。",
    "en": "南 as in 南方 · 瓜 as in 西瓜",
-   "audio": null
+   "audio": "530e03b1a8f6.mp3"
   },
   "历史": {
    "say": "「历史」——经历的历，史上的史。",
    "en": "历 as in 经历 · 史 as in 史上",
-   "audio": null
+   "audio": "5158d7229bfc.mp3"
   },
   "去公园": {
    "say": "「去公园」——过去的去，公司的公，花园的园。",
    "en": "去 as in 过去 · 公 as in 公司 · 园 as in 花园",
-   "audio": null
+   "audio": "088bc67f7b7f.mp3"
   },
   "去公园散步": {
    "say": "「去公园散步」。",
    "en": "去公园散步 qù gōngyuán sànbù",
-   "audio": null
+   "audio": "c1f756e34445.mp3"
   },
   "去图书馆借书": {
    "say": "「去图书馆借书」。",
    "en": "去图书馆借书 qù túshūguǎn jiè shū",
-   "audio": null
+   "audio": "d117662833bd.mp3"
   },
   "去年": {
    "say": "「去年」——过去的去，今年的年。",
    "en": "去 as in 过去 · 年 as in 今年",
-   "audio": null
+   "audio": "2579d24e753c.mp3"
   },
   "去洗手间": {
    "say": "「去洗手间」——过去的去，洗脸的洗，手机的手，时间的间。",
    "en": "去 as in 过去 · 洗 as in 洗脸 · 手 as in 手机 · 间 as in 时间",
-   "audio": null
+   "audio": "5e9d906cec09.mp3"
   },
   "去爬山": {
    "say": "「去爬山」——过去的去，爬行的爬，山路的山。",
    "en": "去 as in 过去 · 爬 as in 爬行 · 山 as in 山路",
-   "audio": null
+   "audio": "d428a417a70c.mp3"
   },
   "去超市": {
    "say": "「去超市」——过去的去，超级的超，市场的市。",
    "en": "去 as in 过去 · 超 as in 超级 · 市 as in 市场",
-   "audio": null
+   "audio": "bb42f61456c3.mp3"
   },
   "参加": {
    "say": "「参加」——参与的参，加油的加。",
    "en": "参 as in 参与 · 加 as in 加油",
-   "audio": null
+   "audio": "3ec17e32f64e.mp3"
   },
   "参加会议": {
    "say": "「参加会议」——参与的参，加油的加，机会的会，建议的议。",
    "en": "参 as in 参与 · 加 as in 加油 · 会 as in 机会 · 议 as in 建议",
-   "audio": null
+   "audio": "270df9266f24.mp3"
   },
   "参加比赛": {
    "say": "「参加比赛」——参与的参，加油的加，比较的比，赛车的赛。",
    "en": "参 as in 参与 · 加 as in 加油 · 比 as in 比较 · 赛 as in 赛车",
-   "audio": null
+   "audio": "641e78dab7e8.mp3"
   },
   "发烧": {
    "say": "「发烧」——发现的发，烧水的烧。",
    "en": "发 as in 发现 · 烧 as in 烧水",
-   "audio": null
+   "audio": "cdb3e411a5fd.mp3"
   },
   "发烧友": {
    "say": "「发烧友」——发现的发，烧水的烧，朋友的友。",
    "en": "发 as in 发现 · 烧 as in 烧水 · 友 as in 朋友",
-   "audio": null
+   "audio": "117d13ae8b41.mp3"
   },
   "发现": {
    "say": "「发现」——发烧的发，现在的现。",
    "en": "发 as in 发烧 · 现 as in 现在",
-   "audio": null
+   "audio": "4afec40bdd3e.mp3"
   },
   "发电子邮件": {
    "say": "「发电子邮件」。",
    "en": "发电子邮件 fā diànzǐ yóujiàn",
-   "audio": null
+   "audio": "72ec7e98d28f.mp3"
   },
   "发财": {
    "say": "「发财」——发现的发，钱财的财。",
    "en": "发 as in 发现 · 财 as in 钱财",
-   "audio": null
+   "audio": "4afa1ff4ef43.mp3"
   },
   "叔叔": {
    "say": "「叔叔」——大叔的叔。",
    "en": "叔 as in 大叔",
-   "audio": null
+   "audio": "379e81097aff.mp3"
   },
   "叔叔阿姨": {
    "say": "「叔叔阿姨」——大叔的叔，阿婆的阿，姨妈的姨。",
    "en": "叔 as in 大叔 · 阿 as in 阿婆 · 姨 as in 姨妈",
-   "audio": null
+   "audio": "2705728a145f.mp3"
   },
   "变化": {
    "say": "「变化」——变成的变，文化的化。",
    "en": "变 as in 变成 · 化 as in 文化",
-   "audio": null
+   "audio": "be9a32802b23.mp3"
   },
   "变化很大": {
    "say": "「变化很大」——变成的变，文化的化，很是的很，大家的大。",
    "en": "变 as in 变成 · 化 as in 文化 · 很 as in 很是 · 大 as in 大家",
-   "audio": null
+   "audio": "3dc62e4b048b.mp3"
   },
   "口试": {
    "say": "「口试」——口渴的口，考试的试。",
    "en": "口 as in 口渴 · 试 as in 考试",
-   "audio": null
+   "audio": "497b21fc0eff.mp3"
   },
   "句子": {
    "say": "「句子」——句号的句，桌子的子。",
    "en": "句 as in 句号 · 子 as in 桌子",
-   "audio": null
+   "audio": "bd53cdb449ef.mp3"
   },
   "可以": {
    "say": "「可以」——可能的可，所以的以。",
    "en": "可 as in 可能 · 以 as in 所以",
-   "audio": null
+   "audio": "a7fd67fab9a2.mp3"
   },
   "可惜": {
    "say": "「可惜」——可以的可，珍惜的惜。",
    "en": "可 as in 可以 · 惜 as in 珍惜",
-   "audio": null
+   "audio": "6ad22b5d5857.mp3"
   },
   "可爱": {
    "say": "「可爱」——可以的可，爱好的爱。",
    "en": "可 as in 可以 · 爱 as in 爱好",
-   "audio": null
+   "audio": "1a67f12cc99f.mp3"
   },
   "可能": {
    "say": "「可能」——可以的可，能干的能。",
    "en": "可 as in 可以 · 能 as in 能干",
-   "audio": null
+   "audio": "f2663a83c723.mp3"
   },
   "右边": {
    "say": "「右边」——右手的右，外边的边。",
    "en": "右 as in 右手 · 边 as in 外边",
-   "audio": null
+   "audio": "9baacf0e0b64.mp3"
   },
   "右面": {
    "say": "「右面」——右边的右，面包的面。",
    "en": "右 as in 右边 · 面 as in 面包",
-   "audio": null
+   "audio": "abd05fcc1d1f.mp3"
   },
   "司机": {
    "say": "「司机」——公司的司，手机的机。",
    "en": "司 as in 公司 · 机 as in 手机",
-   "audio": null
+   "audio": "a0480478563d.mp3"
   },
   "吃不到葡萄说葡萄酸": {
    "say": "「吃不到葡萄说葡萄酸」。",
    "en": "吃不到葡萄说葡萄酸 chi bu dao putao shuo putao suan",
-   "audio": null
+   "audio": "c40abf33c045.mp3"
   },
   "吃药": {
    "say": "「吃药」——吃饭的吃，药房的药。",
    "en": "吃 as in 吃饭 · 药 as in 药房",
-   "audio": null
+   "audio": "ffecb0f43d27.mp3"
   },
   "吃饭": {
    "say": "「吃饭」——好吃的吃，米饭的饭。",
    "en": "吃 as in 好吃 · 饭 as in 米饭",
-   "audio": null
+   "audio": "7fc4078f5b46.mp3"
   },
   "吃饱了": {
-   "say": "「吃饱了」——吃饭的吃，饱满的饱，除了的了。",
-   "en": "吃 as in 吃饭 · 饱 as in 饱满 · 了 as in 除了",
-   "audio": null
+   "say": "「吃饱了」——吃饭的吃，饱满的饱，不了的了。",
+   "en": "吃 as in 吃饭 · 饱 as in 饱满 · 了 as in 不了",
+   "audio": "02e769d773d8.mp3"
   },
   "合在一起": {
    "say": "「合在一起」——合作的合，现在的在，一直的一，起床的起。",
    "en": "合 as in 合作 · 在 as in 现在 · 一 as in 一直 · 起 as in 起床",
-   "audio": null
+   "audio": "e0299d5c30e1.mp3"
   },
   "同一个班": {
    "say": "「同一个班」——同学的同，一直的一，每个的个，上班的班。",
    "en": "同 as in 同学 · 一 as in 一直 · 个 as in 每个 · 班 as in 上班",
-   "audio": null
+   "audio": "edc07935f9e9.mp3"
   },
   "同事": {
    "say": "「同事」——同学的同，事情的事。",
    "en": "同 as in 同学 · 事 as in 事情",
-   "audio": null
+   "audio": "19f8061ca307.mp3"
   },
   "同学": {
    "say": "「同学」——同事的同，放学的学。",
    "en": "同 as in 同事 · 学 as in 放学",
-   "audio": null
+   "audio": "1e74a9cd1fad.mp3"
   },
   "同意": {
    "say": "「同意」——同学的同，意思的意。",
    "en": "同 as in 同学 · 意 as in 意思",
-   "audio": null
+   "audio": "7ea63f06f227.mp3"
   },
   "同时": {
    "say": "「同时」——同学的同，时候的时。",
    "en": "同 as in 同学 · 时 as in 时候",
-   "audio": null
+   "audio": "f8b3d4c9477a.mp3"
   },
   "同样": {
    "say": "「同样」——同学的同，怎么样的样。",
    "en": "同 as in 同学 · 样 as in 怎么样",
-   "audio": null
+   "audio": "2e143e65c825.mp3"
   },
   "名字": {
    "say": "「名字」——有名的名，写字的字。",
    "en": "名 as in 有名 · 字 as in 写字",
-   "audio": null
+   "audio": "293cadbb519a.mp3"
   },
   "后天": {
    "say": "「后天」——后面的后，今天的天。",
    "en": "后 as in 后面 · 天 as in 今天",
-   "audio": null
+   "audio": "2317973bcf3f.mp3"
   },
   "后来": {
    "say": "「后来」——后面的后，回来的来。",
    "en": "后 as in 后面 · 来 as in 回来",
-   "audio": null
+   "audio": "6e9351eb89b8.mp3"
   },
   "后边": {
    "say": "「后边」——后面的后，外边的边。",
    "en": "后 as in 后面 · 边 as in 外边",
-   "audio": null
+   "audio": "4d6d40b80fb7.mp3"
   },
   "后面": {
    "say": "「后面」——后来的后，面包的面。",
    "en": "后 as in 后来 · 面 as in 面包",
-   "audio": null
+   "audio": "143983be6578.mp3"
   },
   "向前走": {
    "say": "「向前走」——方向的向，前面的前，走路的走。",
    "en": "向 as in 方向 · 前 as in 前面 · 走 as in 走路",
-   "audio": null
+   "audio": "d0fb8e9426e8.mp3"
   },
   "听说": {
    "say": "「听说」——听见的听，说话的说。",
    "en": "听 as in 听见 · 说 as in 说话",
-   "audio": null
+   "audio": "c06d415a31bd.mp3"
   },
   "听音乐": {
    "say": "「听音乐」——听说的听，声音的音，乐器的乐。",
    "en": "听 as in 听说 · 音 as in 声音 · 乐 as in 乐器",
-   "audio": null
+   "audio": "3178d44a7c6a.mp3"
   },
   "听音乐会": {
    "say": "「听音乐会」——听说的听，声音的音，乐器的乐，会议的会。",
    "en": "听 as in 听说 · 音 as in 声音 · 乐 as in 乐器 · 会 as in 会议",
-   "audio": null
+   "audio": "01dcce3efc20.mp3"
   },
   "吹牛": {
    "say": "「吹牛」——吹风的吹，牛奶的牛。",
    "en": "吹 as in 吹风 · 牛 as in 牛奶",
-   "audio": null
+   "audio": "024c59e62286.mp3"
   },
   "吹牛皮": {
    "say": "「吹牛皮」——吹风的吹，牛奶的牛，皮鞋的皮。",
    "en": "吹 as in 吹风 · 牛 as in 牛奶 · 皮 as in 皮鞋",
-   "audio": null
+   "audio": "b9f510d6833a.mp3"
   },
   "告诉": {
    "say": "「告诉」——告别的告，诉苦的诉。",
    "en": "告 as in 告别 · 诉 as in 诉苦",
-   "audio": null
+   "audio": "5b443141bb2f.mp3"
   },
   "周末": {
    "say": "「周末」——周围的周，末尾的末。",
    "en": "周 as in 周围 · 末 as in 末尾",
-   "audio": null
+   "audio": "dcfc21373b9f.mp3"
   },
   "呼吸": {
    "say": "「呼吸」——呼叫的呼，吸收的吸。",
    "en": "呼 as in 呼叫 · 吸 as in 吸收",
-   "audio": null
+   "audio": "3512707db92a.mp3"
   },
   "咋样": {
    "say": "「咋样」——不咋地的咋，怎么样的样。",
    "en": "咋 as in 不咋地 · 样 as in 怎么样",
-   "audio": null
+   "audio": "1c80f1461068.mp3"
   },
   "咖啡": {
    "say": "「咖啡」。",
    "en": "咖啡 kāfēi",
-   "audio": null
+   "audio": "33e0b6ef5106.mp3"
   },
   "咖啡馆": {
-   "say": "「咖啡馆」——咖啡店的咖，咖啡店的啡，饭馆的馆。",
-   "en": "咖 as in 咖啡店 · 啡 as in 咖啡店 · 馆 as in 饭馆",
-   "audio": null
+   "say": "「咖啡馆」——咖啡豆的咖，咖啡店的啡，饭馆的馆。",
+   "en": "咖 as in 咖啡豆 · 啡 as in 咖啡店 · 馆 as in 饭馆",
+   "audio": "26f57e0190bb.mp3"
   },
   "哥哥": {
    "say": "「哥哥」——大哥的哥。",
    "en": "哥 as in 大哥",
-   "audio": null
+   "audio": "8708b3f94b9a.mp3"
   },
   "哪儿": {
    "say": "「哪儿」——哪个的哪。",
    "en": "哪 as in 哪个",
-   "audio": null
+   "audio": "c60c137057e9.mp3"
   },
   "哭笑不得": {
    "say": "「哭笑不得」——哭声的哭，笑话的笑，不客气的不，觉得的得。",
    "en": "哭 as in 哭声 · 笑 as in 笑话 · 不 as in 不客气 · 得 as in 觉得",
-   "audio": null
+   "audio": "86b5dcac5147.mp3"
   },
   "唱歌": {
    "say": "「唱歌」——合唱的唱，歌曲的歌。",
    "en": "唱 as in 合唱 · 歌 as in 歌曲",
-   "audio": null
+   "audio": "2d34c3b2a0dd.mp3"
   },
   "商场": {
    "say": "「商场」——商店的商，市场的场。",
    "en": "商 as in 商店 · 场 as in 市场",
-   "audio": null
+   "audio": "fb8caec4c124.mp3"
   },
   "商店": {
    "say": "「商店」——商场的商，饭店的店。",
    "en": "商 as in 商场 · 店 as in 饭店",
-   "audio": null
+   "audio": "e1ba2e88f835.mp3"
   },
   "啤酒": {
    "say": "「啤酒」——扎啤的啤，白酒的酒。",
    "en": "啤 as in 扎啤 · 酒 as in 白酒",
-   "audio": null
+   "audio": "b8725bcf6ab8.mp3"
   },
   "喜欢": {
    "say": "「喜欢」——喜爱的喜，欢迎的欢。",
    "en": "喜 as in 喜爱 · 欢 as in 欢迎",
-   "audio": null
+   "audio": "9bae5284e881.mp3"
   },
   "喝一口水": {
    "say": "「喝一口水」——喝茶的喝，一直的一，口渴的口，水果的水。",
    "en": "喝 as in 喝茶 · 一 as in 一直 · 口 as in 口渴 · 水 as in 水果",
-   "audio": null
+   "audio": "b26a1da67672.mp3"
   },
   "喝茶": {
    "say": "「喝茶」——喝酒的喝，绿茶的茶。",
    "en": "喝 as in 喝酒 · 茶 as in 绿茶",
-   "audio": null
+   "audio": "270483f3da4c.mp3"
   },
   "嘲笑": {
    "say": "「嘲笑」——嘲讽的嘲，笑话的笑。",
    "en": "嘲 as in 嘲讽 · 笑 as in 笑话",
-   "audio": null
+   "audio": "131a7ad1085e.mp3"
   },
   "回家": {
    "say": "「回家」——回来的回，大家的家。",
    "en": "回 as in 回来 · 家 as in 大家",
-   "audio": null
+   "audio": "6bf9df36ce00.mp3"
   },
   "回来": {
    "say": "「回来」——回家的回，起来的来。",
    "en": "回 as in 回家 · 来 as in 起来",
-   "audio": null
+   "audio": "d0d46f10251d.mp3"
   },
   "回答": {
    "say": "「回答」——回家的回，答案的答。",
    "en": "回 as in 回家 · 答 as in 答案",
-   "audio": null
+   "audio": "2b6acc2ead3d.mp3"
   },
   "回答问题": {
    "say": "「回答问题」——回家的回，答案的答，请问的问，题目的题。",
    "en": "回 as in 回家 · 答 as in 答案 · 问 as in 请问 · 题 as in 题目",
-   "audio": null
+   "audio": "49e036a7ce17.mp3"
   },
   "因为": {
    "say": "「因为」——原因的因，为什么的为。",
    "en": "因 as in 原因 · 为 as in 为什么",
-   "audio": null
+   "audio": "e69b461778fb.mp3"
   },
   "国家": {
    "say": "「国家」——中国的国，大家的家。",
    "en": "国 as in 中国 · 家 as in 大家",
-   "audio": null
+   "audio": "efc2df3fc62d.mp3"
   },
   "图书馆": {
    "say": "「图书馆」——地图的图，看书的书，饭馆的馆。",
    "en": "图 as in 地图 · 书 as in 看书 · 馆 as in 饭馆",
-   "audio": null
+   "audio": "274681502114.mp3"
   },
   "地图": {
    "say": "「地图」——地方的地，图书馆的图。",
    "en": "地 as in 地方 · 图 as in 图书馆",
-   "audio": null
+   "audio": "475d47318527.mp3"
   },
   "地方": {
    "say": "「地方」——地图的地，方向的方。",
    "en": "地 as in 地图 · 方 as in 方向",
-   "audio": null
+   "audio": "9dc5e27d28e7.mp3"
   },
   "地方很远": {
    "say": "「地方很远」——地图的地，方向的方，很是的很，永远的远。",
    "en": "地 as in 地图 · 方 as in 方向 · 很 as in 很是 · 远 as in 永远",
-   "audio": null
+   "audio": "ee7dc9cb4f15.mp3"
   },
   "地铁": {
    "say": "「地铁」——地图的地，铁路的铁。",
    "en": "地 as in 地图 · 铁 as in 铁路",
-   "audio": null
+   "audio": "eb1265612394.mp3"
   },
   "坐地铁": {
    "say": "「坐地铁」——坐下的坐，地图的地，铁路的铁。",
    "en": "坐 as in 坐下 · 地 as in 地图 · 铁 as in 铁路",
-   "audio": null
+   "audio": "baca6eecd674.mp3"
   },
   "坐电梯": {
    "say": "「坐电梯」——坐下的坐，电话的电，楼梯的梯。",
    "en": "坐 as in 坐下 · 电 as in 电话 · 梯 as in 楼梯",
-   "audio": null
+   "audio": "035b3f5b0a7e.mp3"
   },
   "坐船": {
    "say": "「坐船」——坐下的坐，船票的船。",
    "en": "坐 as in 坐下 · 船 as in 船票",
-   "audio": null
+   "audio": "737f7ae23e1f.mp3"
   },
   "块钱": {
    "say": "「块钱」——一块的块，钱包的钱。",
    "en": "块 as in 一块 · 钱 as in 钱包",
-   "audio": null
+   "audio": "6c81f8c95f0f.mp3"
   },
   "垃圾场": {
    "say": "「垃圾场」——垃圾箱的垃，垃圾箱的圾，市场的场。",
    "en": "垃 as in 垃圾箱 · 圾 as in 垃圾箱 · 场 as in 市场",
-   "audio": null
+   "audio": "4da3a2009aae.mp3"
   },
   "城市": {
    "say": "「城市」——长城的城，市场的市。",
    "en": "城 as in 长城 · 市 as in 市场",
-   "audio": null
+   "audio": "92723b6d65fb.mp3"
   },
   "声音": {
    "say": "「声音」——大声的声，音乐的音。",
    "en": "声 as in 大声 · 音 as in 音乐",
-   "audio": null
+   "audio": "611d97d6f82b.mp3"
   },
   "声音很大": {
    "say": "「声音很大」——大声的声，音乐的音，很是的很，大家的大。",
    "en": "声 as in 大声 · 音 as in 音乐 · 很 as in 很是 · 大 as in 大家",
-   "audio": null
+   "audio": "2c09331b9ae6.mp3"
   },
   "处所": {
    "say": "「处所」——住处的处，所以的所。",
    "en": "处 as in 住处 · 所 as in 所以",
-   "audio": null
+   "audio": "bef6627b4f8e.mp3"
   },
   "处理": {
    "say": "「处理」——经理的理。",
    "en": "理 as in 经理",
-   "audio": null
+   "audio": "31140af4ce07.mp3"
   },
   "备份": {
    "say": "「备份」——准备的备，身份的份。",
    "en": "备 as in 准备 · 份 as in 身份",
-   "audio": null
+   "audio": "ad67405b864b.mp3"
   },
   "备胎": {
    "say": "「备胎」——准备的备，胎儿的胎。",
    "en": "备 as in 准备 · 胎 as in 胎儿",
-   "audio": null
+   "audio": "255b2509dd02.mp3"
   },
   "复习": {
    "say": "「复习」——复原的复，学习的习。",
    "en": "复 as in 复原 · 习 as in 学习",
-   "audio": null
+   "audio": "234d38a33367.mp3"
   },
   "复习课文": {
    "say": "「复习课文」——复原的复，学习的习，上课的课，文化的文。",
    "en": "复 as in 复原 · 习 as in 学习 · 课 as in 上课 · 文 as in 文化",
-   "audio": null
+   "audio": "1516a00364b8.mp3"
   },
   "夏天": {
    "say": "「夏天」——夏季的夏，今天的天。",
    "en": "夏 as in 夏季 · 天 as in 今天",
-   "audio": null
+   "audio": "1c1314408689.mp3"
   },
   "外地": {
    "say": "「外地」——外边的外，地图的地。",
    "en": "外 as in 外边 · 地 as in 地图",
-   "audio": null
+   "audio": "b74f08d71183.mp3"
   },
   "外边": {
    "say": "「外边」——外面的外，右边的边。",
    "en": "外 as in 外面 · 边 as in 右边",
-   "audio": null
+   "audio": "56335c440fd8.mp3"
   },
   "外面": {
    "say": "「外面」——外边的外，面包的面。",
    "en": "外 as in 外边 · 面 as in 面包",
-   "audio": null
+   "audio": "dfcaaa1316f7.mp3"
   },
   "多么": {
    "say": "「多么」——多云的多，什么的么。",
    "en": "多 as in 多云 · 么 as in 什么",
-   "audio": null
+   "audio": "fd189be8b163.mp3"
   },
   "多云": {
    "say": "「多云」——多少的多，白云的云。",
    "en": "多 as in 多少 · 云 as in 白云",
-   "audio": null
+   "audio": "2a286255f3af.mp3"
   },
   "多大": {
    "say": "「多大」——多云的多，大家的大。",
    "en": "多 as in 多云 · 大 as in 大家",
-   "audio": null
+   "audio": "05374bc120d2.mp3"
   },
   "多少": {
    "say": "「多少」——多云的多，不少的少。",
    "en": "多 as in 多云 · 少 as in 不少",
-   "audio": null
+   "audio": "9cbd3cd48c13.mp3"
   },
   "多长时间": {
    "say": "「多长时间」——多云的多，长短的长，时候的时，房间的间。",
    "en": "多 as in 多云 · 长 as in 长短 · 时 as in 时候 · 间 as in 房间",
-   "audio": null
+   "audio": "dce505c1e59a.mp3"
   },
   "大城市": {
    "say": "「大城市」——大家的大，长城的城，市场的市。",
    "en": "大 as in 大家 · 城 as in 长城 · 市 as in 市场",
-   "audio": null
+   "audio": "d317da763e76.mp3"
   },
   "大学": {
    "say": "「大学」——大家的大，放学的学。",
    "en": "大 as in 大家 · 学 as in 放学",
-   "audio": null
+   "audio": "7484bad08235.mp3"
   },
   "大家": {
    "say": "「大家」——大人的大，回家的家。",
    "en": "大 as in 大人 · 家 as in 回家",
-   "audio": null
+   "audio": "47cee0c13c18.mp3"
   },
   "天气": {
    "say": "「天气」——今天的天，不客气的气。",
    "en": "天 as in 今天 · 气 as in 不客气",
-   "audio": null
+   "audio": "66b1c1ddd5e1.mp3"
   },
   "太太": {
    "say": "「太太」——太阳的太。",
    "en": "太 as in 太阳",
-   "audio": null
+   "audio": "60aa061fbbb2.mp3"
   },
   "太阳": {
    "say": "「太阳」——太太的太，阳光的阳。",
    "en": "太 as in 太太 · 阳 as in 阳光",
-   "audio": null
+   "audio": "ed3c6ba192d5.mp3"
   },
   "夫妻": {
    "say": "「夫妻」——丈夫的夫，妻子的妻。",
    "en": "夫 as in 丈夫 · 妻 as in 妻子",
-   "audio": null
+   "audio": "6e754bc024ec.mp3"
   },
   "失物招领处": {
    "say": "「失物招领处」。",
    "en": "失物招领处 shīwù zhāolǐngchù",
-   "audio": null
+   "audio": "494dc4958e96.mp3"
   },
   "头发": {
    "say": "「头发」——手指头的头。",
    "en": "头 as in 手指头",
-   "audio": null
+   "audio": "93f04ff5d984.mp3"
   },
   "夸张": {
    "say": "「夸张」——夸奖的夸，张开的张。",
    "en": "夸 as in 夸奖 · 张 as in 张开",
-   "audio": null
+   "audio": "2d57d6c34c2c.mp3"
   },
   "奇怪": {
    "say": "「奇怪」——好奇的奇，怪不得的怪。",
    "en": "奇 as in 好奇 · 怪 as in 怪不得",
-   "audio": null
+   "audio": "5b3651719d71.mp3"
   },
   "女儿": {
    "say": "「女儿」——女士的女，儿子的儿。",
    "en": "女 as in 女士 · 儿 as in 儿子",
-   "audio": null
+   "audio": "eba965d6fdc2.mp3"
   },
   "女士": {
    "say": "「女士」——女儿的女，士兵的士。",
    "en": "女 as in 女儿 · 士 as in 士兵",
-   "audio": null
+   "audio": "64b53be527ab.mp3"
   },
   "奶奶": {
    "say": "「奶奶」——牛奶的奶。",
    "en": "奶 as in 牛奶",
-   "audio": null
+   "audio": "4aa174b17683.mp3"
   },
   "好吃": {
    "say": "「好吃」——不太好的好，吃饭的吃。",
    "en": "好 as in 不太好 · 吃 as in 吃饭",
-   "audio": null
+   "audio": "91457d9bf079.mp3"
   },
   "好坏部分": {
    "say": "「好坏部分」——好吃的好，坏人的坏，部门的部。",
    "en": "好 as in 好吃 · 坏 as in 坏人 · 部 as in 部门",
-   "audio": null
+   "audio": "28b91c5f0952.mp3"
   },
   "好奇": {
    "say": "「好奇」——好吃的好，奇怪的奇。",
    "en": "好 as in 好吃 · 奇 as in 奇怪",
-   "audio": null
+   "audio": "bcdf823894da.mp3"
   },
   "好极了": {
-   "say": "「好极了」——好吃的好，极其的极，除了的了。",
-   "en": "好 as in 好吃 · 极 as in 极其 · 了 as in 除了",
-   "audio": null
+   "say": "「好极了」——好吃的好，极其的极，不了的了。",
+   "en": "好 as in 好吃 · 极 as in 极其 · 了 as in 不了",
+   "audio": "7964fbb06d81.mp3"
   },
   "如果": {
    "say": "「如果」——比如的如，水果的果。",
    "en": "如 as in 比如 · 果 as in 水果",
-   "audio": null
+   "audio": "c69f0fe64ec2.mp3"
   },
   "妈妈": {
    "say": "「妈妈」——姨妈的妈。",
    "en": "妈 as in 姨妈",
-   "audio": null
+   "audio": "1fbef807bdbb.mp3"
   },
   "妹妹": {
    "say": "「妹妹」——姐妹的妹。",
    "en": "妹 as in 姐妹",
-   "audio": null
+   "audio": "61131cea3c95.mp3"
   },
   "妻子": {
    "say": "「妻子」——夫妻的妻，桌子的子。",
    "en": "妻 as in 夫妻 · 子 as in 桌子",
-   "audio": null
+   "audio": "27280f2601dd.mp3"
   },
   "姐姐": {
    "say": "「姐姐」——小姐的姐。",
    "en": "姐 as in 小姐",
-   "audio": null
+   "audio": "679c2683645e.mp3"
   },
   "孔子": {
    "say": "「孔子」——毛孔的孔，桌子的子。",
    "en": "孔 as in 毛孔 · 子 as in 桌子",
-   "audio": null
+   "audio": "e5d0260804d4.mp3"
   },
   "孙子": {
    "say": "「孙子」——孙女的孙，桌子的子。",
    "en": "孙 as in 孙女 · 子 as in 桌子",
-   "audio": null
+   "audio": "bd85b92e73b1.mp3"
   },
   "孝顺": {
    "say": "「孝顺」——孝子的孝，顺便的顺。",
    "en": "孝 as in 孝子 · 顺 as in 顺便",
-   "audio": null
+   "audio": "3860467b8dd5.mp3"
   },
   "孟母三迁": {
    "say": "「孟母三迁」——孟子的孟，母亲的母，三十的三，搬迁的迁。",
    "en": "孟 as in 孟子 · 母 as in 母亲 · 三 as in 三十 · 迁 as in 搬迁",
-   "audio": null
+   "audio": "5f4f63972e5d.mp3"
   },
   "季度": {
    "say": "「季度」——季节的季，程度的度。",
    "en": "季 as in 季节 · 度 as in 程度",
-   "audio": null
+   "audio": "43dcd4317679.mp3"
   },
   "季节": {
    "say": "「季节」——季度的季，节目的节。",
    "en": "季 as in 季度 · 节 as in 节目",
-   "audio": null
+   "audio": "af67f28ad580.mp3"
   },
   "孤单": {
    "say": "「孤单」——孤独的孤，简单的单。",
    "en": "孤 as in 孤独 · 单 as in 简单",
-   "audio": null
+   "audio": "8eada5b00391.mp3"
   },
   "孤独": {
    "say": "「孤独」——孤单的孤，独立的独。",
    "en": "孤 as in 孤单 · 独 as in 独立",
-   "audio": null
+   "audio": "54461db51871.mp3"
   },
   "学习": {
    "say": "「学习」——放学的学，练习的习。",
    "en": "学 as in 放学 · 习 as in 练习",
-   "audio": null
+   "audio": "0529bb355963.mp3"
   },
   "学校": {
    "say": "「学校」——放学的学，校长的校。",
    "en": "学 as in 放学 · 校 as in 校长",
-   "audio": null
+   "audio": "41379edef014.mp3"
   },
   "学校附近": {
    "say": "「学校附近」——放学的学，校长的校，附加的附，最近的近。",
    "en": "学 as in 放学 · 校 as in 校长 · 附 as in 附加 · 近 as in 最近",
-   "audio": null
+   "audio": "a7056ba2e5a9.mp3"
   },
   "学生": {
    "say": "「学生」——放学的学，医生的生。",
    "en": "学 as in 放学 · 生 as in 医生",
-   "audio": null
+   "audio": "3c6bce01fd5d.mp3"
   },
   "孩子": {
    "say": "「孩子」——小孩的孩，桌子的子。",
    "en": "孩 as in 小孩 · 子 as in 桌子",
-   "audio": null
+   "audio": "8647438bfe8c.mp3"
   },
   "安静": {
    "say": "「安静」——安全的安，文静的静。",
@@ -17594,2817 +17594,2817 @@
   "安静一点儿": {
    "say": "「安静一点儿」。",
    "en": "安静一点儿 ānjìng yìdiǎnr",
-   "audio": null
+   "audio": "02151180f7e0.mp3"
   },
   "完全": {
    "say": "「完全」——完成的完，全部的全。",
    "en": "完 as in 完成 · 全 as in 全部",
-   "audio": null
+   "audio": "d7a213f4c161.mp3"
   },
   "完成": {
    "say": "「完成」——完全的完，成绩的成。",
    "en": "完 as in 完全 · 成 as in 成绩",
-   "audio": null
+   "audio": "e9243a9f5c43.mp3"
   },
   "完成工作": {
    "say": "「完成工作」——完全的完，成绩的成，工人的工，作业的作。",
    "en": "完 as in 完全 · 成 as in 成绩 · 工 as in 工人 · 作 as in 作业",
-   "audio": null
+   "audio": "6a5636127c4a.mp3"
   },
   "客人": {
    "say": "「客人」——游客的客，别人的人。",
    "en": "客 as in 游客 · 人 as in 别人",
-   "audio": null
+   "audio": "42bcf53227b6.mp3"
   },
   "害怕": {
    "say": "「害怕」——伤害的害，可怕的怕。",
    "en": "害 as in 伤害 · 怕 as in 可怕",
-   "audio": null
+   "audio": "25a0cac62980.mp3"
   },
   "家住": {
    "say": "「家住」——大家的家，住家的住。",
    "en": "家 as in 大家 · 住 as in 住家",
-   "audio": null
+   "audio": "d9e1ac115865.mp3"
   },
   "容易": {
    "say": "「容易」——内容的容，易懂的易。",
    "en": "容 as in 内容 · 易 as in 易懂",
-   "audio": null
+   "audio": "23e6e991c89f.mp3"
   },
   "宾馆": {
    "say": "「宾馆」——贵宾的宾，饭馆的馆。",
    "en": "宾 as in 贵宾 · 馆 as in 饭馆",
-   "audio": null
+   "audio": "dc2f93ee1fc8.mp3"
   },
   "对不起": {
    "say": "「对不起」——对面的对，不客气的不，起床的起。",
    "en": "对 as in 对面 · 不 as in 不客气 · 起 as in 起床",
-   "audio": null
+   "audio": "35e80afe100c.mp3"
   },
   "对错": {
    "say": "「对错」——对不起的对，不错的错。",
    "en": "对 as in 对不起 · 错 as in 不错",
-   "audio": null
+   "audio": "e2d2a4285ef7.mp3"
   },
   "对音乐感兴趣": {
    "say": "「对音乐感兴趣」。",
    "en": "对音乐感兴趣 duì yīnyuè gǎn xìngqù",
-   "audio": null
+   "audio": "6e5c6f10bbf1.mp3"
   },
   "小姐": {
    "say": "「小姐」——小时的小，姐姐的姐。",
    "en": "小 as in 小时 · 姐 as in 姐姐",
-   "audio": null
+   "audio": "0bdd1756aa1f.mp3"
   },
   "小心": {
    "say": "「小心」——小姐的小，放心的心。",
    "en": "小 as in 小姐 · 心 as in 放心",
-   "audio": null
+   "audio": "5c4bc48612ce.mp3"
   },
   "小心点儿": {
    "say": "「小心点儿」——小姐的小，放心的心，一点儿的点。",
    "en": "小 as in 小姐 · 心 as in 放心 · 点 as in 一点儿",
-   "audio": null
+   "audio": "53456f0324e5.mp3"
   },
   "小时": {
    "say": "「小时」——小姐的小，时候的时。",
    "en": "小 as in 小姐 · 时 as in 时候",
-   "audio": null
+   "audio": "457d19e7fdba.mp3"
   },
   "尤其": {
    "say": "「尤其」——其实的其。",
    "en": "其 as in 其实",
-   "audio": null
+   "audio": "1fda34300b94.mp3"
   },
   "就到": {
    "say": "「就到」——就是的就，到了的到。",
    "en": "就 as in 就是 · 到 as in 到了",
-   "audio": null
+   "audio": "dbc8fe47b08d.mp3"
   },
   "就是": {
    "say": "「就是」——就要的就，但是的是。",
    "en": "就 as in 就要 · 是 as in 但是",
-   "audio": null
+   "audio": "22014f5bc512.mp3"
   },
   "就要": {
    "say": "「就要」——就是的就，需要的要。",
    "en": "就 as in 就是 · 要 as in 需要",
-   "audio": null
+   "audio": "448a255c78cd.mp3"
   },
   "尴尬": {
    "say": "「尴尬」——尬聊的尬。",
    "en": "尬 as in 尬聊",
-   "audio": null
+   "audio": "93b8e61d8182.mp3"
   },
   "尾巴": {
    "say": "「尾巴」——尾部的尾，巴不得的巴。",
    "en": "尾 as in 尾部 · 巴 as in 巴不得",
-   "audio": null
+   "audio": "47d0cbe7b2e6.mp3"
   },
   "工作": {
    "say": "「工作」——工人的工，作业的作。",
    "en": "工 as in 工人 · 作 as in 作业",
-   "audio": null
+   "audio": "1c118e2d7b39.mp3"
   },
   "左边": {
    "say": "「左边」——左右的左，外边的边。",
    "en": "左 as in 左右 · 边 as in 外边",
-   "audio": null
+   "audio": "5b282ddc7ec5.mp3"
   },
   "差一刻八点": {
    "say": "「差一刻八点」。",
    "en": "差一刻八点 chà yí kè bā diǎn",
-   "audio": null
+   "audio": "9a4d3f6ed013.mp3"
   },
   "已经": {
    "say": "「已经」——早已的已，经常的经。",
    "en": "已 as in 早已 · 经 as in 经常",
-   "audio": null
+   "audio": "fa3157605a9b.mp3"
   },
   "市场": {
    "say": "「市场」——超市的市，商场的场。",
    "en": "市 as in 超市 · 场 as in 商场",
-   "audio": null
+   "audio": "01310ba41594.mp3"
   },
   "希望": {
    "say": "「希望」——希奇的希，失望的望。",
    "en": "希 as in 希奇 · 望 as in 失望",
-   "audio": null
+   "audio": "641b9d088a47.mp3"
   },
   "带孩子": {
    "say": "「带孩子」——带来的带，小孩的孩，桌子的子。",
    "en": "带 as in 带来 · 孩 as in 小孩 · 子 as in 桌子",
-   "audio": null
+   "audio": "1b26add1d005.mp3"
   },
   "帮助": {
    "say": "「帮助」——帮忙的帮，助手的助。",
    "en": "帮 as in 帮忙 · 助 as in 助手",
-   "audio": null
+   "audio": "99134efee688.mp3"
   },
   "帮忙": {
    "say": "「帮忙」——帮助的帮，忙活的忙。",
    "en": "帮 as in 帮助 · 忙 as in 忙活",
-   "audio": null
+   "audio": "eb2651aa436c.mp3"
   },
   "帮我忙": {
    "say": "「帮我忙」——帮忙的帮，我们的我，帮忙的忙。",
    "en": "帮 as in 帮忙 · 我 as in 我们 · 忙 as in 帮忙",
-   "audio": null
+   "audio": "ff112b3ecf6d.mp3"
   },
   "帽子": {
    "say": "「帽子」——帽檐的帽，桌子的子。",
    "en": "帽 as in 帽檐 · 子 as in 桌子",
-   "audio": null
+   "audio": "a26dbe152003.mp3"
   },
   "干净": {
    "say": "「干净」——干燥的干，净水的净。",
    "en": "干 as in 干燥 · 净 as in 净水",
-   "audio": null
+   "audio": "5bf1ce5a2d77.mp3"
   },
   "年级": {
    "say": "「年级」——今年的年，班级的级。",
    "en": "年 as in 今年 · 级 as in 班级",
-   "audio": null
+   "audio": "6d1734b47bb8.mp3"
   },
   "年纪": {
    "say": "「年纪」——今年的年，纪念的纪。",
    "en": "年 as in 今年 · 纪 as in 纪念",
-   "audio": null
+   "audio": "35bd8f4f8ca4.mp3"
   },
   "年轻": {
    "say": "「年轻」——今年的年，轻松的轻。",
    "en": "年 as in 今年 · 轻 as in 轻松",
-   "audio": null
+   "audio": "c2cec193269c.mp3"
   },
   "广场": {
    "say": "「广场」——广告的广，市场的场。",
    "en": "广 as in 广告 · 场 as in 市场",
-   "audio": null
+   "audio": "b40792b8bf59.mp3"
   },
   "应该": {
    "say": "「应该」——一应的应，活该的该。",
    "en": "应 as in 一应 · 该 as in 活该",
-   "audio": null
+   "audio": "aa1ce355cb01.mp3"
   },
   "座位": {
    "say": "「座位」——座椅的座，位置的位。",
    "en": "座 as in 座椅 · 位 as in 位置",
-   "audio": null
+   "audio": "6977415864bb.mp3"
   },
   "开始": {
    "say": "「开始」——开车的开，始终的始。",
    "en": "开 as in 开车 · 始 as in 始终",
-   "audio": null
+   "audio": "89baaa460884.mp3"
   },
   "开瓶器": {
    "say": "「开瓶器」——开车的开，瓶子的瓶，机器的器。",
    "en": "开 as in 开车 · 瓶 as in 瓶子 · 器 as in 机器",
-   "audio": null
+   "audio": "1316ae80d52b.mp3"
   },
   "开着": {
    "say": "「开着」——开车的开，接着的着。",
    "en": "开 as in 开车 · 着 as in 接着",
-   "audio": null
+   "audio": "26f5eae9dcee.mp3"
   },
   "开空调": {
    "say": "「开空调」——开车的开，空气的空，调整的调。",
    "en": "开 as in 开车 · 空 as in 空气 · 调 as in 调整",
-   "audio": null
+   "audio": "e7a4a3e38b76.mp3"
   },
   "开花": {
    "say": "「开花」——开车的开，花钱的花。",
    "en": "开 as in 开车 · 花 as in 花钱",
-   "audio": null
+   "audio": "f81916c43666.mp3"
   },
   "开车": {
    "say": "「开车」——开始的开，火车的车。",
    "en": "开 as in 开始 · 车 as in 火车",
-   "audio": null
+   "audio": "81e857e91d78.mp3"
   },
   "开黄腔": {
    "say": "「开黄腔」——开车的开，黄色的黄，口腔的腔。",
    "en": "开 as in 开车 · 黄 as in 黄色 · 腔 as in 口腔",
-   "audio": null
+   "audio": "8e362e39bb0e.mp3"
   },
   "弟弟": {
    "say": "「弟弟」——兄弟的弟。",
    "en": "弟 as in 兄弟",
-   "audio": null
+   "audio": "016deeed6365.mp3"
   },
   "当官": {
    "say": "「当官」——当然的当，官员的官。",
    "en": "当 as in 当然 · 官 as in 官员",
-   "audio": null
+   "audio": "cd053de64e63.mp3"
   },
   "当心": {
    "say": "「当心」——当然的当，放心的心。",
    "en": "当 as in 当然 · 心 as in 放心",
-   "audio": null
+   "audio": "17fbf639a7d0.mp3"
   },
   "当然": {
    "say": "「当然」——当心的当，然后的然。",
    "en": "当 as in 当心 · 然 as in 然后",
-   "audio": null
+   "audio": "b67262fbcc86.mp3"
   },
   "当然可以": {
    "say": "「当然可以」——当心的当，然后的然，可能的可，所以的以。",
    "en": "当 as in 当心 · 然 as in 然后 · 可 as in 可能 · 以 as in 所以",
-   "audio": null
+   "audio": "301f1851f5d4.mp3"
   },
   "影响": {
    "say": "「影响」——电影的影，响声的响。",
    "en": "影 as in 电影 · 响 as in 响声",
-   "audio": null
+   "audio": "f27fa8c9029d.mp3"
   },
   "影响学习": {
    "say": "「影响学习」——电影的影，响声的响，放学的学，练习的习。",
    "en": "影 as in 电影 · 响 as in 响声 · 学 as in 放学 · 习 as in 练习",
-   "audio": null
+   "audio": "dbc1756f90e0.mp3"
   },
   "往东走": {
    "say": "「往东走」——往往的往，东西的东，走路的走。",
    "en": "往 as in 往往 · 东 as in 东西 · 走 as in 走路",
-   "audio": null
+   "audio": "c111a4e3309a.mp3"
   },
   "很久以前": {
    "say": "「很久以前」——很是的很，多久的久，可以的以，前面的前。",
    "en": "很 as in 很是 · 久 as in 多久 · 以 as in 可以 · 前 as in 前面",
-   "audio": null
+   "audio": "35633cba7730.mp3"
   },
   "很好": {
    "say": "「很好」——很是的很，好吃的好。",
    "en": "很 as in 很是 · 好 as in 好吃",
-   "audio": null
+   "audio": "f3af10613d9d.mp3"
   },
   "很忙": {
    "say": "「很忙」——很是的很，帮忙的忙。",
    "en": "很 as in 很是 · 忙 as in 帮忙",
-   "audio": null
+   "audio": "708543d1cb23.mp3"
   },
   "很远": {
    "say": "「很远」——很是的很，永远的远。",
    "en": "很 as in 很是 · 远 as in 永远",
-   "audio": null
+   "audio": "7253bdefc39e.mp3"
   },
   "很难说": {
    "say": "「很难说」——很是的很，难过的难，说话的说。",
    "en": "很 as in 很是 · 难 as in 难过 · 说 as in 说话",
-   "audio": null
+   "audio": "0081ba0971a3.mp3"
   },
   "得到": {
    "say": "「得到」——觉得的得，到了的到。",
    "en": "得 as in 觉得 · 到 as in 到了",
-   "audio": null
+   "audio": "e5c88bde42d0.mp3"
   },
   "必须": {
    "say": "「必须」——必要的必，胡须的须。",
    "en": "必 as in 必要 · 须 as in 胡须",
-   "audio": null
+   "audio": "10af963f14ab.mp3"
   },
   "忘记": {
    "say": "「忘记」——忘掉的忘，记得的记。",
    "en": "忘 as in 忘掉 · 记 as in 记得",
-   "audio": null
+   "audio": "b764ac03ab44.mp3"
   },
   "快乐": {
    "say": "「快乐」——快递的快。",
    "en": "快 as in 快递",
-   "audio": null
+   "audio": "1bbd11e8bec3.mp3"
   },
   "快递": {
    "say": "「快递」——快乐的快，递给的递。",
    "en": "快 as in 快乐 · 递 as in 递给",
-   "audio": null
+   "audio": "3db4d93d0e34.mp3"
   },
   "怎么": {
    "say": "「怎么」——怎样的怎，什么的么。",
    "en": "怎 as in 怎样 · 么 as in 什么",
-   "audio": null
+   "audio": "6086b66111a4.mp3"
   },
   "怎么样": {
    "say": "「怎么样」——怎样的怎，什么的么，一样的样。",
    "en": "怎 as in 怎样 · 么 as in 什么 · 样 as in 一样",
-   "audio": null
+   "audio": "b0052eb03de4.mp3"
   },
   "怎样": {
    "say": "「怎样」——怎么的怎，怎么样的样。",
    "en": "怎 as in 怎么 · 样 as in 怎么样",
-   "audio": null
+   "audio": "f6addf28afa7.mp3"
   },
   "思想": {
    "say": "「思想」——思考的思，想要的想。",
    "en": "思 as in 思考 · 想 as in 想要",
-   "audio": null
+   "audio": "ed5595f958e2.mp3"
   },
   "思考": {
    "say": "「思考」——思想的思，考试的考。",
    "en": "思 as in 思想 · 考 as in 考试",
-   "audio": null
+   "audio": "c0b76309cf9e.mp3"
   },
   "性情": {
    "say": "「性情」——性格的性，心情的情。",
    "en": "性 as in 性格 · 情 as in 心情",
-   "audio": null
+   "audio": "b0ca4a82e399.mp3"
   },
   "总是": {
    "say": "「总是」——总共的总，但是的是。",
    "en": "总 as in 总共 · 是 as in 但是",
-   "audio": null
+   "audio": "b3617952d394.mp3"
   },
   "您好": {
    "say": "「您好」——好吃的好。",
    "en": "好 as in 好吃",
-   "audio": null
+   "audio": "e43775514d5c.mp3"
   },
   "情况": {
    "say": "「情况」——心情的情，何况的况。",
    "en": "情 as in 心情 · 况 as in 何况",
-   "audio": null
+   "audio": "840c40714c12.mp3"
   },
   "想办法": {
    "say": "「想办法」——想要的想，办公室的办，方法的法。",
    "en": "想 as in 想要 · 办 as in 办公室 · 法 as in 方法",
-   "audio": null
+   "audio": "7a1698463a9f.mp3"
   },
   "想明白": {
    "say": "「想明白」——想要的想，明天的明，白色的白。",
    "en": "想 as in 想要 · 明 as in 明天 · 白 as in 白色",
-   "audio": null
+   "audio": "43d8bf57b807.mp3"
   },
   "想要": {
    "say": "「想要」——想到的想，需要的要。",
    "en": "想 as in 想到 · 要 as in 需要",
-   "audio": null
+   "audio": "af9f80ba2dab.mp3"
   },
   "意外": {
    "say": "「意外」——意思的意，外边的外。",
    "en": "意 as in 意思 · 外 as in 外边",
-   "audio": null
+   "audio": "fefdd69e63ce.mp3"
   },
   "意思": {
    "say": "「意思」——意外的意，思考的思。",
    "en": "意 as in 意外 · 思 as in 思考",
-   "audio": null
+   "audio": "743dfc52625a.mp3"
   },
   "感兴趣": {
    "say": "「感兴趣」——感冒的感，高兴的兴，有趣的趣。",
    "en": "感 as in 感冒 · 兴 as in 高兴 · 趣 as in 有趣",
-   "audio": null
+   "audio": "16c6c5011218.mp3"
   },
   "感冒": {
    "say": "「感冒」——感情的感，冒险的冒。",
    "en": "感 as in 感情 · 冒 as in 冒险",
-   "audio": null
+   "audio": "4786e633175c.mp3"
   },
   "感情": {
    "say": "「感情」——感冒的感，心情的情。",
    "en": "感 as in 感冒 · 情 as in 心情",
-   "audio": null
+   "audio": "b466457f538c.mp3"
   },
   "愿意": {
    "say": "「愿意」——愿望的愿，意思的意。",
    "en": "愿 as in 愿望 · 意 as in 意思",
-   "audio": null
+   "audio": "d9c44cc74f9d.mp3"
   },
   "愿望": {
    "say": "「愿望」——愿意的愿，希望的望。",
    "en": "愿 as in 愿意 · 望 as in 希望",
-   "audio": null
+   "audio": "0f8c5920e922.mp3"
   },
   "慢慢地走": {
    "say": "「慢慢地走」——慢性的慢，走路的走。",
    "en": "慢 as in 慢性 · 走 as in 走路",
-   "audio": null
+   "audio": "7b2d0494d08b.mp3"
   },
   "成绩": {
    "say": "「成绩」——完成的成，绩效的绩。",
    "en": "成 as in 完成 · 绩 as in 绩效",
-   "audio": null
+   "audio": "e17e62b2acc6.mp3"
   },
   "我们班": {
    "say": "「我们班」——我去的我，你们的们，上班的班。",
    "en": "我 as in 我去 · 们 as in 你们 · 班 as in 上班",
-   "audio": null
+   "audio": "ede11adc49c7.mp3"
   },
   "我先走了": {
-   "say": "「我先走了」——我们的我，先生的先，走路的走，除了的了。",
-   "en": "我 as in 我们 · 先 as in 先生 · 走 as in 走路 · 了 as in 除了",
-   "audio": null
+   "say": "「我先走了」——我们的我，先生的先，走路的走，不了的了。",
+   "en": "我 as in 我们 · 先 as in 先生 · 走 as in 走路 · 了 as in 不了",
+   "audio": "e6744629e1c5.mp3"
   },
   "我叫": {
    "say": "「我叫」——我们的我，叫做的叫。",
    "en": "我 as in 我们 · 叫 as in 叫做",
-   "audio": null
+   "audio": "1e8deea2513f.mp3"
   },
   "我往你走": {
    "say": "「我往你走」——我们的我，往往的往，你好的你，走路的走。",
    "en": "我 as in 我们 · 往 as in 往往 · 你 as in 你好 · 走 as in 走路",
-   "audio": null
+   "audio": "ad8b2d1afb8a.mp3"
   },
   "或者": {
    "say": "「或者」——或许的或，记者的者。",
    "en": "或 as in 或许 · 者 as in 记者",
-   "audio": null
+   "audio": "e6206bf81104.mp3"
   },
   "户口": {
    "say": "「户口」——窗户的户，口渴的口。",
    "en": "户 as in 窗户 · 口 as in 口渴",
-   "audio": null
+   "audio": "f5b9486fafb8.mp3"
   },
   "房子": {
    "say": "「房子」——房间的房，桌子的子。",
    "en": "房 as in 房间 · 子 as in 桌子",
-   "audio": null
+   "audio": "38f0580dfa24.mp3"
   },
   "房间": {
    "say": "「房间」——房子的房，时间的间。",
    "en": "房 as in 房子 · 间 as in 时间",
-   "audio": null
+   "audio": "abe3f3986691.mp3"
   },
   "所以": {
    "say": "「所以」——所有的所，可以的以。",
    "en": "所 as in 所有 · 以 as in 可以",
-   "audio": null
+   "audio": "c2816864d66c.mp3"
   },
   "所有": {
    "say": "「所有」——所以的所，没有的有。",
    "en": "所 as in 所以 · 有 as in 没有",
-   "audio": null
+   "audio": "210afac6a599.mp3"
   },
   "手指头": {
-   "say": "「手指头」——手机的手，指甲的指，头发的头。",
-   "en": "手 as in 手机 · 指 as in 指甲 · 头 as in 头发",
-   "audio": null
+   "say": "「手指头」——手机的手，指甲的指，脚趾头的头。",
+   "en": "手 as in 手机 · 指 as in 指甲 · 头 as in 脚趾头",
+   "audio": "bfa29e273f40.mp3"
   },
   "手机": {
    "say": "「手机」——手表的手，飞机的机。",
    "en": "手 as in 手表 · 机 as in 飞机",
-   "audio": null
+   "audio": "d86171eb1108.mp3"
   },
   "手机坏了": {
-   "say": "「手机坏了」——手表的手，飞机的机，坏人的坏，除了的了。",
-   "en": "手 as in 手表 · 机 as in 飞机 · 坏 as in 坏人 · 了 as in 除了",
-   "audio": null
+   "say": "「手机坏了」——手表的手，飞机的机，坏人的坏，不了的了。",
+   "en": "手 as in 手表 · 机 as in 飞机 · 坏 as in 坏人 · 了 as in 不了",
+   "audio": "10067ea9a2f1.mp3"
   },
   "手表": {
    "say": "「手表」——手机的手，表扬的表。",
    "en": "手 as in 手机 · 表 as in 表扬",
-   "audio": null
+   "audio": "368c6853ee8a.mp3"
   },
   "打开书": {
    "say": "「打开书」——打电话的打，开车的开，看书的书。",
    "en": "打 as in 打电话 · 开 as in 开车 · 书 as in 看书",
-   "audio": null
+   "audio": "c1a7074ecb83.mp3"
   },
   "打扫": {
    "say": "「打扫」——打电话的打，扫地的扫。",
    "en": "打 as in 打电话 · 扫 as in 扫地",
-   "audio": null
+   "audio": "ec7515687e0d.mp3"
   },
   "打扫干净": {
    "say": "「打扫干净」——打电话的打，扫地的扫，干燥的干，净水的净。",
    "en": "打 as in 打电话 · 扫 as in 扫地 · 干 as in 干燥 · 净 as in 净水",
-   "audio": null
+   "audio": "c18a4c302a22.mp3"
   },
   "打折": {
    "say": "「打折」——打电话的打，折扣的折。",
    "en": "打 as in 打电话 · 折 as in 折扣",
-   "audio": null
+   "audio": "9d81b9ee4a8a.mp3"
   },
   "打球": {
    "say": "「打球」——打电话的打，篮球的球。",
    "en": "打 as in 打电话 · 球 as in 篮球",
-   "audio": null
+   "audio": "744bb680bd43.mp3"
   },
   "打电话": {
    "say": "「打电话」——打扫的打，电脑的电，说话的话。",
    "en": "打 as in 打扫 · 电 as in 电脑 · 话 as in 说话",
-   "audio": null
+   "audio": "35e319cf8a62.mp3"
   },
   "打算": {
    "say": "「打算」——打电话的打，算了的算。",
    "en": "打 as in 打电话 · 算 as in 算了",
-   "audio": null
+   "audio": "e4954fa25e86.mp3"
   },
   "打篮球": {
    "say": "「打篮球」——打电话的打，篮子的篮，足球的球。",
    "en": "打 as in 打电话 · 篮 as in 篮子 · 球 as in 足球",
-   "audio": null
+   "audio": "cd94cde51110.mp3"
   },
   "托儿所": {
    "say": "「托儿所」——托管的托，儿子的儿，所以的所。",
    "en": "托 as in 托管 · 儿 as in 儿子 · 所 as in 所以",
-   "audio": null
+   "audio": "4482d76d5cc0.mp3"
   },
   "抓周": {
    "say": "「抓周」——抓住的抓，周末的周。",
    "en": "抓 as in 抓住 · 周 as in 周末",
-   "audio": null
+   "audio": "2af832e6b7c7.mp3"
   },
   "护照": {
    "say": "「护照」——保护的护，照顾的照。",
    "en": "护 as in 保护 · 照 as in 照顾",
-   "audio": null
+   "audio": "367c8563de27.mp3"
   },
   "报纸": {
    "say": "「报纸」——报告的报，纸巾的纸。",
    "en": "报 as in 报告 · 纸 as in 纸巾",
-   "audio": null
+   "audio": "9dcfb39eff53.mp3"
   },
   "担心": {
    "say": "「担心」——担任的担，放心的心。",
    "en": "担 as in 担任 · 心 as in 放心",
-   "audio": null
+   "audio": "aa1400cd8d6d.mp3"
   },
   "拥抱": {
    "say": "「拥抱」——拥有的拥，抱歉的抱。",
    "en": "拥 as in 拥有 · 抱 as in 抱歉",
-   "audio": null
+   "audio": "dc737ee8e8c7.mp3"
   },
   "拿东西": {
    "say": "「拿东西」——拿来的拿，东京的东，西瓜的西。",
    "en": "拿 as in 拿来 · 东 as in 东京 · 西 as in 西瓜",
-   "audio": null
+   "audio": "bdd84a177e45.mp3"
   },
   "拿出来": {
    "say": "「拿出来」——拿来的拿，出去的出，回来的来。",
    "en": "拿 as in 拿来 · 出 as in 出去 · 来 as in 回来",
-   "audio": null
+   "audio": "6aa333cf4038.mp3"
   },
   "拿着": {
    "say": "「拿着」——拿来的拿。",
    "en": "拿 as in 拿来",
-   "audio": null
+   "audio": "bc6b75395158.mp3"
   },
   "按摩": {
    "say": "「按摩」——按钮的按，摩托车的摩。",
    "en": "按 as in 按钮 · 摩 as in 摩托车",
-   "audio": null
+   "audio": "b11aeaa41915.mp3"
   },
   "换季": {
    "say": "「换季」——换钱的换，季节的季。",
    "en": "换 as in 换钱 · 季 as in 季节",
-   "audio": null
+   "audio": "96a3a32a0d39.mp3"
   },
   "换衣服": {
    "say": "「换衣服」——换钱的换，大衣的衣，舒服的服。",
    "en": "换 as in 换钱 · 衣 as in 大衣 · 服 as in 舒服",
-   "audio": null
+   "audio": "4ddd34db2096.mp3"
   },
   "排外": {
    "say": "「排外」——排队的排，外边的外。",
    "en": "排 as in 排队 · 外 as in 外边",
-   "audio": null
+   "audio": "7ec278d04ca0.mp3"
   },
   "接孩子": {
    "say": "「接孩子」——接受的接，小孩的孩，桌子的子。",
    "en": "接 as in 接受 · 孩 as in 小孩 · 子 as in 桌子",
-   "audio": null
+   "audio": "f6f4e939d23f.mp3"
   },
   "接收": {
    "say": "「接收」——接受的接，收到的收。",
    "en": "接 as in 接受 · 收 as in 收到",
-   "audio": null
+   "audio": "2ab418a8d9da.mp3"
   },
   "提高": {
    "say": "「提高」——提问的提，高兴的高。",
    "en": "提 as in 提问 · 高 as in 高兴",
-   "audio": null
+   "audio": "06f9ad9a71c2.mp3"
   },
   "提高水平": {
    "say": "「提高水平」——提问的提，高兴的高，水果的水，平时的平。",
    "en": "提 as in 提问 · 高 as in 高兴 · 水 as in 水果 · 平 as in 平时",
-   "audio": null
+   "audio": "dea91184ea58.mp3"
   },
   "搬东西": {
    "say": "「搬东西」——搬家的搬，东京的东，西瓜的西。",
    "en": "搬 as in 搬家 · 东 as in 东京 · 西 as in 西瓜",
-   "audio": null
+   "audio": "004136968c1f.mp3"
   },
   "搬家": {
    "say": "「搬家」——搬走的搬，大家的家。",
    "en": "搬 as in 搬走 · 家 as in 大家",
-   "audio": null
+   "audio": "e898735cfe8e.mp3"
   },
   "操场": {
    "say": "「操场」——操作的操，市场的场。",
    "en": "操 as in 操作 · 场 as in 市场",
-   "audio": null
+   "audio": "f9c8fbb681a0.mp3"
   },
   "收到": {
    "say": "「收到」——收拾的收，到了的到。",
    "en": "收 as in 收拾 · 到 as in 到了",
-   "audio": null
+   "audio": "56c416531e4c.mp3"
   },
   "攻打": {
    "say": "「攻打」——攻击的攻，打电话的打。",
    "en": "攻 as in 攻击 · 打 as in 打电话",
-   "audio": null
+   "audio": "75dda5620a6b.mp3"
   },
   "攻略": {
    "say": "「攻略」——攻击的攻，省略的略。",
    "en": "攻 as in 攻击 · 略 as in 省略",
-   "audio": null
+   "audio": "84b465e5b22c.mp3"
   },
   "放在桌子上": {
    "say": "「放在桌子上」。",
    "en": "放在桌子上 fàng zài zhuōzi shang",
-   "audio": null
+   "audio": "81a3e0697b61.mp3"
   },
   "放学": {
    "say": "「放学」——放心的放，同学的学。",
    "en": "放 as in 放心 · 学 as in 同学",
-   "audio": null
+   "audio": "8c9d37352f94.mp3"
   },
   "放开": {
    "say": "「放开」——放心的放，开车的开。",
    "en": "放 as in 放心 · 开 as in 开车",
-   "audio": null
+   "audio": "3eab08ac9e85.mp3"
   },
   "放心": {
    "say": "「放心」——放学的放，关心的心。",
    "en": "放 as in 放学 · 心 as in 关心",
-   "audio": null
+   "audio": "3d319dcd9ea3.mp3"
   },
   "故事": {
    "say": "「故事」——故意的故，事情的事。",
    "en": "故 as in 故意 · 事 as in 事情",
-   "audio": null
+   "audio": "a6018db523f1.mp3"
   },
   "教室": {
    "say": "「教室」——教学的教，办公室的室。",
    "en": "教 as in 教学 · 室 as in 办公室",
-   "audio": null
+   "audio": "933945ecba2c.mp3"
   },
   "教汉语": {
    "say": "「教汉语」——教书的教，汉字的汉，英语的语。",
    "en": "教 as in 教书 · 汉 as in 汉字 · 语 as in 英语",
-   "audio": null
+   "audio": "7e2b550c48d3.mp3"
   },
   "散步": {
    "say": "「散步」——散开的散，跑步的步。",
    "en": "散 as in 散开 · 步 as in 跑步",
-   "audio": null
+   "audio": "9f25a6f777f5.mp3"
   },
   "数学": {
    "say": "「数学」——数字的数，放学的学。",
    "en": "数 as in 数字 · 学 as in 放学",
-   "audio": null
+   "audio": "dac5bfa838a3.mp3"
   },
   "数学题": {
    "say": "「数学题」——数字的数，放学的学，问题的题。",
    "en": "数 as in 数字 · 学 as in 放学 · 题 as in 问题",
-   "audio": null
+   "audio": "2ac3101af7f9.mp3"
   },
   "文化": {
    "say": "「文化」——中文的文，变化的化。",
    "en": "文 as in 中文 · 化 as in 变化",
-   "audio": null
+   "audio": "9781498887be.mp3"
   },
   "文章": {
    "say": "「文章」——文化的文，章节的章。",
    "en": "文 as in 文化 · 章 as in 章节",
-   "audio": null
+   "audio": "bacd9bb2f609.mp3"
   },
   "文静": {
    "say": "「文静」——文化的文，安静的静。",
    "en": "文 as in 文化 · 静 as in 安静",
-   "audio": null
+   "audio": "67d387d7a963.mp3"
   },
   "斧头": {
-   "say": "「斧头」——斧子的斧，头发的头。",
-   "en": "斧 as in 斧子 · 头 as in 头发",
-   "audio": null
+   "say": "「斧头」——斧子的斧，手指头的头。",
+   "en": "斧 as in 斧子 · 头 as in 手指头",
+   "audio": "aa6c90517b74.mp3"
   },
   "新同事": {
    "say": "「新同事」——新鲜的新，同学的同，事情的事。",
    "en": "新 as in 新鲜 · 同 as in 同学 · 事 as in 事情",
-   "audio": null
+   "audio": "be0fcdddac5d.mp3"
   },
   "新年": {
    "say": "「新年」——新鲜的新，今年的年。",
    "en": "新 as in 新鲜 · 年 as in 今年",
-   "audio": null
+   "audio": "6b13bfc8c68c.mp3"
   },
   "新闻": {
    "say": "「新闻」——新鲜的新，闻到的闻。",
    "en": "新 as in 新鲜 · 闻 as in 闻到",
-   "audio": null
+   "audio": "eb00ec50321d.mp3"
   },
   "新鲜": {
    "say": "「新鲜」——新闻的新，海鲜的鲜。",
    "en": "新 as in 新闻 · 鲜 as in 海鲜",
-   "audio": null
+   "audio": "c3ddde68fb03.mp3"
   },
   "新鲜水果": {
    "say": "「新鲜水果」——新闻的新，海鲜的鲜，水平的水，苹果的果。",
    "en": "新 as in 新闻 · 鲜 as in 海鲜 · 水 as in 水平 · 果 as in 苹果",
-   "audio": null
+   "audio": "614dc4474948.mp3"
   },
   "方便": {
-   "say": "「方便」——方向的方，便宜的便。",
-   "en": "方 as in 方向 · 便 as in 便宜",
-   "audio": null
+   "say": "「方便」——方向的方，便利的便。",
+   "en": "方 as in 方向 · 便 as in 便利",
+   "audio": "1b7d7148d6df.mp3"
   },
   "方便面": {
-   "say": "「方便面」——方向的方，便宜的便，面包的面。",
-   "en": "方 as in 方向 · 便 as in 便宜 · 面 as in 面包",
-   "audio": null
+   "say": "「方便面」——方向的方，便利的便，面包的面。",
+   "en": "方 as in 方向 · 便 as in 便利 · 面 as in 面包",
+   "audio": "c228b71840be.mp3"
   },
   "方向": {
    "say": "「方向」——地方的方，向来的向。",
    "en": "方 as in 地方 · 向 as in 向来",
-   "audio": null
+   "audio": "0d7650d2c078.mp3"
   },
   "旁边": {
    "say": "「旁边」——旁人的旁，外边的边。",
    "en": "旁 as in 旁人 · 边 as in 外边",
-   "audio": null
+   "audio": "d2cb6d28afcc.mp3"
   },
   "旅游": {
    "say": "「旅游」——旅行的旅，游戏的游。",
    "en": "旅 as in 旅行 · 游 as in 游戏",
-   "audio": null
+   "audio": "8e5456b8862d.mp3"
   },
   "旅游攻略": {
    "say": "「旅游攻略」——旅行的旅，游戏的游，攻击的攻，省略的略。",
    "en": "旅 as in 旅行 · 游 as in 游戏 · 攻 as in 攻击 · 略 as in 省略",
-   "audio": null
+   "audio": "1e54ad37e721.mp3"
   },
   "旅行": {
    "say": "「旅行」——旅游的旅，步行的行。",
    "en": "旅 as in 旅游 · 行 as in 步行",
-   "audio": null
+   "audio": "73aa2e3ef7fb.mp3"
   },
   "无聊": {
    "say": "「无聊」——无语的无，聊天的聊。",
    "en": "无 as in 无语 · 聊 as in 聊天",
-   "audio": null
+   "audio": "ebb9107834dd.mp3"
   },
   "无语": {
    "say": "「无语」——无聊的无，汉语的语。",
    "en": "无 as in 无聊 · 语 as in 汉语",
-   "audio": null
+   "audio": "491a05718f33.mp3"
   },
   "旧衣服": {
    "say": "「旧衣服」——旧书的旧，大衣的衣，舒服的服。",
    "en": "旧 as in 旧书 · 衣 as in 大衣 · 服 as in 舒服",
-   "audio": null
+   "audio": "5e1f2eec59bd.mp3"
   },
   "早上": {
    "say": "「早上」——早饭的早，上课的上。",
    "en": "早 as in 早饭 · 上 as in 上课",
-   "audio": null
+   "audio": "ffbaa221e937.mp3"
   },
   "早就": {
    "say": "「早就」——早上的早，就是的就。",
    "en": "早 as in 早上 · 就 as in 就是",
-   "audio": null
+   "audio": "ba97e3777390.mp3"
   },
   "早饭": {
    "say": "「早饭」——早上的早，吃饭的饭。",
    "en": "早 as in 早上 · 饭 as in 吃饭",
-   "audio": null
+   "audio": "8d9f4b05e6b7.mp3"
   },
   "时候": {
    "say": "「时候」——时间的时，气候的候。",
    "en": "时 as in 时间 · 候 as in 气候",
-   "audio": null
+   "audio": "1b3f28ee53ef.mp3"
   },
   "时间": {
    "say": "「时间」——时候的时，房间的间。",
    "en": "时 as in 时候 · 间 as in 房间",
-   "audio": null
+   "audio": "d15001404d51.mp3"
   },
   "明天": {
    "say": "「明天」——明白的明，今天的天。",
    "en": "明 as in 明白 · 天 as in 今天",
-   "audio": null
+   "audio": "79f97b5dbd9f.mp3"
   },
   "明白": {
    "say": "「明白」——明天的明，白色的白。",
    "en": "明 as in 明天 · 白 as in 白色",
-   "audio": null
+   "audio": "7b4991e8f04f.mp3"
   },
   "星期": {
    "say": "「星期」——星星的星，假期的期。",
    "en": "星 as in 星星 · 期 as in 假期",
-   "audio": null
+   "audio": "614b6cfb3919.mp3"
   },
   "春天": {
    "say": "「春天」——春节的春，今天的天。",
    "en": "春 as in 春节 · 天 as in 今天",
-   "audio": null
+   "audio": "c00750c39ba4.mp3"
   },
   "昨天": {
    "say": "「昨天」——昨晚的昨，今天的天。",
    "en": "昨 as in 昨晚 · 天 as in 今天",
-   "audio": null
+   "audio": "dc9a5bf8a375.mp3"
   },
   "是啊": {
    "say": "「是啊」——但是的是，天啊的啊。",
    "en": "是 as in 但是 · 啊 as in 天啊",
-   "audio": null
+   "audio": "0c41706ac00e.mp3"
   },
   "是谁": {
    "say": "「是谁」——但是的是，谁知道的谁。",
    "en": "是 as in 但是 · 谁 as in 谁知道",
-   "audio": null
+   "audio": "c760a062f8e8.mp3"
   },
   "晚上": {
    "say": "「晚上」——晚饭的晚，上课的上。",
    "en": "晚 as in 晚饭 · 上 as in 上课",
-   "audio": null
+   "audio": "9ddf675b79ca.mp3"
   },
   "晴天": {
    "say": "「晴天」——晴朗的晴，今天的天。",
    "en": "晴 as in 晴朗 · 天 as in 今天",
-   "audio": null
+   "audio": "2e1e68990970.mp3"
   },
   "替补": {
    "say": "「替补」——代替的替，补充的补。",
    "en": "替 as in 代替 · 补 as in 补充",
-   "audio": null
+   "audio": "8b01b3a1d31c.mp3"
   },
   "最后": {
    "say": "「最后」——最近的最，后面的后。",
    "en": "最 as in 最近 · 后 as in 后面",
-   "audio": null
+   "audio": "b96322c6402a.mp3"
   },
   "最后一天": {
    "say": "「最后一天」——最近的最，后面的后，一直的一，今天的天。",
    "en": "最 as in 最近 · 后 as in 后面 · 一 as in 一直 · 天 as in 今天",
-   "audio": null
+   "audio": "d59d8a61d7af.mp3"
   },
   "最好": {
    "say": "「最好」——最近的最，好吃的好。",
    "en": "最 as in 最近 · 好 as in 好吃",
-   "audio": null
+   "audio": "541d4758ebe9.mp3"
   },
   "最近": {
    "say": "「最近」——最后的最，附近的近。",
    "en": "最 as in 最后 · 近 as in 附近",
-   "audio": null
+   "audio": "c215164044c2.mp3"
   },
   "最近怎么样": {
    "say": "「最近怎么样」。",
    "en": "最近怎么样 zuìjìn zěnmeyàng",
-   "audio": null
+   "audio": "6e0418c8aa71.mp3"
   },
   "月亮": {
    "say": "「月亮」——月份的月，漂亮的亮。",
    "en": "月 as in 月份 · 亮 as in 漂亮",
-   "audio": null
+   "audio": "498c1eb30645.mp3"
   },
   "有名": {
    "say": "「有名」——没有的有，名字的名。",
    "en": "有 as in 没有 · 名 as in 名字",
-   "audio": null
+   "audio": "c0d46c1fcd83.mp3"
   },
   "有机会": {
    "say": "「有机会」——没有的有，手机的机，会议的会。",
    "en": "有 as in 没有 · 机 as in 手机 · 会 as in 会议",
-   "audio": null
+   "audio": "05513e35415b.mp3"
   },
   "有点儿": {
    "say": "「有点儿」——没有的有，一点儿的点。",
    "en": "有 as in 没有 · 点 as in 一点儿",
-   "audio": null
+   "audio": "709d3ecac2a8.mp3"
   },
   "有点儿发烧": {
    "say": "「有点儿发烧」。",
    "en": "有点儿发烧 yǒudiǎnr fā shāo",
-   "audio": null
+   "audio": "497f855a9987.mp3"
   },
   "有点儿累": {
    "say": "「有点儿累」——没有的有，一点儿的点，累坏的累。",
    "en": "有 as in 没有 · 点 as in 一点儿 · 累 as in 累坏",
-   "audio": null
+   "audio": "6edd2f59a351.mp3"
   },
   "有问题吗": {
    "say": "「有问题吗」——没有的有，请问的问，题目的题，不是吗的吗。",
    "en": "有 as in 没有 · 问 as in 请问 · 题 as in 题目 · 吗 as in 不是吗",
-   "audio": null
+   "audio": "87fac0413fde.mp3"
   },
   "朋友": {
    "say": "「朋友」——发烧友的友。",
    "en": "友 as in 发烧友",
-   "audio": null
+   "audio": "8a2230c511b2.mp3"
   },
   "服务员": {
    "say": "「服务员」——衣服的服，任务的务，员工的员。",
    "en": "服 as in 衣服 · 务 as in 任务 · 员 as in 员工",
-   "audio": null
+   "audio": "0129bc5de4f4.mp3"
   },
   "本地": {
    "say": "「本地」——笔记本的本，地图的地。",
    "en": "本 as in 笔记本 · 地 as in 地图",
-   "audio": null
+   "audio": "c44353fe42b7.mp3"
   },
   "机会": {
    "say": "「机会」——手机的机，会议的会。",
    "en": "机 as in 手机 · 会 as in 会议",
-   "audio": null
+   "audio": "9bab12348301.mp3"
   },
   "机场": {
    "say": "「机场」——手机的机，市场的场。",
    "en": "机 as in 手机 · 场 as in 市场",
-   "audio": null
+   "audio": "69343d3b9346.mp3"
   },
   "杞人忧天": {
    "say": "「杞人忧天」——枸杞的杞，客人的人，担忧的忧，今天的天。",
    "en": "杞 as in 枸杞 · 人 as in 客人 · 忧 as in 担忧 · 天 as in 今天",
-   "audio": null
+   "audio": "7ca62c998764.mp3"
   },
   "来往": {
    "say": "「来往」——回来的来，往往的往。",
    "en": "来 as in 回来 · 往 as in 往往",
-   "audio": null
+   "audio": "b44ac57aa566.mp3"
   },
   "杯子": {
    "say": "「杯子」——水杯的杯，桌子的子。",
    "en": "杯 as in 水杯 · 子 as in 桌子",
-   "audio": null
+   "audio": "037ff8edde88.mp3"
   },
   "极了": {
-   "say": "「极了」——极其的极，除了的了。",
-   "en": "极 as in 极其 · 了 as in 除了",
-   "audio": null
+   "say": "「极了」——极其的极，不了的了。",
+   "en": "极 as in 极其 · 了 as in 不了",
+   "audio": "4bb27bfb6479.mp3"
   },
   "树林": {
    "say": "「树林」——树叶的树，森林的林。",
    "en": "树 as in 树叶 · 林 as in 森林",
-   "audio": null
+   "audio": "781d98c5d306.mp3"
   },
   "校长": {
-   "say": "「校长」——学校的校，长大的长。",
-   "en": "校 as in 学校 · 长 as in 长大",
-   "audio": null
+   "say": "「校长」——学校的校。",
+   "en": "校 as in 学校",
+   "audio": "508fbca48ead.mp3"
   },
   "根据": {
    "say": "「根据」——根本的根，据说的据。",
    "en": "根 as in 根本 · 据 as in 据说",
-   "audio": null
+   "audio": "7ff670ff28e5.mp3"
   },
   "桌子": {
    "say": "「桌子」——书桌的桌，裤子的子。",
    "en": "桌 as in 书桌 · 子 as in 裤子",
-   "audio": null
+   "audio": "09d279a21df9.mp3"
   },
   "检查": {
    "say": "「检查」——检测的检，查找的查。",
    "en": "检 as in 检测 · 查 as in 查找",
-   "audio": null
+   "audio": "c9688a2ac15e.mp3"
   },
   "检查身体": {
    "say": "「检查身体」——检测的检，查找的查，身边的身，体育的体。",
    "en": "检 as in 检测 · 查 as in 查找 · 身 as in 身边 · 体 as in 体育",
-   "audio": null
+   "audio": "32a85c566a7a.mp3"
   },
   "森林": {
    "say": "「森林」——森严的森，树林的林。",
    "en": "森 as in 森严 · 林 as in 树林",
-   "audio": null
+   "audio": "2f349c9d0568.mp3"
   },
   "椅子": {
    "say": "「椅子」——座椅的椅，桌子的子。",
    "en": "椅 as in 座椅 · 子 as in 桌子",
-   "audio": null
+   "audio": "4579b6236c95.mp3"
   },
   "欢迎": {
    "say": "「欢迎」——喜欢的欢，迎接的迎。",
    "en": "欢 as in 喜欢 · 迎 as in 迎接",
-   "audio": null
+   "audio": "00e868d69663.mp3"
   },
   "正在": {
    "say": "「正在」——正好的正，现在的在。",
    "en": "正 as in 正好 · 在 as in 现在",
-   "audio": null
+   "audio": "bf7c0c7500d4.mp3"
   },
   "步行": {
    "say": "「步行」——跑步的步，旅行的行。",
    "en": "步 as in 跑步 · 行 as in 旅行",
-   "audio": null
+   "audio": "d3b4f0a4d512.mp3"
   },
   "死亡": {
    "say": "「死亡」——死人的死，逃亡的亡。",
    "en": "死 as in 死人 · 亡 as in 逃亡",
-   "audio": null
+   "audio": "cd3c9e0eb025.mp3"
   },
   "母亲": {
    "say": "「母亲」——母女的母，亲人的亲。",
    "en": "母 as in 母女 · 亲 as in 亲人",
-   "audio": null
+   "audio": "cdd08d8db474.mp3"
   },
   "每个": {
    "say": "「每个」——每天的每，几个的个。",
    "en": "每 as in 每天 · 个 as in 几个",
-   "audio": null
+   "audio": "ff9b23da4446.mp3"
   },
   "每个人": {
    "say": "「每个人」——每天的每，几个的个，客人的人。",
    "en": "每 as in 每天 · 个 as in 几个 · 人 as in 客人",
-   "audio": null
+   "audio": "20b38e21bdb1.mp3"
   },
   "每个小时": {
    "say": "「每个小时」——每天的每，几个的个，小姐的小，时候的时。",
    "en": "每 as in 每天 · 个 as in 几个 · 小 as in 小姐 · 时 as in 时候",
-   "audio": null
+   "audio": "6b8a0c0ced75.mp3"
   },
   "每天": {
    "say": "「每天」——每个的每，今天的天。",
    "en": "每 as in 每个 · 天 as in 今天",
-   "audio": null
+   "audio": "332e015ffbaf.mp3"
   },
   "比赛": {
    "say": "「比赛」——比较的比，赛车的赛。",
    "en": "比 as in 比较 · 赛 as in 赛车",
-   "audio": null
+   "audio": "378b087e8138.mp3"
   },
   "比较": {
    "say": "「比较」——比赛的比，较大的较。",
    "en": "比 as in 比赛 · 较 as in 较大",
-   "audio": null
+   "audio": "a04879e1f76c.mp3"
   },
   "毛巾": {
    "say": "「毛巾」——毛笔的毛，纸巾的巾。",
    "en": "毛 as in 毛笔 · 巾 as in 纸巾",
-   "audio": null
+   "audio": "0a268c05cbaa.mp3"
   },
   "毛笔": {
    "say": "「毛笔」——毛巾的毛，铅笔的笔。",
    "en": "毛 as in 毛巾 · 笔 as in 铅笔",
-   "audio": null
+   "audio": "4dc4d1bd8572.mp3"
   },
   "气息": {
    "say": "「气息」——不客气的气，休息的息。",
    "en": "气 as in 不客气 · 息 as in 休息",
-   "audio": null
+   "audio": "11b40bb7819e.mp3"
   },
   "水平": {
    "say": "「水平」——水果的水，平时的平。",
    "en": "水 as in 水果 · 平 as in 平时",
-   "audio": null
+   "audio": "519221c6f8c3.mp3"
   },
   "水果": {
    "say": "「水果」——水平的水，苹果的果。",
    "en": "水 as in 水平 · 果 as in 苹果",
-   "audio": null
+   "audio": "c4453616cb1e.mp3"
   },
   "永远": {
    "say": "「永远」——永久的永，远方的远。",
    "en": "永 as in 永久 · 远 as in 远方",
-   "audio": null
+   "audio": "28d328ad5d32.mp3"
   },
   "汉语": {
    "say": "「汉语」——汉字的汉，英语的语。",
    "en": "汉 as in 汉字 · 语 as in 英语",
-   "audio": null
+   "audio": "b0fe0e2482ab.mp3"
   },
   "汉语老师": {
    "say": "「汉语老师」——汉字的汉，英语的语，老公的老，师傅的师。",
    "en": "汉 as in 汉字 · 语 as in 英语 · 老 as in 老公 · 师 as in 师傅",
-   "audio": null
+   "audio": "9fa9629b8e2e.mp3"
   },
   "没关系": {
    "say": "「没关系」——没有的没，关心的关，系统的系。",
    "en": "没 as in 没有 · 关 as in 关心 · 系 as in 系统",
-   "audio": null
+   "audio": "78e697498830.mp3"
   },
   "没办法": {
    "say": "「没办法」——没有的没，办公室的办，方法的法。",
    "en": "没 as in 没有 · 办 as in 办公室 · 法 as in 方法",
-   "audio": null
+   "audio": "f7ce5de174e9.mp3"
   },
   "没有": {
    "say": "「没有」——没关系的没，有点儿的有。",
    "en": "没 as in 没关系 · 有 as in 有点儿",
-   "audio": null
+   "audio": "a16f600ca2e8.mp3"
   },
   "没面子": {
    "say": "「没面子」——面包的面，桌子的子。",
    "en": "面 as in 面包 · 子 as in 桌子",
-   "audio": null
+   "audio": "ba4185f88d45.mp3"
   },
   "法语": {
    "say": "「法语」——办法的法，汉语的语。",
    "en": "法 as in 办法 · 语 as in 汉语",
-   "audio": null
+   "audio": "1f718c12f8c3.mp3"
   },
   "注意": {
    "say": "「注意」——注重的注，意思的意。",
    "en": "注 as in 注重 · 意 as in 意思",
-   "audio": null
+   "audio": "2723dadfed6c.mp3"
   },
   "注意身体": {
    "say": "「注意身体」——注重的注，意思的意，身边的身，体育的体。",
    "en": "注 as in 注重 · 意 as in 意思 · 身 as in 身边 · 体 as in 体育",
-   "audio": null
+   "audio": "77d91f22ebaa.mp3"
   },
   "洋酒": {
    "say": "「洋酒」——海洋的洋，啤酒的酒。",
    "en": "洋 as in 海洋 · 酒 as in 啤酒",
-   "audio": null
+   "audio": "13cfd542fc02.mp3"
   },
   "洗手间": {
    "say": "「洗手间」——洗脸的洗，手机的手，时间的间。",
    "en": "洗 as in 洗脸 · 手 as in 手机 · 间 as in 时间",
-   "audio": null
+   "audio": "502413b86147.mp3"
   },
   "洗澡": {
    "say": "「洗澡」——洗手的洗，澡堂的澡。",
    "en": "洗 as in 洗手 · 澡 as in 澡堂",
-   "audio": null
+   "audio": "6600cd26e5ef.mp3"
   },
   "洗盘子": {
    "say": "「洗盘子」——洗手的洗，托盘的盘，桌子的子。",
    "en": "洗 as in 洗手 · 盘 as in 托盘 · 子 as in 桌子",
-   "audio": null
+   "audio": "da774d44f248.mp3"
   },
   "活泼": {
    "say": "「活泼」——生活的活，泼水的泼。",
    "en": "活 as in 生活 · 泼 as in 泼水",
-   "audio": null
+   "audio": "f15e0385f93b.mp3"
   },
   "清楚": {
    "say": "「清楚」——清水的清。",
    "en": "清 as in 清水",
-   "audio": null
+   "audio": "adaccf7df0ab.mp3"
   },
   "清水": {
    "say": "「清水」——清楚的清，水果的水。",
    "en": "清 as in 清楚 · 水 as in 水果",
-   "audio": null
+   "audio": "7e822695f3ac.mp3"
   },
   "游学": {
    "say": "「游学」——游戏的游，放学的学。",
    "en": "游 as in 游戏 · 学 as in 放学",
-   "audio": null
+   "audio": "c24de6c03d30.mp3"
   },
   "游客": {
    "say": "「游客」——游戏的游，客人的客。",
    "en": "游 as in 游戏 · 客 as in 客人",
-   "audio": null
+   "audio": "70fe68e92355.mp3"
   },
   "游戏": {
    "say": "「游戏」——旅游的游，演戏的戏。",
    "en": "游 as in 旅游 · 戏 as in 演戏",
-   "audio": null
+   "audio": "279667687c70.mp3"
   },
   "游泳": {
    "say": "「游泳」——游戏的游，泳衣的泳。",
    "en": "游 as in 游戏 · 泳 as in 泳衣",
-   "audio": null
+   "audio": "aca74dc075a4.mp3"
   },
   "滑雪": {
    "say": "「滑雪」——滑冰的滑，下雪的雪。",
    "en": "滑 as in 滑冰 · 雪 as in 下雪",
-   "audio": null
+   "audio": "913527b992ad.mp3"
   },
   "满意": {
    "say": "「满意」——满足的满，意思的意。",
    "en": "满 as in 满足 · 意 as in 意思",
-   "audio": null
+   "audio": "c9191559d3eb.mp3"
   },
   "漂亮": {
    "say": "「漂亮」——月亮的亮。",
    "en": "亮 as in 月亮",
-   "audio": null
+   "audio": "934c65057d12.mp3"
   },
   "火车站": {
    "say": "「火车站」——着火的火，开车的车，站起来的站。",
    "en": "火 as in 着火 · 车 as in 开车 · 站 as in 站起来",
-   "audio": null
+   "audio": "b72390935197.mp3"
   },
   "热情": {
    "say": "「热情」——热水的热，心情的情。",
    "en": "热 as in 热水 · 情 as in 心情",
-   "audio": null
+   "audio": "74655f556361.mp3"
   },
   "然后": {
    "say": "「然后」——当然的然，后面的后。",
    "en": "然 as in 当然 · 后 as in 后面",
-   "audio": null
+   "audio": "92703e649a85.mp3"
   },
   "照片": {
    "say": "「照片」——照顾的照，相片的片。",
    "en": "照 as in 照顾 · 片 as in 相片",
-   "audio": null
+   "audio": "056b206fed17.mp3"
   },
   "照相机": {
-   "say": "「照相机」——照顾的照，相片的相，手机的机。",
-   "en": "照 as in 照顾 · 相 as in 相片 · 机 as in 手机",
-   "audio": null
+   "say": "「照相机」——照顾的照，手机的机。",
+   "en": "照 as in 照顾 · 机 as in 手机",
+   "audio": "a446f011e69a.mp3"
   },
   "照顾": {
    "say": "「照顾」——照片的照，顾客的顾。",
    "en": "照 as in 照片 · 顾 as in 顾客",
-   "audio": null
+   "audio": "6226547c7e44.mp3"
   },
   "照顾孩子": {
    "say": "「照顾孩子」——照片的照，顾客的顾，小孩的孩，桌子的子。",
    "en": "照 as in 照片 · 顾 as in 顾客 · 孩 as in 小孩 · 子 as in 桌子",
-   "audio": null
+   "audio": "49aef24c9a0c.mp3"
   },
   "照骗": {
    "say": "「照骗」——照顾的照，骗子的骗。",
    "en": "照 as in 照顾 · 骗 as in 骗子",
-   "audio": null
+   "audio": "b23f88962e25.mp3"
   },
   "熊猫": {
    "say": "「熊猫」——黑熊的熊，小猫的猫。",
    "en": "熊 as in 黑熊 · 猫 as in 小猫",
-   "audio": null
+   "audio": "1703b1e8e4d2.mp3"
   },
   "燃烧": {
    "say": "「燃烧」——燃料的燃，发烧的烧。",
    "en": "燃 as in 燃料 · 烧 as in 发烧",
-   "audio": null
+   "audio": "7bc4cf3bc37b.mp3"
   },
   "爆发": {
    "say": "「爆发」——爆炸的爆，发现的发。",
    "en": "爆 as in 爆炸 · 发 as in 发现",
-   "audio": null
+   "audio": "8ebd7fe71c46.mp3"
   },
   "爆料": {
    "say": "「爆料」——爆炸的爆，饮料的料。",
    "en": "爆 as in 爆炸 · 料 as in 饮料",
-   "audio": null
+   "audio": "b7959f8f9058.mp3"
   },
   "爬山": {
    "say": "「爬山」——爬行的爬，山路的山。",
    "en": "爬 as in 爬行 · 山 as in 山路",
-   "audio": null
+   "audio": "584ccd729fbd.mp3"
   },
   "爱好": {
-   "say": "「爱好」——可爱的爱，好奇的好。",
-   "en": "爱 as in 可爱 · 好 as in 好奇",
-   "audio": null
+   "say": "「爱好」——可爱的爱，好吃的好。",
+   "en": "爱 as in 可爱 · 好 as in 好吃",
+   "audio": "58b2de53214a.mp3"
   },
   "爱屋及乌": {
    "say": "「爱屋及乌」——爱好的爱，屋子的屋，以及的及，乌鸦的乌。",
    "en": "爱 as in 爱好 · 屋 as in 屋子 · 及 as in 以及 · 乌 as in 乌鸦",
-   "audio": null
+   "audio": "bae033efedb4.mp3"
   },
   "父亲": {
    "say": "「父亲」——父母的父，亲人的亲。",
    "en": "父 as in 父母 · 亲 as in 亲人",
-   "audio": null
+   "audio": "7b1043154d36.mp3"
   },
   "爷爷": {
    "say": "「爷爷」——老爷的爷。",
    "en": "爷 as in 老爷",
-   "audio": null
+   "audio": "ccf071f7e893.mp3"
   },
   "爷爷奶奶": {
    "say": "「爷爷奶奶」——老爷的爷，牛奶的奶。",
    "en": "爷 as in 老爷 · 奶 as in 牛奶",
-   "audio": null
+   "audio": "c5e9e5548651.mp3"
   },
   "爸爸": {
    "say": "「爸爸」——爸妈的爸。",
    "en": "爸 as in 爸妈",
-   "audio": null
+   "audio": "6f78efbe2e24.mp3"
   },
   "牛奶": {
    "say": "「牛奶」——吹牛的牛，奶奶的奶。",
    "en": "牛 as in 吹牛 · 奶 as in 奶奶",
-   "audio": null
+   "audio": "d347557c7552.mp3"
   },
   "牧场": {
    "say": "「牧场」——牧羊的牧，市场的场。",
    "en": "牧 as in 牧羊 · 场 as in 市场",
-   "audio": null
+   "audio": "ddd12c802470.mp3"
   },
   "特别": {
    "say": "「特别」——特意的特，别人的别。",
    "en": "特 as in 特意 · 别 as in 别人",
-   "audio": null
+   "audio": "e34071b1612a.mp3"
   },
   "猛虎": {
    "say": "「猛虎」——猛然的猛，老虎的虎。",
    "en": "猛 as in 猛然 · 虎 as in 老虎",
-   "audio": null
+   "audio": "6e52cc4be8f4.mp3"
   },
   "玩儿": {
    "say": "「玩儿」——玩具的玩。",
    "en": "玩 as in 玩具",
-   "audio": null
+   "audio": "3a1795a0872a.mp3"
   },
   "玩儿游戏": {
    "say": "「玩儿游戏」——玩具的玩，旅游的游，演戏的戏。",
    "en": "玩 as in 玩具 · 游 as in 旅游 · 戏 as in 演戏",
-   "audio": null
+   "audio": "c588f6def46c.mp3"
   },
   "环境": {
    "say": "「环境」——环保的环，处境的境。",
    "en": "环 as in 环保 · 境 as in 处境",
-   "audio": null
+   "audio": "0d49fa39dc8e.mp3"
   },
   "环境很好": {
    "say": "「环境很好」——环保的环，处境的境，很是的很，好吃的好。",
    "en": "环 as in 环保 · 境 as in 处境 · 很 as in 很是 · 好 as in 好吃",
-   "audio": null
+   "audio": "e19d4b3ff006.mp3"
   },
   "现在": {
    "say": "「现在」——发现的现，正在的在。",
    "en": "现 as in 发现 · 在 as in 正在",
-   "audio": null
+   "audio": "cf7eeb199db3.mp3"
   },
   "现在休息": {
    "say": "「现在休息」——发现的现，正在的在，休假的休，消息的息。",
    "en": "现 as in 发现 · 在 as in 正在 · 休 as in 休假 · 息 as in 消息",
-   "audio": null
+   "audio": "722fc560ce95.mp3"
   },
   "班服": {
    "say": "「班服」——上班的班，衣服的服。",
    "en": "班 as in 上班 · 服 as in 衣服",
-   "audio": null
+   "audio": "720b0e34c0a1.mp3"
   },
   "班级": {
    "say": "「班级」——上班的班，年级的级。",
    "en": "班 as in 上班 · 级 as in 年级",
-   "audio": null
+   "audio": "9f3f9a82b91d.mp3"
   },
   "理智": {
    "say": "「理智」——经理的理，智能的智。",
    "en": "理 as in 经理 · 智 as in 智能",
-   "audio": null
+   "audio": "28c5fec1c626.mp3"
   },
   "瓶子": {
    "say": "「瓶子」——花瓶的瓶，桌子的子。",
    "en": "瓶 as in 花瓶 · 子 as in 桌子",
-   "audio": null
+   "audio": "ec2bc3fab99f.mp3"
   },
   "甜瓜": {
    "say": "「甜瓜」——甜点的甜，西瓜的瓜。",
    "en": "甜 as in 甜点 · 瓜 as in 西瓜",
-   "audio": null
+   "audio": "133553ae3982.mp3"
   },
   "生孩子": {
    "say": "「生孩子」——医生的生，小孩的孩，桌子的子。",
    "en": "生 as in 医生 · 孩 as in 小孩 · 子 as in 桌子",
-   "audio": null
+   "audio": "ad1d4e862683.mp3"
   },
   "生日": {
    "say": "「生日」——医生的生，节日的日。",
    "en": "生 as in 医生 · 日 as in 节日",
-   "audio": null
+   "audio": "57843aef4d4e.mp3"
   },
   "生日礼物": {
    "say": "「生日礼物」——医生的生，节日的日，礼貌的礼，动物的物。",
    "en": "生 as in 医生 · 日 as in 节日 · 礼 as in 礼貌 · 物 as in 动物",
-   "audio": null
+   "audio": "a64da5ba1dbc.mp3"
   },
   "生日蛋糕": {
    "say": "「生日蛋糕」——医生的生，节日的日，鸡蛋的蛋，年糕的糕。",
    "en": "生 as in 医生 · 日 as in 节日 · 蛋 as in 鸡蛋 · 糕 as in 年糕",
-   "audio": null
+   "audio": "752ad7d96af7.mp3"
   },
   "生气": {
    "say": "「生气」——医生的生，不客气的气。",
    "en": "生 as in 医生 · 气 as in 不客气",
-   "audio": null
+   "audio": "d9dc53560323.mp3"
   },
   "生病": {
    "say": "「生病」——医生的生，病人的病。",
    "en": "生 as in 医生 · 病 as in 病人",
-   "audio": null
+   "audio": "e071de8ea91a.mp3"
   },
   "生菜": {
    "say": "「生菜」——医生的生，菜单的菜。",
    "en": "生 as in 医生 · 菜 as in 菜单",
-   "audio": null
+   "audio": "935ff72f13ec.mp3"
   },
   "电子邮件": {
    "say": "「电子邮件」——电话的电，桌子的子，邮箱的邮，事件的件。",
    "en": "电 as in 电话 · 子 as in 桌子 · 邮 as in 邮箱 · 件 as in 事件",
-   "audio": null
+   "audio": "712e3d3e7fa4.mp3"
   },
   "电影": {
    "say": "「电影」——电话的电，影响的影。",
    "en": "电 as in 电话 · 影 as in 影响",
-   "audio": null
+   "audio": "c815d1dbece5.mp3"
   },
   "电梯": {
    "say": "「电梯」——电话的电，楼梯的梯。",
    "en": "电 as in 电话 · 梯 as in 楼梯",
-   "audio": null
+   "audio": "274a78ba85a7.mp3"
   },
   "电脑": {
    "say": "「电脑」——电话的电，脑子的脑。",
    "en": "电 as in 电话 · 脑 as in 脑子",
-   "audio": null
+   "audio": "040cb756e9ce.mp3"
   },
   "电脑游戏": {
    "say": "「电脑游戏」——电话的电，脑子的脑，旅游的游，演戏的戏。",
    "en": "电 as in 电话 · 脑 as in 脑子 · 游 as in 旅游 · 戏 as in 演戏",
-   "audio": null
+   "audio": "ec327408170d.mp3"
   },
   "电视": {
    "say": "「电视」——电话的电，视力的视。",
    "en": "电 as in 电话 · 视 as in 视力",
-   "audio": null
+   "audio": "264d8f2afb45.mp3"
   },
   "电视节目": {
    "say": "「电视节目」——电话的电，视力的视，季节的节，目前的目。",
    "en": "电 as in 电话 · 视 as in 视力 · 节 as in 季节 · 目 as in 目前",
-   "audio": null
+   "audio": "5bf28f491099.mp3"
   },
   "电话": {
    "say": "「电话」——电脑的电，说话的话。",
    "en": "电 as in 电脑 · 话 as in 说话",
-   "audio": null
+   "audio": "57276b3b59cc.mp3"
   },
   "画画儿": {
    "say": "「画画儿」——画家的画。",
    "en": "画 as in 画家",
-   "audio": null
+   "audio": "7a1afa2abfb0.mp3"
   },
   "留学": {
    "say": "「留学」——留下的留，放学的学。",
    "en": "留 as in 留下 · 学 as in 放学",
-   "audio": null
+   "audio": "9c131768496d.mp3"
   },
   "留守儿童": {
    "say": "「留守儿童」——留下的留，守住的守，儿子的儿，童年的童。",
    "en": "留 as in 留下 · 守 as in 守住 · 儿 as in 儿子 · 童 as in 童年",
-   "audio": null
+   "audio": "c0a2d9a56856.mp3"
   },
   "疯狂": {
    "say": "「疯狂」——发疯的疯，狂风的狂。",
    "en": "疯 as in 发疯 · 狂 as in 狂风",
-   "audio": null
+   "audio": "6f127a4b323e.mp3"
   },
   "病人": {
    "say": "「病人」——生病的病，客人的人。",
    "en": "病 as in 生病 · 人 as in 客人",
-   "audio": null
+   "audio": "b2ebfeefd8f3.mp3"
   },
   "病毒": {
    "say": "「病毒」——生病的病，毒药的毒。",
    "en": "病 as in 生病 · 毒 as in 毒药",
-   "audio": null
+   "audio": "f3cb3a22a938.mp3"
   },
   "瘫痪": {
    "say": "「瘫痪」——脑瘫的瘫。",
    "en": "瘫 as in 脑瘫",
-   "audio": null
+   "audio": "074a90aad4dd.mp3"
   },
   "白色": {
    "say": "「白色」——明白的白，颜色的色。",
    "en": "白 as in 明白 · 色 as in 颜色",
-   "audio": null
+   "audio": "caedfe77a119.mp3"
   },
   "白衬衫": {
    "say": "「白衬衫」——明白的白，衬衣的衬，汗衫的衫。",
    "en": "白 as in 明白 · 衬 as in 衬衣 · 衫 as in 汗衫",
-   "audio": null
+   "audio": "1d48c723a7ab.mp3"
   },
   "皮肤": {
    "say": "「皮肤」——皮鞋的皮，肤色的肤。",
    "en": "皮 as in 皮鞋 · 肤 as in 肤色",
-   "audio": null
+   "audio": "c24dfa2cdac2.mp3"
   },
   "皮鞋": {
    "say": "「皮鞋」——皮肤的皮，鞋子的鞋。",
    "en": "皮 as in 皮肤 · 鞋 as in 鞋子",
-   "audio": null
+   "audio": "88f0e5021f35.mp3"
   },
   "盘子": {
    "say": "「盘子」——托盘的盘，桌子的子。",
    "en": "盘 as in 托盘 · 子 as in 桌子",
-   "audio": null
+   "audio": "8058fc9dcfff.mp3"
   },
   "相互": {
    "say": "「相互」——互相的相，互相的互。",
    "en": "相 as in 互相 · 互 as in 互相",
-   "audio": null
+   "audio": "43ed303221be.mp3"
   },
   "相亲": {
    "say": "「相亲」——互相的相，亲人的亲。",
    "en": "相 as in 互相 · 亲 as in 亲人",
-   "audio": null
+   "audio": "17ec7832e033.mp3"
   },
   "相信": {
    "say": "「相信」——互相的相，信用卡的信。",
    "en": "相 as in 互相 · 信 as in 信用卡",
-   "audio": null
+   "audio": "7edc1ca24a0f.mp3"
   },
   "相信自己": {
    "say": "「相信自己」——互相的相，信用卡的信，自然的自，自己人的己。",
    "en": "相 as in 互相 · 信 as in 信用卡 · 自 as in 自然 · 己 as in 自己人",
-   "audio": null
+   "audio": "9b96a71dc705.mp3"
   },
   "相片": {
    "say": "「相片」——照片的片。",
    "en": "片 as in 照片",
-   "audio": null
+   "audio": "d31a883bc8be.mp3"
   },
   "看不清楚": {
    "say": "「看不清楚」——看见的看，不客气的不，清水的清，头脑清楚的楚。",
    "en": "看 as in 看见 · 不 as in 不客气 · 清 as in 清水 · 楚 as in 头脑清楚",
-   "audio": null
+   "audio": "b84431083831.mp3"
   },
   "看书": {
    "say": "「看书」——看见的看，读书的书。",
    "en": "看 as in 看见 · 书 as in 读书",
-   "audio": null
+   "audio": "8efc891a5a5d.mp3"
   },
   "看新闻": {
    "say": "「看新闻」——看见的看，新鲜的新，闻到的闻。",
    "en": "看 as in 看见 · 新 as in 新鲜 · 闻 as in 闻到",
-   "audio": null
+   "audio": "9da72e92bb34.mp3"
   },
   "看病": {
    "say": "「看病」——看见的看，生病的病。",
    "en": "看 as in 看见 · 病 as in 生病",
-   "audio": null
+   "audio": "6945b7f72866.mp3"
   },
   "看菜单": {
    "say": "「看菜单」——看见的看，青菜的菜，简单的单。",
    "en": "看 as in 看见 · 菜 as in 青菜 · 单 as in 简单",
-   "audio": null
+   "audio": "28fc591745e7.mp3"
   },
   "看见": {
    "say": "「看见」——看书的看，见面的见。",
    "en": "看 as in 看书 · 见 as in 见面",
-   "audio": null
+   "audio": "01b2759ed8d1.mp3"
   },
   "看过": {
    "say": "「看过」——看见的看，过去的过。",
    "en": "看 as in 看见 · 过 as in 过去",
-   "audio": null
+   "audio": "0a67f71dfb32.mp3"
   },
   "看黑板": {
    "say": "「看黑板」——看见的看，黑色的黑，老板的板。",
    "en": "看 as in 看见 · 黑 as in 黑色 · 板 as in 老板",
-   "audio": null
+   "audio": "8d9951a8fd89.mp3"
   },
   "真金不怕火炼": {
    "say": "「真金不怕火炼」。",
    "en": "真金不怕火炼 zhēn jīn bú pà huǒ liàn",
-   "audio": null
+   "audio": "4fa0c7d72dbc.mp3"
   },
   "眼睛": {
    "say": "「眼睛」——眼镜的眼。",
    "en": "眼 as in 眼镜",
-   "audio": null
+   "audio": "95b2df4ef8d6.mp3"
   },
   "眼镜": {
    "say": "「眼镜」——眼睛的眼，镜子的镜。",
    "en": "眼 as in 眼睛 · 镜 as in 镜子",
-   "audio": null
+   "audio": "787df4f2605c.mp3"
   },
   "着急": {
-   "say": "「着急」——睡着的着，急忙的急。",
-   "en": "着 as in 睡着 · 急 as in 急忙",
-   "audio": null
+   "say": "「着急」——急忙的急。",
+   "en": "急 as in 急忙",
+   "audio": "408aa1c5ce55.mp3"
   },
   "着火": {
-   "say": "「着火」——着急的着，火车的火。",
-   "en": "着 as in 着急 · 火 as in 火车",
-   "audio": null
+   "say": "「着火」——火车的火。",
+   "en": "火 as in 火车",
+   "audio": "2d7433c2f5f3.mp3"
   },
   "睡不着": {
    "say": "「睡不着」——睡觉的睡，不客气的不。",
    "en": "睡 as in 睡觉 · 不 as in 不客气",
-   "audio": null
+   "audio": "1e05d4618e57.mp3"
   },
   "睡着": {
-   "say": "「睡着」——睡觉的睡，着急的着。",
-   "en": "睡 as in 睡觉 · 着 as in 着急",
-   "audio": null
+   "say": "「睡着」——睡觉的睡。",
+   "en": "睡 as in 睡觉",
+   "audio": "646dd946a5ec.mp3"
   },
   "睡觉": {
    "say": "「睡觉」——睡着的睡。",
    "en": "睡 as in 睡着",
-   "audio": null
+   "audio": "39f190e1a977.mp3"
   },
   "知道": {
    "say": "「知道」——知识的知，街道的道。",
    "en": "知 as in 知识 · 道 as in 街道",
-   "audio": null
+   "audio": "269e055db68b.mp3"
   },
   "短头发": {
    "say": "「短头发」——长短的短，手指头的头。",
    "en": "短 as in 长短 · 头 as in 手指头",
-   "audio": null
+   "audio": "b16c5d1d26d3.mp3"
   },
   "礼尚往来": {
    "say": "「礼尚往来」——礼物的礼，时尚的尚，往往的往，回来的来。",
    "en": "礼 as in 礼物 · 尚 as in 时尚 · 往 as in 往往 · 来 as in 回来",
-   "audio": null
+   "audio": "b4c741dacd1a.mp3"
   },
   "礼物": {
    "say": "「礼物」——礼貌的礼，动物的物。",
    "en": "礼 as in 礼貌 · 物 as in 动物",
-   "audio": null
+   "audio": "6c1f153abf73.mp3"
   },
   "神仙": {
    "say": "「神仙」——神奇的神，仙女的仙。",
    "en": "神 as in 神奇 · 仙 as in 仙女",
-   "audio": null
+   "audio": "747c9de6f661.mp3"
   },
   "神奇": {
    "say": "「神奇」——神仙的神，奇怪的奇。",
    "en": "神 as in 神仙 · 奇 as in 奇怪",
-   "audio": null
+   "audio": "b3aa84229020.mp3"
   },
   "禁止": {
    "say": "「禁止」——禁区的禁，停止的止。",
    "en": "禁 as in 禁区 · 止 as in 停止",
-   "audio": null
+   "audio": "4ff9fbbcd1ea.mp3"
   },
   "离学校": {
    "say": "「离学校」——离开的离，放学的学，校长的校。",
    "en": "离 as in 离开 · 学 as in 放学 · 校 as in 校长",
-   "audio": null
+   "audio": "60eb883e8ae0.mp3"
   },
   "离开": {
    "say": "「离开」——距离的离，开车的开。",
    "en": "离 as in 距离 · 开 as in 开车",
-   "audio": null
+   "audio": "ea2336563c0f.mp3"
   },
   "离开家": {
    "say": "「离开家」——距离的离，开车的开，大家的家。",
    "en": "离 as in 距离 · 开 as in 开车 · 家 as in 大家",
-   "audio": null
+   "audio": "d91f0427200a.mp3"
   },
   "秋天": {
    "say": "「秋天」——秋季的秋，今天的天。",
    "en": "秋 as in 秋季 · 天 as in 今天",
-   "audio": null
+   "audio": "4c06671f1bdc.mp3"
   },
   "秘书": {
    "say": "「秘书」——秘密的秘，看书的书。",
    "en": "秘 as in 秘密 · 书 as in 看书",
-   "audio": null
+   "audio": "450d35a31bba.mp3"
   },
   "空调": {
    "say": "「空调」——空气的空，调整的调。",
    "en": "空 as in 空气 · 调 as in 调整",
-   "audio": null
+   "audio": "f7a9c90b00da.mp3"
   },
   "穿皮鞋": {
    "say": "「穿皮鞋」——穿上的穿，皮肤的皮，鞋子的鞋。",
    "en": "穿 as in 穿上 · 皮 as in 皮肤 · 鞋 as in 鞋子",
-   "audio": null
+   "audio": "e62ad0d4f620.mp3"
   },
   "穿衣服": {
    "say": "「穿衣服」——穿上的穿，大衣的衣，舒服的服。",
    "en": "穿 as in 穿上 · 衣 as in 大衣 · 服 as in 舒服",
-   "audio": null
+   "audio": "e6a5e15d02db.mp3"
   },
   "突出": {
    "say": "「突出」——突然的突，出去的出。",
    "en": "突 as in 突然 · 出 as in 出去",
-   "audio": null
+   "audio": "fba2d488a26d.mp3"
   },
   "突然": {
    "say": "「突然」——突出的突，当然的然。",
    "en": "突 as in 突出 · 然 as in 当然",
-   "audio": null
+   "audio": "1df123912cb5.mp3"
   },
   "站在门口": {
    "say": "「站在门口」——火车站的站，现在的在，出门的门，口渴的口。",
    "en": "站 as in 火车站 · 在 as in 现在 · 门 as in 出门 · 口 as in 口渴",
-   "audio": null
+   "audio": "e9c6344668d7.mp3"
   },
   "站起来": {
    "say": "「站起来」——火车站的站，起床的起，回来的来。",
    "en": "站 as in 火车站 · 起 as in 起床 · 来 as in 回来",
-   "audio": null
+   "audio": "d6845bffdef8.mp3"
   },
   "竟然": {
    "say": "「竟然」——毕竟的竟，当然的然。",
    "en": "竟 as in 毕竟 · 然 as in 当然",
-   "audio": null
+   "audio": "0f1ddb152841.mp3"
   },
   "笔记本": {
    "say": "「笔记本」——铅笔的笔，记得的记，本地的本。",
    "en": "笔 as in 铅笔 · 记 as in 记得 · 本 as in 本地",
-   "audio": null
+   "audio": "5b9797936274.mp3"
   },
   "笔试": {
    "say": "「笔试」——铅笔的笔，考试的试。",
    "en": "笔 as in 铅笔 · 试 as in 考试",
-   "audio": null
+   "audio": "2498420a28ef.mp3"
   },
   "第一": {
    "say": "「第一」——第二的第，一直的一。",
    "en": "第 as in 第二 · 一 as in 一直",
-   "audio": null
+   "audio": "5bbf50206fbb.mp3"
   },
   "笼子": {
    "say": "「笼子」——鸟笼的笼，桌子的子。",
    "en": "笼 as in 鸟笼 · 子 as in 桌子",
-   "audio": null
+   "audio": "90e4bfcfd130.mp3"
   },
   "等一会儿": {
    "say": "「等一会儿」——等一下的等，一直的一，会议的会。",
    "en": "等 as in 等一下 · 一 as in 一直 · 会 as in 会议",
-   "audio": null
+   "audio": "b7500381667b.mp3"
   },
   "等我": {
    "say": "「等我」——等一下的等，我们的我。",
    "en": "等 as in 等一下 · 我 as in 我们",
-   "audio": null
+   "audio": "45c9bc8eb5e8.mp3"
   },
   "筷子": {
    "say": "「筷子」——碗筷的筷，桌子的子。",
    "en": "筷 as in 碗筷 · 子 as in 桌子",
-   "audio": null
+   "audio": "90613362ef40.mp3"
   },
   "简单": {
    "say": "「简单」——简直的简，菜单的单。",
    "en": "简 as in 简直 · 单 as in 菜单",
-   "audio": null
+   "audio": "b6741f6380af.mp3"
   },
   "简单的菜": {
    "say": "「简单的菜」——简直的简，菜单的单，别的的的，菜单的菜。",
    "en": "简 as in 简直 · 单 as in 菜单 · 的 as in 别的 · 菜 as in 菜单",
-   "audio": null
+   "audio": "1868abf72c2d.mp3"
   },
   "算了": {
-   "say": "「算了」——打算的算，除了的了。",
-   "en": "算 as in 打算 · 了 as in 除了",
-   "audio": null
+   "say": "「算了」——打算的算，不了的了。",
+   "en": "算 as in 打算 · 了 as in 不了",
+   "audio": "3987f50a44a8.mp3"
   },
   "算数": {
    "say": "「算数」——打算的算，数学的数。",
    "en": "算 as in 打算 · 数 as in 数学",
-   "audio": null
+   "audio": "f4aedd608d41.mp3"
   },
   "篮子": {
    "say": "「篮子」——篮球的篮，桌子的子。",
    "en": "篮 as in 篮球 · 子 as in 桌子",
-   "audio": null
+   "audio": "2e57c16d08dc.mp3"
   },
   "篮球": {
    "say": "「篮球」——篮子的篮，足球的球。",
    "en": "篮 as in 篮子 · 球 as in 足球",
-   "audio": null
+   "audio": "e33388b6618b.mp3"
   },
   "米饭": {
    "say": "「米饭」——大米的米，吃饭的饭。",
    "en": "米 as in 大米 · 饭 as in 吃饭",
-   "audio": null
+   "audio": "cdd550344afe.mp3"
   },
   "红色": {
    "say": "「红色」——红包的红，颜色的色。",
    "en": "红 as in 红包 · 色 as in 颜色",
-   "audio": null
+   "audio": "aa2a0d3da8fc.mp3"
   },
   "练习": {
    "say": "「练习」——训练的练，学习的习。",
    "en": "练 as in 训练 · 习 as in 学习",
-   "audio": null
+   "audio": "8ea161470e72.mp3"
   },
   "练习写字": {
    "say": "「练习写字」——训练的练，学习的习，写信的写，汉字的字。",
    "en": "练 as in 训练 · 习 as in 学习 · 写 as in 写信 · 字 as in 汉字",
-   "audio": null
+   "audio": "514628266519.mp3"
   },
   "练习题": {
    "say": "「练习题」——训练的练，学习的习，问题的题。",
    "en": "练 as in 训练 · 习 as in 学习 · 题 as in 问题",
-   "audio": null
+   "audio": "1a457b72a998.mp3"
   },
   "终于": {
    "say": "「终于」——终点的终，关于的于。",
    "en": "终 as in 终点 · 于 as in 关于",
-   "audio": null
+   "audio": "e2582d5aa25f.mp3"
   },
   "终于到了": {
-   "say": "「终于到了」——终点的终，关于的于，到家的到，除了的了。",
-   "en": "终 as in 终点 · 于 as in 关于 · 到 as in 到家 · 了 as in 除了",
-   "audio": null
+   "say": "「终于到了」——终点的终，关于的于，到家的到，不了的了。",
+   "en": "终 as in 终点 · 于 as in 关于 · 到 as in 到家 · 了 as in 不了",
+   "audio": "5d335c46eb4c.mp3"
   },
   "经历": {
    "say": "「经历」——已经的经，历史的历。",
    "en": "经 as in 已经 · 历 as in 历史",
-   "audio": null
+   "audio": "d7ccdd6f93f6.mp3"
   },
   "经常": {
    "say": "「经常」——已经的经，常常的常。",
    "en": "经 as in 已经 · 常 as in 常常",
-   "audio": null
+   "audio": "80ae2212b71a.mp3"
   },
   "经常见面": {
    "say": "「经常见面」——已经的经，常常的常，看见的见，面包的面。",
    "en": "经 as in 已经 · 常 as in 常常 · 见 as in 看见 · 面 as in 面包",
-   "audio": null
+   "audio": "897fed86abc0.mp3"
   },
   "经理": {
    "say": "「经理」——已经的经，处理的理。",
    "en": "经 as in 已经 · 理 as in 处理",
-   "audio": null
+   "audio": "1d29901b2ef7.mp3"
   },
   "经理办公室": {
    "say": "「经理办公室」。",
    "en": "经理办公室 jīnglǐ bàngōngshì",
-   "audio": null
+   "audio": "221bc5616fd4.mp3"
   },
   "经过": {
    "say": "「经过」——已经的经，过去的过。",
    "en": "经 as in 已经 · 过 as in 过去",
-   "audio": null
+   "audio": "6e754bab2e82.mp3"
   },
   "结婚": {
    "say": "「结婚」——结束的结，婚礼的婚。",
    "en": "结 as in 结束 · 婚 as in 婚礼",
-   "audio": null
+   "audio": "726898c71a0e.mp3"
   },
   "结束": {
    "say": "「结束」——结婚的结，花束的束。",
    "en": "结 as in 结婚 · 束 as in 花束",
-   "audio": null
+   "audio": "1a0ab846395a.mp3"
   },
   "绿茶": {
    "say": "「绿茶」——绿色的绿，喝茶的茶。",
    "en": "绿 as in 绿色 · 茶 as in 喝茶",
-   "audio": null
+   "audio": "836bc4434aff.mp3"
   },
   "网球": {
    "say": "「网球」——上网的网，篮球的球。",
    "en": "网 as in 上网 · 球 as in 篮球",
-   "audio": null
+   "audio": "49cfac45b8a2.mp3"
   },
   "羊肉": {
    "say": "「羊肉」——山羊的羊，牛肉的肉。",
    "en": "羊 as in 山羊 · 肉 as in 牛肉",
-   "audio": null
+   "audio": "69a39b1c2e1d.mp3"
   },
   "美国": {
    "say": "「美国」——美食的美，中国的国。",
    "en": "美 as in 美食 · 国 as in 中国",
-   "audio": null
+   "audio": "cb1bbd8cebfe.mp3"
   },
   "美颜": {
    "say": "「美颜」——美食的美，颜色的颜。",
    "en": "美 as in 美食 · 颜 as in 颜色",
-   "audio": null
+   "audio": "107f015a2b68.mp3"
   },
   "美食广场": {
    "say": "「美食广场」——美国的美，食物的食，广告的广，市场的场。",
    "en": "美 as in 美国 · 食 as in 食物 · 广 as in 广告 · 场 as in 市场",
-   "audio": null
+   "audio": "3e815566226a.mp3"
   },
   "羽毛球": {
    "say": "「羽毛球」——羽绒服的羽，毛笔的毛，篮球的球。",
    "en": "羽 as in 羽绒服 · 毛 as in 毛笔 · 球 as in 篮球",
-   "audio": null
+   "audio": "9202bce1c126.mp3"
   },
   "翻唱": {
    "say": "「翻唱」——翻译的翻，唱歌的唱。",
    "en": "翻 as in 翻译 · 唱 as in 唱歌",
-   "audio": null
+   "audio": "c463e72913d4.mp3"
   },
   "老公": {
    "say": "「老公」——老师的老，公司的公。",
    "en": "老 as in 老师 · 公 as in 公司",
-   "audio": null
+   "audio": "436ae7e39e7f.mp3"
   },
   "老师": {
    "say": "「老师」——老公的老，师傅的师。",
    "en": "老 as in 老公 · 师 as in 师傅",
-   "audio": null
+   "audio": "00529792007e.mp3"
   },
   "考试": {
    "say": "「考试」——思考的考，面试的试。",
    "en": "考 as in 思考 · 试 as in 面试",
-   "audio": null
+   "audio": "fe60583d404a.mp3"
   },
   "考试成绩": {
    "say": "「考试成绩」——思考的考，面试的试，完成的成，绩效的绩。",
    "en": "考 as in 思考 · 试 as in 面试 · 成 as in 完成 · 绩 as in 绩效",
-   "audio": null
+   "audio": "072f68f67c98.mp3"
   },
   "而且": {
    "say": "「而且」——而是的而，并且的且。",
    "en": "而 as in 而是 · 且 as in 并且",
-   "audio": null
+   "audio": "147cf1ef57cc.mp3"
   },
   "耳朵": {
    "say": "「耳朵」——耳机的耳，花朵的朵。",
    "en": "耳 as in 耳机 · 朵 as in 花朵",
-   "audio": null
+   "audio": "236da6bc6d3f.mp3"
   },
   "聊天": {
    "say": "「聊天」——无聊的聊，今天的天。",
    "en": "聊 as in 无聊 · 天 as in 今天",
-   "audio": null
+   "audio": "b94298be27cd.mp3"
   },
   "聊天儿": {
    "say": "「聊天儿」——无聊的聊，今天的天。",
    "en": "聊 as in 无聊 · 天 as in 今天",
-   "audio": null
+   "audio": "215edd2209a6.mp3"
   },
   "聪明": {
    "say": "「聪明」——聪慧的聪，明白的明。",
    "en": "聪 as in 聪慧 · 明 as in 明白",
-   "audio": null
+   "audio": "52e0ff5ee259.mp3"
   },
   "肾病": {
    "say": "「肾病」——肾脏的肾，生病的病。",
    "en": "肾 as in 肾脏 · 病 as in 生病",
-   "audio": null
+   "audio": "98074ebbb60d.mp3"
   },
   "背包": {
    "say": "「背包」——背着的背，面包的包。",
    "en": "背 as in 背着 · 包 as in 面包",
-   "audio": null
+   "audio": "f728053fb4c5.mp3"
   },
   "胡须": {
    "say": "「胡须」——胡子的胡，必须的须。",
    "en": "胡 as in 胡子 · 须 as in 必须",
-   "audio": null
+   "audio": "3660dfbb97f4.mp3"
   },
   "能回": {
    "say": "「能回」——可能的能，回家的回。",
    "en": "能 as in 可能 · 回 as in 回家",
-   "audio": null
+   "audio": "4071dc545105.mp3"
   },
   "脚趾头": {
-   "say": "「脚趾头」——脚下的脚，趾甲的趾，头发的头。",
-   "en": "脚 as in 脚下 · 趾 as in 趾甲 · 头 as in 头发",
-   "audio": null
+   "say": "「脚趾头」——脚下的脚，趾甲的趾，手指头的头。",
+   "en": "脚 as in 脚下 · 趾 as in 趾甲 · 头 as in 手指头",
+   "audio": "84be7edae621.mp3"
   },
   "脸面": {
    "say": "「脸面」——洗脸的脸，面包的面。",
    "en": "脸 as in 洗脸 · 面 as in 面包",
-   "audio": null
+   "audio": "ca9eec2ec9e0.mp3"
   },
   "脾气": {
    "say": "「脾气」——脾脏的脾，不客气的气。",
    "en": "脾 as in 脾脏 · 气 as in 不客气",
-   "audio": null
+   "audio": "67e46e964a17.mp3"
   },
   "腊肉": {
    "say": "「腊肉」——腊肠的腊，牛肉的肉。",
    "en": "腊 as in 腊肠 · 肉 as in 牛肉",
-   "audio": null
+   "audio": "6bbbb7ded698.mp3"
   },
   "腿脚不好": {
    "say": "「腿脚不好」——大腿的腿，脚下的脚，不客气的不，好吃的好。",
    "en": "腿 as in 大腿 · 脚 as in 脚下 · 不 as in 不客气 · 好 as in 好吃",
-   "audio": null
+   "audio": "3dd4fab22a1b.mp3"
   },
   "自己": {
    "say": "「自己」——自然的自。",
    "en": "自 as in 自然",
-   "audio": null
+   "audio": "5e33079c5f3f.mp3"
   },
   "自己的事": {
    "say": "「自己的事」——自然的自，自己人的己，别的的的，事情的事。",
    "en": "自 as in 自然 · 己 as in 自己人 · 的 as in 别的 · 事 as in 事情",
-   "audio": null
+   "audio": "1e033d2af964.mp3"
   },
   "自行车": {
    "say": "「自行车」——自己的自，旅行的行，开车的车。",
    "en": "自 as in 自己 · 行 as in 旅行 · 车 as in 开车",
-   "audio": null
+   "audio": "47a2d8e082df.mp3"
   },
   "舌头": {
-   "say": "「舌头」——舌尖的舌，头发的头。",
-   "en": "舌 as in 舌尖 · 头 as in 头发",
-   "audio": null
+   "say": "「舌头」——舌尖的舌，手指头的头。",
+   "en": "舌 as in 舌尖 · 头 as in 手指头",
+   "audio": "f0848ed29ae2.mp3"
   },
   "舍得": {
    "say": "「舍得」——舍不得的舍，觉得的得。",
    "en": "舍 as in 舍不得 · 得 as in 觉得",
-   "audio": null
+   "audio": "e35b743cd53a.mp3"
   },
   "舒服": {
    "say": "「舒服」——舒心的舒，衣服的服。",
    "en": "舒 as in 舒心 · 服 as in 衣服",
-   "audio": null
+   "audio": "aafca2442f72.mp3"
   },
   "节日": {
    "say": "「节日」——季节的节，生日的日。",
    "en": "节 as in 季节 · 日 as in 生日",
-   "audio": null
+   "audio": "856d60537e53.mp3"
   },
   "节目": {
    "say": "「节目」——季节的节，目前的目。",
    "en": "节 as in 季节 · 目 as in 目前",
-   "audio": null
+   "audio": "ee6b7d20de91.mp3"
   },
   "花茶": {
    "say": "「花茶」——花钱的花，喝茶的茶。",
    "en": "花 as in 花钱 · 茶 as in 喝茶",
-   "audio": null
+   "audio": "a200ec9ea13c.mp3"
   },
   "苗条": {
    "say": "「苗条」——秧苗的苗，面条的条。",
    "en": "苗 as in 秧苗 · 条 as in 面条",
-   "audio": null
+   "audio": "ca283641db8d.mp3"
   },
   "英语": {
    "say": "「英语」——英国的英，汉语的语。",
    "en": "英 as in 英国 · 语 as in 汉语",
-   "audio": null
+   "audio": "a030b700853b.mp3"
   },
   "苹果": {
    "say": "「苹果」——水果的果。",
    "en": "果 as in 水果",
-   "audio": null
+   "audio": "129ed84736b8.mp3"
   },
   "药到病除": {
    "say": "「药到病除」——吃药的药，到了的到，生病的病，除了的除。",
    "en": "药 as in 吃药 · 到 as in 到了 · 病 as in 生病 · 除 as in 除了",
-   "audio": null
+   "audio": "73f3e13d205e.mp3"
   },
   "药房": {
    "say": "「药房」——吃药的药，房间的房。",
    "en": "药 as in 吃药 · 房 as in 房间",
-   "audio": null
+   "audio": "f2abe34eca36.mp3"
   },
   "菜单": {
    "say": "「菜单」——青菜的菜，简单的单。",
    "en": "菜 as in 青菜 · 单 as in 简单",
-   "audio": null
+   "audio": "20c79208e89d.mp3"
   },
   "落叶归根": {
    "say": "「落叶归根」——落后的落，叶子的叶，回归的归，根本的根。",
    "en": "落 as in 落后 · 叶 as in 叶子 · 归 as in 回归 · 根 as in 根本",
-   "audio": null
+   "audio": "a83194291fd1.mp3"
   },
   "蓝天白云": {
    "say": "「蓝天白云」——蓝色的蓝，今天的天，明白的白，多云的云。",
    "en": "蓝 as in 蓝色 · 天 as in 今天 · 白 as in 明白 · 云 as in 多云",
-   "audio": null
+   "audio": "a21fd000c7a8.mp3"
   },
   "蓝色": {
    "say": "「蓝色」——蓝天的蓝，颜色的色。",
    "en": "蓝 as in 蓝天 · 色 as in 颜色",
-   "audio": null
+   "audio": "a250253f28d5.mp3"
   },
   "虫子": {
    "say": "「虫子」——昆虫的虫，桌子的子。",
    "en": "虫 as in 昆虫 · 子 as in 桌子",
-   "audio": null
+   "audio": "15b00dbea4d8.mp3"
   },
   "虽然": {
    "say": "「虽然」——虽说的虽，当然的然。",
    "en": "虽 as in 虽说 · 然 as in 当然",
-   "audio": null
+   "audio": "a5954314a0cc.mp3"
   },
   "蛋糕": {
    "say": "「蛋糕」——鸡蛋的蛋，年糕的糕。",
    "en": "蛋 as in 鸡蛋 · 糕 as in 年糕",
-   "audio": null
+   "audio": "46e69d428420.mp3"
   },
   "蜡烛": {
    "say": "「蜡烛」——蜡笔的蜡，烛光的烛。",
    "en": "蜡 as in 蜡笔 · 烛 as in 烛光",
-   "audio": null
+   "audio": "4b12fd553af6.mp3"
   },
   "行李箱": {
    "say": "「行李箱」——旅行的行，李子的李，冰箱的箱。",
    "en": "行 as in 旅行 · 李 as in 李子 · 箱 as in 冰箱",
-   "audio": null
+   "audio": "f90977e7ec9b.mp3"
   },
   "行走": {
    "say": "「行走」——旅行的行，走路的走。",
    "en": "行 as in 旅行 · 走 as in 走路",
-   "audio": null
+   "audio": "934afbefe3db.mp3"
   },
   "街道": {
    "say": "「街道」——逛街的街，知道的道。",
    "en": "街 as in 逛街 · 道 as in 知道",
-   "audio": null
+   "audio": "b5cc3b774781.mp3"
   },
   "衣服": {
    "say": "「衣服」——大衣的衣，舒服的服。",
    "en": "衣 as in 大衣 · 服 as in 舒服",
-   "audio": null
+   "audio": "6a9c2c732544.mp3"
   },
   "表哥": {
    "say": "「表哥」——表扬的表，哥哥的哥。",
    "en": "表 as in 表扬 · 哥 as in 哥哥",
-   "audio": null
+   "audio": "b31049fd773b.mp3"
   },
   "表扬": {
    "say": "「表扬」——手表的表，扬起的扬。",
    "en": "表 as in 手表 · 扬 as in 扬起",
-   "audio": null
+   "audio": "b5df759ae0e5.mp3"
   },
   "表格": {
    "say": "「表格」——表扬的表，格子的格。",
    "en": "表 as in 表扬 · 格 as in 格子",
-   "audio": null
+   "audio": "fc8be28570b4.mp3"
   },
   "表演": {
    "say": "「表演」——表扬的表，演出的演。",
    "en": "表 as in 表扬 · 演 as in 演出",
-   "audio": null
+   "audio": "768cfb8539a7.mp3"
   },
   "表面": {
    "say": "「表面」——表扬的表，面包的面。",
    "en": "表 as in 表扬 · 面 as in 面包",
-   "audio": null
+   "audio": "8b3fac7b8c5b.mp3"
   },
   "衬衫": {
    "say": "「衬衫」——衬衣的衬，汗衫的衫。",
    "en": "衬 as in 衬衣 · 衫 as in 汗衫",
-   "audio": null
+   "audio": "77f678601d45.mp3"
   },
   "裙子": {
    "say": "「裙子」——长裙的裙，桌子的子。",
    "en": "裙 as in 长裙 · 子 as in 桌子",
-   "audio": null
+   "audio": "49ecede210a6.mp3"
   },
   "裤子": {
    "say": "「裤子」——短裤的裤，桌子的子。",
    "en": "裤 as in 短裤 · 子 as in 桌子",
-   "audio": null
+   "audio": "56d40c733af9.mp3"
   },
   "西瓜": {
    "say": "「西瓜」——东西的西，冬瓜的瓜。",
    "en": "西 as in 东西 · 瓜 as in 冬瓜",
-   "audio": null
+   "audio": "5235ce308901.mp3"
   },
   "要求": {
    "say": "「要求」——请求的求。",
    "en": "求 as in 请求",
-   "audio": null
+   "audio": "34789d451f6c.mp3"
   },
   "要饭的嫌饭馊": {
    "say": "「要饭的嫌饭馊」。",
    "en": "要饭的嫌饭馊 yào fàn de xián fàn sōu",
-   "audio": null
+   "audio": "63efd238e076.mp3"
   },
   "见面": {
    "say": "「见面」——看见的见，面包的面。",
    "en": "见 as in 看见 · 面 as in 面包",
-   "audio": null
+   "audio": "d030cbafa98a.mp3"
   },
   "觉得": {
    "say": "「觉得」——感觉的觉，记得的得。",
    "en": "觉 as in 感觉 · 得 as in 记得",
-   "audio": null
+   "audio": "c1e72110bad5.mp3"
   },
   "解决": {
    "say": "「解决」——了解的解，决定的决。",
    "en": "解 as in 了解 · 决 as in 决定",
-   "audio": null
+   "audio": "19654d463e83.mp3"
   },
   "解决问题": {
    "say": "「解决问题」——了解的解，决定的决，请问的问，题目的题。",
    "en": "解 as in 了解 · 决 as in 决定 · 问 as in 请问 · 题 as in 题目",
-   "audio": null
+   "audio": "88203f759d55.mp3"
   },
   "认为": {
    "say": "「认为」——认识的认。",
    "en": "认 as in 认识",
-   "audio": null
+   "audio": "e5a41ccbe553.mp3"
   },
   "认真": {
    "say": "「认真」——认识的认，真的的真。",
    "en": "认 as in 认识 · 真 as in 真的",
-   "audio": null
+   "audio": "16d1b430c0f0.mp3"
   },
   "认真学习": {
    "say": "「认真学习」——认识的认，真的的真，放学的学，练习的习。",
    "en": "认 as in 认识 · 真 as in 真的 · 学 as in 放学 · 习 as in 练习",
-   "audio": null
+   "audio": "a375fa7ac6c3.mp3"
   },
   "认识": {
    "say": "「认识」——认真的认，知识的识。",
    "en": "认 as in 认真 · 识 as in 知识",
-   "audio": null
+   "audio": "8167b4239149.mp3"
   },
   "记得": {
    "say": "「记得」——记住的记，觉得的得。",
    "en": "记 as in 记住 · 得 as in 觉得",
-   "audio": null
+   "audio": "783555ee08c4.mp3"
   },
   "讲故事": {
    "say": "「讲故事」——讲话的讲，故意的故，事情的事。",
    "en": "讲 as in 讲话 · 故 as in 故意 · 事 as in 事情",
-   "audio": null
+   "audio": "b22649ba8121.mp3"
   },
   "讲清楚": {
    "say": "「讲清楚」——讲话的讲，清水的清，不清楚的楚。",
    "en": "讲 as in 讲话 · 清 as in 清水 · 楚 as in 不清楚",
-   "audio": null
+   "audio": "61a48b3f40e7.mp3"
   },
   "讲题": {
    "say": "「讲题」——讲话的讲，问题的题。",
    "en": "讲 as in 讲话 · 题 as in 问题",
-   "audio": null
+   "audio": "f39bc29ad6d3.mp3"
   },
   "词典": {
    "say": "「词典」——词语的词，字典的典。",
    "en": "词 as in 词语 · 典 as in 字典",
-   "audio": null
+   "audio": "01ed7e084e81.mp3"
   },
   "试一试": {
    "say": "「试一试」——考试的试，一直的一。",
    "en": "试 as in 考试 · 一 as in 一直",
-   "audio": null
+   "audio": "fba88a32dc82.mp3"
   },
   "语法": {
    "say": "「语法」——汉语的语，办法的法。",
    "en": "语 as in 汉语 · 法 as in 办法",
-   "audio": null
+   "audio": "731bb054a94d.mp3"
   },
   "说话": {
    "say": "「说话」——听说的说，电话的话。",
    "en": "说 as in 听说 · 话 as in 电话",
-   "audio": null
+   "audio": "432b2f8a8513.mp3"
   },
   "说起来容易": {
    "say": "「说起来容易」。",
    "en": "说起来容易 shuō qǐlai róngyì",
-   "audio": null
+   "audio": "d858403a350d.mp3"
   },
   "请你": {
    "say": "「请你」——请问的请，你好的你。",
    "en": "请 as in 请问 · 你 as in 你好",
-   "audio": null
+   "audio": "1eaed3b7837e.mp3"
   },
   "请假": {
    "say": "「请假」——请问的请，放假的假。",
    "en": "请 as in 请问 · 假 as in 放假",
-   "audio": null
+   "audio": "a19ac818db41.mp3"
   },
   "请勿打扰": {
    "say": "「请勿打扰」——请问的请，切勿的勿，打电话的打，干扰的扰。",
    "en": "请 as in 请问 · 勿 as in 切勿 · 打 as in 打电话 · 扰 as in 干扰",
-   "audio": null
+   "audio": "58b7d91e5702.mp3"
   },
   "请进": {
    "say": "「请进」——请问的请，进去的进。",
    "en": "请 as in 请问 · 进 as in 进去",
-   "audio": null
+   "audio": "8ee051dc5e9f.mp3"
   },
   "请问": {
    "say": "「请问」——请假的请，问题的问。",
    "en": "请 as in 请假 · 问 as in 问题",
-   "audio": null
+   "audio": "9a8099a63c3b.mp3"
   },
   "读书": {
    "say": "「读书」——读者的读，看书的书。",
    "en": "读 as in 读者 · 书 as in 看书",
-   "audio": null
+   "audio": "262dd1b3cc48.mp3"
   },
   "课文": {
    "say": "「课文」——上课的课，文化的文。",
    "en": "课 as in 上课 · 文 as in 文化",
-   "audio": null
+   "audio": "dd9032017923.mp3"
   },
   "谢谢": {
    "say": "「谢谢」——感谢的谢。",
    "en": "谢 as in 感谢",
-   "audio": null
+   "audio": "398a751e7d1a.mp3"
   },
   "贡献": {
    "say": "「贡献」——贡品的贡，献花的献。",
    "en": "贡 as in 贡品 · 献 as in 献花",
-   "audio": null
+   "audio": "028d0da12922.mp3"
   },
   "败诉": {
    "say": "「败诉」——失败的败，告诉的诉。",
    "en": "败 as in 失败 · 诉 as in 告诉",
-   "audio": null
+   "audio": "3c1c3404d9cc.mp3"
   },
   "货物": {
    "say": "「货物」——货车的货，动物的物。",
    "en": "货 as in 货车 · 物 as in 动物",
-   "audio": null
+   "audio": "648b8c1792c0.mp3"
   },
   "贷款": {
    "say": "「贷款」——房贷的贷，付款的款。",
    "en": "贷 as in 房贷 · 款 as in 付款",
-   "audio": null
+   "audio": "e210911e7f9e.mp3"
   },
   "走廊": {
    "say": "「走廊」——走路的走，长廊的廊。",
    "en": "走 as in 走路 · 廊 as in 长廊",
-   "audio": null
+   "audio": "e4f5807bf5fb.mp3"
   },
   "起床": {
    "say": "「起床」——一起的起，床单的床。",
    "en": "起 as in 一起 · 床 as in 床单",
-   "audio": null
+   "audio": "6912999db2a9.mp3"
   },
   "起来": {
    "say": "「起来」——起床的起，回来的来。",
    "en": "起 as in 起床 · 来 as in 回来",
-   "audio": null
+   "audio": "d3cd19657cd2.mp3"
   },
   "起飞": {
    "say": "「起飞」——起床的起，飞机的飞。",
    "en": "起 as in 起床 · 飞 as in 飞机",
-   "audio": null
+   "audio": "7713e67ba4a3.mp3"
   },
   "超市": {
    "say": "「超市」——超级的超，市场的市。",
    "en": "超 as in 超级 · 市 as in 市场",
-   "audio": null
+   "audio": "2ba8f33e6039.mp3"
   },
   "超级": {
    "say": "「超级」——超市的超，班级的级。",
    "en": "超 as in 超市 · 级 as in 班级",
-   "audio": null
+   "audio": "65a3b2246f2b.mp3"
   },
   "越来越": {
    "say": "「越来越」——越过的越，回来的来。",
    "en": "越 as in 越过 · 来 as in 回来",
-   "audio": null
+   "audio": "8841e57035a1.mp3"
   },
   "越来越好": {
    "say": "「越来越好」——越过的越，回来的来，好吃的好。",
    "en": "越 as in 越过 · 来 as in 回来 · 好 as in 好吃",
-   "audio": null
+   "audio": "c880573f15ee.mp3"
   },
   "足球": {
    "say": "「足球」——足够的足，篮球的球。",
    "en": "足 as in 足够 · 球 as in 篮球",
-   "audio": null
+   "audio": "f8fa78fac36f.mp3"
   },
   "足球比赛": {
    "say": "「足球比赛」——足够的足，篮球的球，比较的比，赛车的赛。",
    "en": "足 as in 足够 · 球 as in 篮球 · 比 as in 比较 · 赛 as in 赛车",
-   "audio": null
+   "audio": "9dcf4811c51e.mp3"
   },
   "跑步": {
    "say": "「跑步」——跑掉的跑，散步的步。",
    "en": "跑 as in 跑掉 · 步 as in 散步",
-   "audio": null
+   "audio": "b4f2c9109cc9.mp3"
   },
   "距离": {
    "say": "「距离」——相距的距，离开的离。",
    "en": "距 as in 相距 · 离 as in 离开",
-   "audio": null
+   "audio": "78c20e9ebb8e.mp3"
   },
   "跟以前一样": {
    "say": "「跟以前一样」。",
    "en": "跟以前一样 gēn yǐqián yíyàng",
-   "audio": null
+   "audio": "f5508b8f1dff.mp3"
   },
   "跟我读": {
    "say": "「跟我读」——跟着的跟，我们的我，读书的读。",
    "en": "跟 as in 跟着 · 我 as in 我们 · 读 as in 读书",
-   "audio": null
+   "audio": "977452d44381.mp3"
   },
   "跟朋友聊天儿": {
    "say": "「跟朋友聊天儿」。",
    "en": "跟朋友聊天儿 gēn péngyou liáotiānr",
-   "audio": null
+   "audio": "9638370c8a6a.mp3"
   },
   "跟老板请假": {
    "say": "「跟老板请假」。",
    "en": "跟老板请假 gēn lǎobǎn qǐng jià",
-   "audio": null
+   "audio": "25e87da98b8b.mp3"
   },
   "路口": {
    "say": "「路口」——马路的路，口渴的口。",
    "en": "路 as in 马路 · 口 as in 口渴",
-   "audio": null
+   "audio": "12f0c6ae44d7.mp3"
   },
   "路怒症": {
    "say": "「路怒症」——马路的路，愤怒的怒，症状的症。",
    "en": "路 as in 马路 · 怒 as in 愤怒 · 症 as in 症状",
-   "audio": null
+   "audio": "9f9396b87831.mp3"
   },
   "路边": {
    "say": "「路边」——马路的路，外边的边。",
    "en": "路 as in 马路 · 边 as in 外边",
-   "audio": null
+   "audio": "e8256ec1ddb9.mp3"
   },
   "跳舞": {
    "say": "「跳舞」——跳绳的跳，舞蹈的舞。",
    "en": "跳 as in 跳绳 · 舞 as in 舞蹈",
-   "audio": null
+   "audio": "e6ad14041278.mp3"
   },
   "踢足球": {
    "say": "「踢足球」——踢腿的踢，足够的足，篮球的球。",
    "en": "踢 as in 踢腿 · 足 as in 足够 · 球 as in 篮球",
-   "audio": null
+   "audio": "57a9437c9ba2.mp3"
   },
   "身体": {
    "say": "「身体」——身边的身，体育的体。",
    "en": "身 as in 身边 · 体 as in 体育",
-   "audio": null
+   "audio": "7319b28e65f2.mp3"
   },
   "身体健康": {
    "say": "「身体健康」——身边的身，体育的体，健身的健，康复的康。",
    "en": "身 as in 身边 · 体 as in 体育 · 健 as in 健身 · 康 as in 康复",
-   "audio": null
+   "audio": "9b2233cc00be.mp3"
   },
   "车库": {
    "say": "「车库」——开车的车，仓库的库。",
    "en": "车 as in 开车 · 库 as in 仓库",
-   "audio": null
+   "audio": "1853c95ca4f5.mp3"
   },
   "车站": {
    "say": "「车站」——开车的车，站起来的站。",
    "en": "车 as in 开车 · 站 as in 站起来",
-   "audio": null
+   "audio": "0ca613faf95a.mp3"
   },
   "过去": {
    "say": "「过去」——错过的过，去年的去。",
    "en": "过 as in 错过 · 去 as in 去年",
-   "audio": null
+   "audio": "9f10b729efd1.mp3"
   },
   "过生日": {
    "say": "「过生日」——过去的过，医生的生，节日的日。",
    "en": "过 as in 过去 · 生 as in 医生 · 日 as in 节日",
-   "audio": null
+   "audio": "63f211b0273f.mp3"
   },
   "运动": {
    "say": "「运动」——运气的运，动物的动。",
    "en": "运 as in 运气 · 动 as in 动物",
-   "audio": null
+   "audio": "13eec0cec160.mp3"
   },
   "还可以": {
    "say": "「还可以」——还是的还，可能的可，所以的以。",
    "en": "还 as in 还是 · 可 as in 可能 · 以 as in 所以",
-   "audio": null
+   "audio": "d611b1b1ac7a.mp3"
   },
   "还是": {
    "say": "「还是」——还有的还，但是的是。",
    "en": "还 as in 还有 · 是 as in 但是",
-   "audio": null
+   "audio": "735aa5f893e0.mp3"
   },
   "这么": {
    "say": "「这么」——这个的这，什么的么。",
    "en": "这 as in 这个 · 么 as in 什么",
-   "audio": null
+   "audio": "9e0439e6c7fd.mp3"
   },
   "这些": {
    "say": "「这些」——这个的这，一些的些。",
    "en": "这 as in 这个 · 些 as in 一些",
-   "audio": null
+   "audio": "f9c79cc7d220.mp3"
   },
   "这件": {
    "say": "「这件」——这个的这，事件的件。",
    "en": "这 as in 这个 · 件 as in 事件",
-   "audio": null
+   "audio": "da8cf589f51c.mp3"
   },
   "这种人": {
    "say": "「这种人」——这个的这，种子的种，客人的人。",
    "en": "这 as in 这个 · 种 as in 种子 · 人 as in 客人",
-   "audio": null
+   "audio": "84a84a7e895b.mp3"
   },
   "进去": {
    "say": "「进去」——进来的进，过去的去。",
    "en": "进 as in 进来 · 去 as in 过去",
-   "audio": null
+   "audio": "320c955c18b1.mp3"
   },
   "迟到": {
    "say": "「迟到」——迟早的迟，到了的到。",
    "en": "迟 as in 迟早 · 到 as in 到了",
-   "audio": null
+   "audio": "e5845215415f.mp3"
   },
   "选择": {
    "say": "「选择」——选手的选。",
    "en": "选 as in 选手",
-   "audio": null
+   "audio": "41821102df3c.mp3"
   },
   "遇到": {
    "say": "「遇到」——遇见的遇，到了的到。",
    "en": "遇 as in 遇见 · 到 as in 到了",
-   "audio": null
+   "audio": "37efe32bbd6b.mp3"
   },
   "遇到问题": {
    "say": "「遇到问题」——遇见的遇，到了的到，请问的问，题目的题。",
    "en": "遇 as in 遇见 · 到 as in 到了 · 问 as in 请问 · 题 as in 题目",
-   "audio": null
+   "audio": "e5206522e8c2.mp3"
   },
   "那个": {
    "say": "「那个」——那里的那，每个的个。",
    "en": "那 as in 那里 · 个 as in 每个",
-   "audio": null
+   "audio": "f8cd17c3b7d7.mp3"
   },
   "邻居": {
    "say": "「邻居」——邻里的邻，居住的居。",
    "en": "邻 as in 邻里 · 居 as in 居住",
-   "audio": null
+   "audio": "deffd67544ab.mp3"
   },
   "都会": {
    "say": "「都会」——全都的都，会议的会。",
    "en": "都 as in 全都 · 会 as in 会议",
-   "audio": null
+   "audio": "ab1e5c777bb0.mp3"
   },
   "酒廊": {
    "say": "「酒廊」——啤酒的酒，走廊的廊。",
    "en": "酒 as in 啤酒 · 廊 as in 走廊",
-   "audio": null
+   "audio": "62b00f305483.mp3"
   },
   "里面": {
    "say": "「里面」——这里的里，面包的面。",
    "en": "里 as in 这里 · 面 as in 面包",
-   "audio": null
+   "audio": "4c67eacc32e2.mp3"
   },
   "重要": {
    "say": "「重要」——重视的重，需要的要。",
    "en": "重 as in 重视 · 要 as in 需要",
-   "audio": null
+   "audio": "26d9787ff869.mp3"
   },
   "野人": {
    "say": "「野人」——野外的野，客人的人。",
    "en": "野 as in 野外 · 人 as in 客人",
-   "audio": null
+   "audio": "ce3b081c2184.mp3"
   },
   "钢笔": {
    "say": "「钢笔」——钢琴的钢，铅笔的笔。",
    "en": "钢 as in 钢琴 · 笔 as in 铅笔",
-   "audio": null
+   "audio": "a66777cb8cac.mp3"
   },
   "钥匙": {
    "say": "「钥匙」。",
    "en": "钥匙 yàoshi",
-   "audio": null
+   "audio": "01f681ed35a5.mp3"
   },
   "铅笔": {
    "say": "「铅笔」——铅球的铅，钢笔的笔。",
    "en": "铅 as in 铅球 · 笔 as in 钢笔",
-   "audio": null
+   "audio": "4e8fae339c9b.mp3"
   },
   "银行": {
    "say": "「银行」——银色的银。",
    "en": "银 as in 银色",
-   "audio": null
+   "audio": "d8f5da1644b9.mp3"
   },
   "错过": {
    "say": "「错过」——不错的错，过去的过。",
    "en": "错 as in 不错 · 过 as in 过去",
-   "audio": null
+   "audio": "a051876394a6.mp3"
   },
   "错过了火车": {
    "say": "「错过了火车」。",
    "en": "错过了火车 cuòguòle huǒchē",
-   "audio": null
+   "audio": "c66d0c0b2970.mp3"
   },
   "锻炼": {
    "say": "「锻炼」——锻造的锻，提炼的炼。",
    "en": "锻 as in 锻造 · 炼 as in 提炼",
-   "audio": null
+   "audio": "c7943d334661.mp3"
   },
   "锻炼身体": {
    "say": "「锻炼身体」——锻造的锻，提炼的炼，身边的身，体育的体。",
    "en": "锻 as in 锻造 · 炼 as in 提炼 · 身 as in 身边 · 体 as in 体育",
-   "audio": null
+   "audio": "5e351e51cd39.mp3"
   },
   "长大": {
-   "say": "「长大」——长辈的长，大家的大。",
-   "en": "长 as in 长辈 · 大 as in 大家",
-   "audio": null
+   "say": "「长大」——大家的大。",
+   "en": "大 as in 大家",
+   "audio": "a5afd6bc919c.mp3"
   },
   "长着": {
-   "say": "「长着」——长大的长，接着的着。",
-   "en": "长 as in 长大 · 着 as in 接着",
-   "audio": null
+   "say": "「长着」——接着的着。",
+   "en": "着 as in 接着",
+   "audio": "edf3b63a57d5.mp3"
   },
   "长短": {
    "say": "「长短」——长城的长，短裤的短。",
    "en": "长 as in 长城 · 短 as in 短裤",
-   "audio": null
+   "audio": "5150002d10b3.mp3"
   },
   "长辈": {
-   "say": "「长辈」——长大的长，一辈子的辈。",
-   "en": "长 as in 长大 · 辈 as in 一辈子",
-   "audio": null
+   "say": "「长辈」——一辈子的辈。",
+   "en": "辈 as in 一辈子",
+   "audio": "b7760b0e40c5.mp3"
   },
   "问题": {
    "say": "「问题」——请问的问，题目的题。",
    "en": "问 as in 请问 · 题 as in 题目",
-   "audio": null
+   "audio": "921b48c2a6b8.mp3"
   },
   "阴天": {
    "say": "「阴天」——阴阳的阴，今天的天。",
    "en": "阴 as in 阴阳 · 天 as in 今天",
-   "audio": null
+   "audio": "e5aadbd42ccf.mp3"
   },
   "阿姨": {
    "say": "「阿姨」——阿婆的阿，姨妈的姨。",
    "en": "阿 as in 阿婆 · 姨 as in 姨妈",
-   "audio": null
+   "audio": "9296b6ba6ddc.mp3"
   },
   "附近": {
    "say": "「附近」——附加的附，最近的近。",
    "en": "附 as in 附加 · 近 as in 最近",
-   "audio": null
+   "audio": "3ed84808bbaa.mp3"
   },
   "除了": {
-   "say": "「除了」——删除的除，为了的了。",
-   "en": "除 as in 删除 · 了 as in 为了",
-   "audio": null
+   "say": "「除了」——删除的除，不了的了。",
+   "en": "除 as in 删除 · 了 as in 不了",
+   "audio": "6afb5c57fa9e.mp3"
   },
   "难过": {
    "say": "「难过」——难受的难，过去的过。",
    "en": "难 as in 难受 · 过 as in 过去",
-   "audio": null
+   "audio": "8f911c15a41a.mp3"
   },
   "需要": {
    "say": "「需要」——需求的需，想要的要。",
    "en": "需 as in 需求 · 要 as in 想要",
-   "audio": null
+   "audio": "37daee7e8686.mp3"
   },
   "需要帮助": {
    "say": "「需要帮助」——需求的需，想要的要，帮忙的帮，助手的助。",
    "en": "需 as in 需求 · 要 as in 想要 · 帮 as in 帮忙 · 助 as in 助手",
-   "audio": null
+   "audio": "e903250248b3.mp3"
   },
   "震央": {
    "say": "「震央」——地震的震，中央的央。",
    "en": "震 as in 地震 · 央 as in 中央",
-   "audio": null
+   "audio": "2b27efe08d0f.mp3"
   },
   "霸王": {
    "say": "「霸王」——霸气的霸，国王的王。",
    "en": "霸 as in 霸气 · 王 as in 国王",
-   "audio": null
+   "audio": "9164e0298176.mp3"
   },
   "青菜": {
    "say": "「青菜」——青年的青，菜单的菜。",
    "en": "青 as in 青年 · 菜 as in 菜单",
-   "audio": null
+   "audio": "90dc75144882.mp3"
   },
   "非常": {
    "say": "「非常」——非得的非，经常的常。",
    "en": "非 as in 非得 · 常 as in 经常",
-   "audio": null
+   "audio": "80af90b6b0f2.mp3"
   },
   "面包": {
    "say": "「面包」——面条的面，包子的包。",
    "en": "面 as in 面条 · 包 as in 包子",
-   "audio": null
+   "audio": "638f6323260f.mp3"
   },
   "面条": {
    "say": "「面条」——面包的面，苗条的条。",
    "en": "面 as in 面包 · 条 as in 苗条",
-   "audio": null
+   "audio": "05db2cd8671d.mp3"
   },
   "面试": {
    "say": "「面试」——面包的面，考试的试。",
    "en": "面 as in 面包 · 试 as in 考试",
-   "audio": null
+   "audio": "a04f3761859b.mp3"
   },
   "音乐": {
    "say": "「音乐」——声音的音，乐器的乐。",
    "en": "音 as in 声音 · 乐 as in 乐器",
-   "audio": null
+   "audio": "f9f9cfc67268.mp3"
   },
   "音乐会": {
    "say": "「音乐会」——声音的音，乐器的乐，会议的会。",
    "en": "音 as in 声音 · 乐 as in 乐器 · 会 as in 会议",
-   "audio": null
+   "audio": "234ad828bb81.mp3"
   },
   "颜色": {
    "say": "「颜色」——美颜的颜，红色的色。",
    "en": "颜 as in 美颜 · 色 as in 红色",
-   "audio": null
+   "audio": "6e10e501ee45.mp3"
   },
   "飞机": {
    "say": "「飞机」——起飞的飞，手机的机。",
    "en": "飞 as in 起飞 · 机 as in 手机",
-   "audio": null
+   "audio": "83682c0585c5.mp3"
   },
   "飞机起飞": {
    "say": "「飞机起飞」——手机的机，起床的起。",
    "en": "机 as in 手机 · 起 as in 起床",
-   "audio": null
+   "audio": "6a31adabd454.mp3"
   },
   "饭店": {
    "say": "「饭店」——吃饭的饭，商店的店。",
    "en": "饭 as in 吃饭 · 店 as in 商店",
-   "audio": null
+   "audio": "eeec21968368.mp3"
   },
   "饭馆": {
    "say": "「饭馆」——吃饭的饭，宾馆的馆。",
    "en": "饭 as in 吃饭 · 馆 as in 宾馆",
-   "audio": null
+   "audio": "cf526e8e1ad4.mp3"
   },
   "饮料": {
    "say": "「饮料」——饮水的饮，材料的料。",
    "en": "饮 as in 饮水 · 料 as in 材料",
-   "audio": null
+   "audio": "0bb062dd1001.mp3"
   },
   "饿死了": {
-   "say": "「饿死了」——挨饿的饿，死亡的死，除了的了。",
-   "en": "饿 as in 挨饿 · 死 as in 死亡 · 了 as in 除了",
-   "audio": null
+   "say": "「饿死了」——挨饿的饿，死亡的死，不了的了。",
+   "en": "饿 as in 挨饿 · 死 as in 死亡 · 了 as in 不了",
+   "audio": "e1e8a00d714f.mp3"
   },
   "香蕉": {
    "say": "「香蕉」——香味的香，芭蕉的蕉。",
    "en": "香 as in 香味 · 蕉 as in 芭蕉",
-   "audio": null
+   "audio": "a583184f3818.mp3"
   },
   "马上": {
    "say": "「马上」——马路的马，上课的上。",
    "en": "马 as in 马路 · 上 as in 上课",
-   "audio": null
+   "audio": "f33c0a41241e.mp3"
   },
   "马上就来": {
    "say": "「马上就来」——马路的马，上课的上，就是的就，回来的来。",
    "en": "马 as in 马路 · 上 as in 上课 · 就 as in 就是 · 来 as in 回来",
-   "audio": null
+   "audio": "197651fb30ee.mp3"
   },
   "马路": {
    "say": "「马路」——马上的马，路上的路。",
    "en": "马 as in 马上 · 路 as in 路上",
-   "audio": null
+   "audio": "7a537a1f46bc.mp3"
   },
   "骑自行车": {
    "say": "「骑自行车」——骑车的骑，自己的自，旅行的行，开车的车。",
    "en": "骑 as in 骑车 · 自 as in 自己 · 行 as in 旅行 · 车 as in 开车",
-   "audio": null
+   "audio": "09c9205d6807.mp3"
   },
   "骑马": {
    "say": "「骑马」——骑车的骑，马上的马。",
    "en": "骑 as in 骑车 · 马 as in 马上",
-   "audio": null
+   "audio": "2d6e5613744d.mp3"
   },
   "高兴": {
    "say": "「高兴」——提高的高，感兴趣的兴。",
    "en": "高 as in 提高 · 兴 as in 感兴趣",
-   "audio": null
+   "audio": "5455ee36eb40.mp3"
   },
   "鲤鱼": {
    "say": "「鲤鱼」——锦鲤的鲤，鱼肉的鱼。",
    "en": "鲤 as in 锦鲤 · 鱼 as in 鱼肉",
-   "audio": null
+   "audio": "c3aa2a82891c.mp3"
   },
   "鲤鱼跳龙门": {
    "say": "「鲤鱼跳龙门」。",
    "en": "鲤鱼跳龙门 Lǐyú tiào lóngmén",
-   "audio": null
+   "audio": "1c98da817247.mp3"
   },
   "鸡蛋": {
    "say": "「鸡蛋」——小鸡的鸡，蛋糕的蛋。",
    "en": "鸡 as in 小鸡 · 蛋 as in 蛋糕",
-   "audio": null
+   "audio": "f76f78486b82.mp3"
   },
   "鸭蛋": {
    "say": "「鸭蛋」——鸭子的鸭，鸡蛋的蛋。",
    "en": "鸭 as in 鸭子 · 蛋 as in 鸡蛋",
-   "audio": null
+   "audio": "0f8098d00326.mp3"
   },
   "鹅蛋": {
    "say": "「鹅蛋」——天鹅的鹅，鸡蛋的蛋。",
    "en": "鹅 as in 天鹅 · 蛋 as in 鸡蛋",
-   "audio": null
+   "audio": "e54251ebcfc1.mp3"
   },
   "黄河": {
    "say": "「黄河」——黄色的黄，河边的河。",
    "en": "黄 as in 黄色 · 河 as in 河边",
-   "audio": null
+   "audio": "b978c835ee55.mp3"
   },
   "黑板": {
    "say": "「黑板」——黑色的黑，老板的板。",
    "en": "黑 as in 黑色 · 板 as in 老板",
-   "audio": null
+   "audio": "54a0ecad8db1.mp3"
   },
   "鼻子": {
    "say": "「鼻子」——鼻孔的鼻，桌子的子。",
    "en": "鼻 as in 鼻孔 · 子 as in 桌子",
-   "audio": null
+   "audio": "7e021721ace9.mp3"
   }
  }
 }
