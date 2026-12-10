@@ -3,7 +3,7 @@
  "chars": {
   "一": {
    "py": "yì",
-   "en": "one; single",
+   "en": "one (yī)",
    "hook": "One (一) is a single line stretching across everything.",
    "anchors": [
     {
@@ -26,7 +26,7 @@
   "七": {
    "py": "qī",
    "en": "seven",
-   "hook": "A single slash marks the lucky number seven (七).",
+   "hook": "The crossed strokes are a bold handwritten seven (七), like a quick slash across its stem.",
    "anchors": [
     {
      "hz": "七十",
@@ -49,7 +49,7 @@
    "py": "wàn",
    "en": "ten thousand",
    "origin": "Traditional form: 萬.",
-   "hook": "A hooked banner proclaims ten thousand (万).",
+   "hook": "A hooked banner announces a crowd of ten thousand (万) people roaring below.",
    "anchors": [
     {
      "hz": "万一",
@@ -70,8 +70,8 @@
   },
   "丈": {
    "py": "zhàng",
-   "en": "husband; measure of length, ten Chinese feet (3.3 m)",
-   "hook": "Again (又), measure a long stretch: ten Chinese feet make a length (丈).",
+   "en": "husband",
+   "hook": "A husband (丈) stretches again (又), reaching ten feet tall.",
    "anchors": [
     {
      "hz": "丈夫",
@@ -92,8 +92,8 @@
   },
   "三": {
    "py": "sān",
-   "en": "three; 3",
-   "hook": "Three (三) parallel lines show the number three (三).",
+   "en": "three",
+   "hook": "Two (二) lines gain one more, making three (三).",
    "anchors": [
     {
      "hz": "三十",
@@ -114,7 +114,7 @@
   },
   "上": {
    "py": "shàng",
-   "en": "up; above",
+   "en": "up; above; to get onto",
    "hook": "One stroke above another points up (上).",
    "anchors": [
     {
@@ -158,8 +158,8 @@
   },
   "不": {
    "py": "bú",
-   "en": "no; not",
-   "hook": "A bird flying toward the sky means no (不).",
+   "en": "not (bù)",
+   "hook": "A bird flying skyward hits this barrier; it cannot pass— not (不).",
    "anchors": [
     {
      "hz": "不客气",
@@ -180,8 +180,8 @@
   },
   "且": {
    "py": "qiě",
-   "en": "and",
-   "hook": "Two (二) things share a stone altar: and (且).",
+   "en": "and; moreover",
+   "hook": "Two (二) things share a stone altar beside the moon (月): and (且).",
    "anchors": [
     {
      "hz": "而且",
@@ -202,8 +202,8 @@
   },
   "世": {
    "py": "shì",
-   "en": "world; generation",
-   "hook": "Three leaves on a branch form a whole world (世).",
+   "en": "world",
+   "hook": "Two hands (廾) hold an entire world (世), embracing twenty (廿) generations.",
    "anchors": [
     {
      "hz": "世界",
@@ -224,7 +224,7 @@
   },
   "业": {
    "py": "yè",
-   "en": "school studies; job",
+   "en": "occupation; school studies",
    "origin": "Traditional form: 業.",
    "hook": "Rows of written work pile up into your school studies (业).",
    "anchors": [
@@ -270,7 +270,7 @@
   },
   "丢": {
    "py": "diū",
-   "en": "to lose; to throw",
+   "en": "to lose",
    "hook": "一 (yī, one stroke) slipping off the top of 去 (qù, go) — gone before you noticed: to lose",
    "origin": "Traditional form: 丟.",
    "anchors": [
@@ -316,7 +316,7 @@
   },
   "个": {
    "py": "gè",
-   "en": "individual; single",
+   "en": "classifier used before a noun that has no specific classifier; individual",
    "hook": "人 (rén, a person) over one single stroke — one single thing: the all-purpose measure word",
    "origin": "Traditional form: 個.",
    "anchors": [
@@ -406,7 +406,7 @@
   },
   "丽": {
    "py": "lì",
-   "en": "beautiful; beautiful, magnificent, elegant",
+   "en": "beautiful",
    "origin": "Traditional form: 麗.",
    "hook": "丽 looks like antlers, a beautiful (丽) sight.",
    "anchors": [
@@ -429,14 +429,14 @@
   },
   "举": {
    "py": "jǔ",
-   "en": "to lift; to hold up",
+   "en": "to lift; to raise",
    "mean": {
     "part": "扌",
     "py": "tíshǒupáng",
     "en": "hand"
    },
    "origin": "Traditional form: 舉.",
-   "hook": "A hand (扌) lifts thriving (兴) high: to lift (举).",
+   "hook": "A hand (扌) raises a flourishing (兴) plant high: to lift (举).",
    "anchors": [
     {
      "hz": "举行",
@@ -463,7 +463,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -480,7 +480,7 @@
   "久": {
    "py": "jiǔ",
    "en": "a long time",
-   "hook": "A wrap (勹) stretches on and on for a long time (久).",
+   "hook": "A wrap (勹) traps someone as it keeps unrolling for a long time (久).",
    "anchors": [
     {
      "hz": "多久",
@@ -501,7 +501,7 @@
   },
   "么": {
    "py": "me",
-   "en": "interrogative particle",
+   "en": "interrogative final particle (ma)",
    "hook": "the little tail of 什么 (shénme) and 怎么 (zěnme) — a curl of a character, no parts worth naming",
    "origin": "Traditional form: 幺 / 麼 / 麽.",
    "anchors": [
@@ -547,8 +547,8 @@
   },
   "乎": {
    "py": "hū",
-   "en": "in; at",
-   "hook": "A tiny shape pauses in (乎) the air, like a breath held in.",
+   "en": "at",
+   "hook": "A tiny marker sits precisely at this spot: at (乎).",
    "anchors": [
     {
      "hz": "几乎",
@@ -592,7 +592,7 @@
   },
   "九": {
    "py": "jiǔ",
-   "en": "nine; 9",
+   "en": "nine",
    "hook": "九 looks like a bent elbow curling around: nine (九).",
    "anchors": [
     {
@@ -626,7 +626,7 @@
   },
   "习": {
    "py": "xí",
-   "en": "to study; to practice",
+   "en": "to practice; to study; habit",
    "hook": "one wing of the old 習 (xí) — a bird beating its wings, over and over: to practice",
    "origin": "Traditional form: 習.",
    "anchors": [
@@ -649,9 +649,9 @@
   },
   "乡": {
    "py": "xiāng",
-   "en": "country or countryside; native place",
+   "en": "country or countryside",
    "origin": "Traditional form: 鄉.",
-   "hook": "A tiny (幺) village feels like the countryside (乡).",
+   "hook": "A tiny (幺) cluster sits far beyond town in open countryside (乡).",
    "anchors": [
     {
      "hz": "家乡",
@@ -674,7 +674,7 @@
    "py": "shū",
    "en": "book",
    "origin": "Traditional form: 書.",
-   "hook": "A pen mark on a page becomes a book (书).",
+   "hook": "Its page-like strokes fold shut into a book (书).",
    "anchors": [
     {
      "hz": "看书",
@@ -718,9 +718,9 @@
   },
   "了": {
    "py": "liǎo",
-   "en": "to finish",
+   "en": "to finish; completed action marker (le)",
    "origin": "Traditional form: 瞭.",
-   "hook": "A swaddled child is all wrapped up and finished (了).",
+   "hook": "A final knot ties off the package: the job is finished (了).",
    "anchors": [
     {
      "hz": "了解",
@@ -742,7 +742,7 @@
   "事": {
    "py": "shì",
    "en": "matter; thing",
-   "hook": "A mouth (口) tackles two (二) tasks: each matter (事) gets handled.",
+   "hook": "A snout (彐) and mouth (口) report two (二) important matters (事).",
    "anchors": [
     {
      "hz": "事情",
@@ -785,7 +785,7 @@
   },
   "于": {
    "py": "yú",
-   "en": "in; at",
+   "en": "(of time or place) in; to; toward",
    "origin": "Traditional form: 於.",
    "hook": "Two (二) marks sit under a line: something is in (于) place.",
    "anchors": [
@@ -831,7 +831,7 @@
   },
   "互": {
    "py": "hù",
-   "en": "mutual; mutually, reciprocally",
+   "en": "mutual",
    "hook": "two hooks locked into each other — each holding the other up: mutual",
    "anchors": [
     {
@@ -897,7 +897,7 @@
   },
   "亡": {
    "py": "wáng",
-   "en": "to die; to lose",
+   "en": "to die",
    "hook": "a figure slipped out of sight behind a wall — gone: to flee, to die",
    "anchors": [
     {
@@ -941,7 +941,7 @@
   },
   "亮": {
    "py": "liàng",
-   "en": "bright; light",
+   "en": "bright",
    "hook": "the tall tower of 高 (gāo) set on 几 (jī, legs) — a lamp raised high: bright",
    "anchors": [
     {
@@ -1009,7 +1009,7 @@
   "什": {
    "py": "shén",
    "en": "what",
-   "hook": "亻 (person) + 十 (shí, ten) — a file of ten soldiers once",
+   "hook": "亻 (person) + 十 (shí, ten) — a file of ten soldiers once; borrowed purely for its sound in 什么 (shénme)",
    "anchors": [
     {
      "hz": "什么",
@@ -1025,8 +1025,8 @@
   },
   "今": {
    "py": "jīn",
-   "en": "now; this",
-   "hook": "People (人) talk about the present (今).",
+   "en": "now; current",
+   "hook": "A person (人) marks this moment: now (今).",
    "anchors": [
     {
      "hz": "今天",
@@ -1037,6 +1037,11 @@
      "hz": "今年",
      "py": "jīnnián",
      "en": "this year"
+    },
+    {
+     "hz": "今晚",
+     "py": "jīnwǎn",
+     "en": "tonight"
     }
    ]
   },
@@ -1065,7 +1070,7 @@
   "从": {
    "py": "cóng",
    "en": "from",
-   "hook": "人 (rén, person) following 人 (rén, person) — one behind the other: to follow",
+   "hook": "人 (rén, person) following 人 (rén, person) — one behind the other: to follow; from",
    "origin": "Traditional form: 從.",
    "anchors": [
     {
@@ -1181,7 +1186,7 @@
   "以": {
    "py": "yǐ",
    "en": "to use",
-   "hook": "A person (人) is the tool you use (以).",
+   "hook": "A person-shaped handle (人) helps you use it (以) to lift a box.",
    "anchors": [
     {
      "hz": "可以",
@@ -1257,7 +1262,7 @@
   },
   "件": {
    "py": "jiàn",
-   "en": "item; classifier for events, things, clothes etc",
+   "en": "classifier for events, things, clothes etc",
    "hook": "亻 (person) + 牛 (niú, ox) — an ox split into pieces: an item; the measure for clothes and matters",
    "anchors": [
     {
@@ -1279,7 +1284,7 @@
   },
   "份": {
    "py": "fèn",
-   "en": "portion, part",
+   "en": "classifier for gifts, newspaper, magazine, papers, reports",
    "mean": {
     "part": "亻",
     "py": "dānrénpáng",
@@ -1423,7 +1428,7 @@
   },
   "传": {
    "py": "chuán",
-   "en": "to pass on; to spread",
+   "en": "to pass on; to spread; to transmit",
    "mean": {
     "part": "亻",
     "py": "dānrénpáng",
@@ -1435,7 +1440,7 @@
     "fit": "rhyme"
    },
    "origin": "Traditional form: 傳.",
-   "hook": "A person (亻) makes something their own (专) and passes it on (传).",
+   "hook": "A person (亻) takes sole possession (专) of a message, then hands it onward: transmit (传).",
    "anchors": [
     {
      "hz": "传说",
@@ -1478,13 +1483,13 @@
   },
   "伯": {
    "py": "bó",
-   "en": "senior",
+   "en": "senior; father's elder brother",
    "mean": {
     "part": "亻",
     "py": "dānrénpáng",
     "en": "man"
    },
-   "hook": "A white (白) person (亻) is the senior uncle (伯).",
+   "hook": "A man (亻) wears a bright white sash (白), proudly marked as the senior uncle (伯).",
    "anchors": [
     {
      "hz": "伯伯",
@@ -1837,13 +1842,13 @@
   },
   "你": {
    "py": "nǐ",
-   "en": "you; you, second person pronoun",
+   "en": "you",
    "mean": {
     "part": "亻",
     "py": "dānrénpáng",
     "en": "person"
    },
-   "hook": "亻 (person) + 尔 (ěr), the classical you",
+   "hook": "亻 (person) + 尔 (ěr), the classical you — the person being spoken to",
    "anchors": [
     {
      "hz": "你好",
@@ -1914,7 +1919,7 @@
     "py": "dānrénpáng",
     "en": "person"
    },
-   "hook": "亻 (person) + 更 (gēng, to change) — a person rearranging things to suit: convenient (biàn)",
+   "hook": "亻 (person) + 更 (gēng, to change) — a person rearranging things to suit: convenient (biàn); cheap in 便宜 (piányi)",
    "anchors": [
     {
      "hz": "方便",
@@ -1957,7 +1962,7 @@
   },
   "信": {
    "py": "xìn",
-   "en": "to trust; to believe",
+   "en": "letter; to trust; to believe",
    "mean": {
     "part": "亻",
     "py": "dānrénpáng",
@@ -2056,7 +2061,7 @@
   },
   "候": {
    "py": "hòu",
-   "en": "to wait; season",
+   "en": "season",
    "mean": {
     "part": "亻",
     "py": "dānrénpáng",
@@ -2258,7 +2263,7 @@
   },
   "停": {
    "py": "tíng",
-   "en": "to stop; to park (a car)",
+   "en": "to stop; to halt; to park (a car)",
    "mean": {
     "part": "亻",
     "py": "dānrénpáng",
@@ -2422,7 +2427,7 @@
    "py": "ér",
    "en": "child",
    "origin": "Traditional form: 兒.",
-   "hook": "A child (儿) crouches down as a child (儿).",
+   "hook": "Two bent legs crouch like a child (儿) waiting to be picked up.",
    "anchors": [
     {
      "hz": "儿子",
@@ -2443,7 +2448,7 @@
   },
   "元": {
    "py": "yuán",
-   "en": "currency unit",
+   "en": "currency unit; first",
    "hook": "a person with a stroke marking the head — the head first: origin; then the dollar",
    "anchors": [
     {
@@ -2487,7 +2492,7 @@
   },
   "免": {
    "py": "miǎn",
-   "en": "to avoid; to escape",
+   "en": "to exempt; to avoid",
    "hook": "A child (儿) slips through an open gate (口) to escape (免).",
    "anchors": [
     {
@@ -2509,7 +2514,7 @@
   },
   "兔": {
    "py": "tù",
-   "en": "rabbit; rabbit, hare",
+   "en": "rabbit",
    "hook": "a rabbit crouching — the dot is its bobtail: rabbit",
    "anchors": [
     {
@@ -2531,7 +2536,7 @@
   },
   "全": {
    "py": "quán",
-   "en": "all; whole",
+   "en": "all",
    "hook": "a lid over 王 (wáng)-shaped jade — jade without a flaw: complete",
    "anchors": [
     {
@@ -2554,7 +2559,7 @@
   "八": {
    "py": "bā",
    "en": "eight",
-   "hook": "Two bent lines divide the world into eight (八) pieces.",
+   "hook": "Eight bright balls fan outward between the two splitting strokes: eight (八).",
    "anchors": [
     {
      "hz": "八十",
@@ -2575,7 +2580,7 @@
   },
   "公": {
    "py": "gōng",
-   "en": "public; common",
+   "en": "public",
    "hook": "八 (bā, to divide) + 厶 (private) — dividing what was private: public",
    "anchors": [
     {
@@ -2614,7 +2619,7 @@
   },
   "共": {
    "py": "gòng",
-   "en": "total; together",
+   "en": "common; together; total",
    "hook": "two hands lifting one thing together in the old graph — shared",
    "anchors": [
     {
@@ -2659,7 +2664,7 @@
   },
   "兴": {
    "py": "xìng",
-   "en": "interest in sth; excitement",
+   "en": "feeling or desire to do sth; interest in sth; excitement",
    "hook": "many hands raising a tray in the old 興 (xīng) — everyone lifting at once: to rise; spirits up",
    "origin": "Traditional form: 興.",
    "anchors": [
@@ -2682,8 +2687,8 @@
   },
   "其": {
    "py": "qí",
-   "en": "that; it",
-   "hook": "a winnowing basket on a stand, borrowed for its/that",
+   "en": "his; her; its",
+   "hook": "a winnowing basket on a stand, borrowed for its/that — 其他 (qítā)",
    "anchors": [
     {
      "hz": "其实",
@@ -2726,7 +2731,7 @@
   },
   "再": {
    "py": "zài",
-   "en": "again; once more",
+   "en": "again",
    "hook": "one more 一 (yī, beam) stacked onto the frame — once more",
    "anchors": [
     {
@@ -2748,7 +2753,7 @@
   },
   "冒": {
    "py": "mào",
-   "en": "to emit; to brave",
+   "en": "to emit; to face",
    "mean": {
     "part": "目",
     "py": "mù",
@@ -2781,7 +2786,7 @@
     {
      "hz": "看",
      "py": "kàn",
-     "en": "to read"
+     "en": "to look at"
     },
     {
      "hz": "睡",
@@ -2825,7 +2830,7 @@
   },
   "农": {
    "py": "nóng",
-   "en": "agriculture, farming; farmer",
+   "en": "agriculture",
    "hook": "the old 農 (nóng) had hands working a shell hoe; simplified past recognizing — farming",
    "origin": "Traditional form: 農.",
    "anchors": [
@@ -2871,7 +2876,7 @@
   },
   "冰": {
    "py": "bīng",
-   "en": "ice; to chill sth",
+   "en": "ice",
    "mean": {
     "part": "冫",
     "py": "liǎngdiǎnshuǐ",
@@ -2920,7 +2925,7 @@
   },
   "决": {
    "py": "jué",
-   "en": "to decide; to determine",
+   "en": "to decide; definitely",
    "mean": {
     "part": "冫",
     "py": "liǎngdiǎnshuǐ",
@@ -3042,7 +3047,7 @@
   },
   "净": {
    "py": "jìng",
-   "en": "clean",
+   "en": "clean; completely",
    "mean": {
     "part": "冫",
     "py": "liǎngdiǎnshuǐ",
@@ -3144,7 +3149,7 @@
    "py": "jǐ",
    "en": "how many",
    "origin": "Traditional form: 幾.",
-   "hook": "A small table asks how many (几) are waiting.",
+   "hook": "Several people crowd around this little table, asking, “How many?” (几)",
    "anchors": [
     {
      "hz": "几个",
@@ -3188,7 +3193,7 @@
   "出": {
    "py": "chū",
    "en": "to go out",
-   "hook": "a foot stepping up out of a pit in the old graph — to go out. Not 山 (shān) twice",
+   "hook": "a foot stepping up out of a pit in the old graph — to go out. Not 山 (shān) twice, whatever it looks like",
    "origin": "Traditional form: 齣.",
    "anchors": [
     {
@@ -3232,7 +3237,7 @@
   },
   "刘": {
    "py": "liú",
-   "en": "to kill; to slaughter",
+   "en": "surname Liu",
    "mean": {
     "part": "刂",
     "py": "lìdāopáng",
@@ -3271,7 +3276,7 @@
     {
      "hz": "刻",
      "py": "kè",
-     "en": "quarter"
+     "en": "quarter (hour)"
     },
     {
      "hz": "刮",
@@ -3321,7 +3326,7 @@
     {
      "hz": "刻",
      "py": "kè",
-     "en": "quarter"
+     "en": "quarter (hour)"
     },
     {
      "hz": "刮",
@@ -3331,7 +3336,7 @@
     {
      "hz": "刘",
      "py": "liú",
-     "en": "to kill"
+     "en": "surname Liu"
     }
    ]
   },
@@ -3371,7 +3376,7 @@
     {
      "hz": "刻",
      "py": "kè",
-     "en": "quarter"
+     "en": "quarter (hour)"
     },
     {
      "hz": "刮",
@@ -3381,7 +3386,7 @@
     {
      "hz": "刘",
      "py": "liú",
-     "en": "to kill"
+     "en": "surname Liu"
     }
    ]
   },
@@ -3426,12 +3431,12 @@
     {
      "hz": "刻",
      "py": "kè",
-     "en": "quarter"
+     "en": "quarter (hour)"
     },
     {
      "hz": "刘",
      "py": "liú",
-     "en": "to kill"
+     "en": "surname Liu"
     }
    ]
   },
@@ -3469,7 +3474,7 @@
   },
   "刷": {
    "py": "shuā",
-   "en": "a brush; to brush",
+   "en": "to brush",
    "hook": "A corpse (尸) with a towel (巾) gets a vigorous brush (刷).",
    "anchors": [
     {
@@ -3491,7 +3496,7 @@
   },
   "刻": {
    "py": "kè",
-   "en": "quarter",
+   "en": "quarter (hour); moment",
    "mean": {
     "part": "刂",
     "py": "lìdāopáng",
@@ -3534,13 +3539,13 @@
     {
      "hz": "刘",
      "py": "liú",
-     "en": "to kill"
+     "en": "surname Liu"
     }
    ]
   },
   "前": {
    "py": "qián",
-   "en": "front; before",
+   "en": "before; front",
    "hook": "a foot riding a boat in the old graph — moving ahead without walking: front, before",
    "anchors": [
     {
@@ -3562,7 +3567,7 @@
   },
   "剑": {
    "py": "jiàn",
-   "en": "double-edged sword; sword, dagger, saber",
+   "en": "double-edged sword",
    "mean": {
     "part": "刂",
     "py": "lìdāopáng",
@@ -3574,7 +3579,7 @@
     "fit": "rhyme"
    },
    "origin": "Traditional form: 劍.",
-   "hook": "All together (佥), a knife (刂) makes a double-edged sword (剑).",
+   "hook": "Everyone together (佥) forges one knife (刂) sharp on both sides: a double-edged sword (剑).",
    "anchors": [
     {
      "hz": "宝剑",
@@ -3606,7 +3611,7 @@
     {
      "hz": "刻",
      "py": "kè",
-     "en": "quarter"
+     "en": "quarter (hour)"
     },
     {
      "hz": "刮",
@@ -3706,7 +3711,7 @@
   },
   "务": {
    "py": "wù",
-   "en": "business",
+   "en": "business; matter",
    "hook": "force above, 力 (lì, strength) below — work pressed onto you: duty",
    "origin": "Traditional form: 務.",
    "anchors": [
@@ -3774,7 +3779,7 @@
   },
   "助": {
    "py": "zhù",
-   "en": "to help",
+   "en": "to help; to assist",
    "mean": {
     "part": "力",
     "py": "lì",
@@ -3906,7 +3911,7 @@
   },
   "化": {
    "py": "huà",
-   "en": "to make into; to change into",
+   "en": "to change into; to make into",
    "mean": {
     "part": "亻",
     "py": "dānrénpáng",
@@ -3956,7 +3961,7 @@
   "北": {
    "py": "běi",
    "en": "north",
-   "hook": "Two back-to-back knives (匕) face away toward the north (北).",
+   "hook": "Two back-to-back spoon-shapes (匕) face the cold north: north (北).",
    "anchors": [
     {
      "hz": "北京",
@@ -3977,7 +3982,7 @@
   },
   "匙": {
    "py": "shi",
-   "en": "spoon",
+   "en": "spoon (chí)",
    "mean": {
     "part": "匕",
     "py": "bǐ",
@@ -4009,7 +4014,7 @@
   },
   "医": {
    "py": "yī",
-   "en": "doctor; medicine",
+   "en": "medical; doctor",
    "mean": {
     "part": "矢",
     "py": "shǐ",
@@ -4048,14 +4053,14 @@
     {
      "hz": "矮",
      "py": "ǎi",
-     "en": "short"
+     "en": "(of a person) short"
     }
    ]
   },
   "十": {
    "py": "shí",
    "en": "ten",
-   "hook": "十 looks like two crossing strokes: ten (十).",
+   "hook": "Ten bright beads meet at the center, making a cross-shaped ten (十).",
    "anchors": [
     {
      "hz": "十分",
@@ -4071,9 +4076,9 @@
   },
   "千": {
    "py": "qiān",
-   "en": "thousand; many, numerous",
+   "en": "thousand",
    "origin": "Traditional form: 韆.",
-   "hook": "Ten (十) repeated a hundred times becomes a thousand (千).",
+   "hook": "An extra stroke on ten (十) rallies a crowd of tens into a thousand (千).",
    "anchors": [
     {
      "hz": "千万",
@@ -4094,8 +4099,8 @@
   },
   "午": {
    "py": "wǔ",
-   "en": "seventh earthly branch",
-   "hook": "At noon (午), the sun stands high over a dry (干) cross, marking twelve o’clock.",
+   "en": "7th earthly branch: 11 a.m.-1 p.m., noon",
+   "hook": "A noon sun strikes a dry (干), cross-shaped sundial marked by ten (十): noon (午).",
    "anchors": [
     {
      "hz": "上午",
@@ -4138,7 +4143,7 @@
   },
   "单": {
    "py": "dān",
-   "en": "single; only",
+   "en": "single",
    "hook": "a forked hunting pole in the old graph — one shaft, by itself: single",
    "origin": "Traditional form: 單.",
    "anchors": [
@@ -4190,7 +4195,7 @@
   "南": {
    "py": "nán",
    "en": "south",
-   "hook": "a bell-shaped pot in the oldest graphs; nothing in it sounds like nán",
+   "hook": "a bell-shaped pot in the oldest graphs; nothing in it sounds like nán — know it from 南方 (nánfāng) and 南京 (Nánjīng)",
    "anchors": [
     {
      "hz": "南方",
@@ -4233,7 +4238,7 @@
   },
   "历": {
    "py": "lì",
-   "en": "history; to experience",
+   "en": "to experience; history",
    "mean": {
     "part": "厂",
     "py": "chǎng",
@@ -4272,7 +4277,7 @@
     "py": "sī",
     "en": "private"
    },
-   "hook": "Leave private (厶) earth (土) to go (去).",
+   "hook": "Leave your private patch (厶) of earth (土) behind as you go (去).",
    "anchors": [
     {
      "hz": "过去",
@@ -4293,13 +4298,13 @@
   },
   "参": {
    "py": "cān",
-   "en": "to take part in",
+   "en": "to take part in; to participate; to join",
    "sound": {
     "part": "彡",
     "py": "shān",
     "fit": "rhyme"
    },
-   "hook": "a star-cluster graph gone abstract",
+   "hook": "a star-cluster graph gone abstract — to join in",
    "origin": "Traditional form: 參.",
    "anchors": [
     {
@@ -4344,7 +4349,7 @@
   "及": {
    "py": "jí",
    "en": "and; to reach",
-   "hook": "Again (又), you reach the next thing in time (及).",
+   "hook": "A hand reaches out again (又) to catch a falling ball, finally reaching it (及).",
    "anchors": [
     {
      "hz": "以及",
@@ -4371,7 +4376,7 @@
     "py": "yòu",
     "fit": "tone"
    },
-   "hook": "Two hands (又) join together, making a friend (友).",
+   "hook": "Two people clasp hands in the whole shape, welcoming a friend (友), with 又 above them.",
    "anchors": [
     {
      "hz": "朋友",
@@ -4412,7 +4417,7 @@
    "py": "fā",
    "en": "to send",
    "origin": "Traditional form: 發 / 髮.",
-   "hook": "Again (又), send (发) the package out.",
+   "hook": "Again (又), a package flies outward as you send it: send (发).",
    "anchors": [
     {
      "hz": "发现",
@@ -4433,7 +4438,7 @@
   },
   "叔": {
    "py": "shū",
-   "en": "uncle; father's younger brother",
+   "en": "uncle",
    "mean": {
     "part": "又",
     "py": "yòu",
@@ -4465,7 +4470,7 @@
   },
   "变": {
    "py": "biàn",
-   "en": "to change",
+   "en": "to change; to become different",
    "hook": "亦 (yì) over 又 (yòu, a hand) — the hand that turns things over: to change",
    "origin": "Traditional form: 變.",
    "anchors": [
@@ -4510,7 +4515,7 @@
   },
   "句": {
    "py": "jù",
-   "en": "sentence; phrase",
+   "en": "sentence; phrase; classifier for phrases or lines of verse",
    "mean": {
     "part": "口",
     "py": "kǒu",
@@ -4559,9 +4564,9 @@
   },
   "只": {
    "py": "zhǐ",
-   "en": "only; merely",
+   "en": "only; merely; just",
    "origin": "Traditional form: 戠 / 衹 / 隻.",
-   "hook": "Only (只) eight (八) words come from the mouth (口).",
+   "hook": "A mouth (口) lets exactly eight (八) words through, blocking everything else: only (只).",
    "anchors": [
     {
      "hz": "只是",
@@ -4626,7 +4631,7 @@
   },
   "可": {
    "py": "kě",
-   "en": "(prefix) can",
+   "en": "may",
    "mean": {
     "part": "丁",
     "py": "dīng",
@@ -4653,8 +4658,8 @@
   },
   "史": {
    "py": "shǐ",
-   "en": "history",
-   "hook": "史 looks like a hand holding a pen, recording history (史).",
+   "en": "history; annals",
+   "hook": "A mouth (口) recounts past events into a written record of history (史).",
    "anchors": [
     {
      "hz": "历史",
@@ -4697,9 +4702,9 @@
   },
   "叶": {
    "py": "yè",
-   "en": "leaf; page",
+   "en": "leaf",
    "origin": "Traditional form: 葉.",
-   "hook": "A leaf (叶) opens like a mouth (口), marked complete (十).",
+   "hook": "A leaf (叶) shaped like a mouth (口) has ten (十) as its central vein.",
    "anchors": [
     {
      "hz": "叶子",
@@ -4731,7 +4736,7 @@
     "py": "kǎo",
     "fit": "rhyme"
    },
-   "hook": "口 (a mouth) crying out + 丂 (kǎo), which hints the sound (kǎo→hào) — a call",
+   "hook": "口 (a mouth) crying out + 丂 (kǎo), which hints the sound (kǎo→hào) — a call, then the number you answer to",
    "origin": "Traditional form: 號.",
    "anchors": [
     {
@@ -4775,7 +4780,7 @@
   },
   "司": {
    "py": "sī",
-   "en": "to manage",
+   "en": "to take charge of; to manage",
    "hook": "A mouth (口) giving orders runs the department (司).",
    "anchors": [
     {
@@ -4891,7 +4896,7 @@
   },
   "同": {
    "py": "tóng",
-   "en": "same; like",
+   "en": "same; together; with",
    "origin": "Traditional form: 衕.",
    "hook": "Every (凡) mouth (口) speaks alike: same (同).",
    "anchors": [
@@ -4914,7 +4919,7 @@
   },
   "名": {
    "py": "míng",
-   "en": "name; famous",
+   "en": "name",
    "hook": "夕 (xī, evening) + 口 (kǒu, mouth) — too dark to be seen, so you call your name out: name",
    "anchors": [
     {
@@ -4938,7 +4943,7 @@
    "py": "hòu",
    "en": "behind",
    "origin": "Traditional form: 後.",
-   "hook": "An entrance (口) is behind you: behind (后).",
+   "hook": "A person looks backward at an entrance (口) behind them: behind (后).",
    "anchors": [
     {
      "hz": "后面",
@@ -5114,7 +5119,7 @@
   },
   "吸": {
    "py": "xī",
-   "en": "to breathe; to suck in",
+   "en": "to breathe; to inhale; to suck in",
    "mean": {
     "part": "口",
     "py": "kǒu",
@@ -5168,7 +5173,7 @@
   },
   "吹": {
    "py": "chuī",
-   "en": "to blow; to boast",
+   "en": "to blow; to boast; to brag",
    "mean": {
     "part": "口",
     "py": "kǒu",
@@ -5338,8 +5343,8 @@
   },
   "周": {
    "py": "zhōu",
-   "en": "week; circle",
-   "hook": "A complete (十) circle around land (土) and a mouth (口) marks a week (周).",
+   "en": "week; all",
+   "hook": "Seven calendar days fill an earth (土) courtyard behind an entrance (口): a complete week (周).",
    "anchors": [
     {
      "hz": "周末",
@@ -5360,7 +5365,7 @@
   },
   "呼": {
    "py": "hū",
-   "en": "to call; to cry",
+   "en": "to call; to shout; to exhale",
    "mean": {
     "part": "口",
     "py": "kǒu",
@@ -5414,7 +5419,7 @@
   },
   "咋": {
    "py": "zǎ",
-   "en": "to bite",
+   "en": "dialectal equivalent of 怎么 (zěnme)",
    "mean": {
     "part": "口",
     "py": "kǒu",
@@ -5578,7 +5583,7 @@
    "py": "xián",
    "en": "salty",
    "origin": "Traditional form: 鹹.",
-   "hook": "A mouth (口) surrounded by heavenly stems (戊, 戌) tastes salty (咸).",
+   "hook": "A mouth (口) guarded by a halberd (戈) tastes salty (咸).",
    "anchors": [
     {
      "hz": "咸菜",
@@ -5594,7 +5599,7 @@
   },
   "响": {
    "py": "xiǎng",
-   "en": "sound; to ring",
+   "en": "sound; to sound; to make a sound",
    "mean": {
     "part": "口",
     "py": "kǒu",
@@ -5802,7 +5807,7 @@
     "py": "jiǒng",
     "en": "light"
    },
-   "hook": "a tall shopfront of a character — trade",
+   "hook": "a tall shopfront of a character — trade: 商店 (shāngdiàn), 商场 (shāngchǎng). The parts are stroke soup; learn the shape whole",
    "anchors": [
     {
      "hz": "商店",
@@ -5980,7 +5985,7 @@
   },
   "喂": {
    "py": "wèi",
-   "en": "hello",
+   "en": "to feed; hello (wéi)",
    "mean": {
     "part": "口",
     "py": "kǒu",
@@ -6035,7 +6040,7 @@
   "喜": {
    "py": "xǐ",
    "en": "to like",
-   "hook": "壴 (zhù, a drum) over 口 (kǒu, mouth) — drums and singing: joy",
+   "hook": "壴 (zhù, a drum) over 口 (kǒu, mouth) — drums and singing: joy, to like",
    "anchors": [
     {
      "hz": "喜欢",
@@ -6105,7 +6110,7 @@
   },
   "嘲": {
    "py": "cháo",
-   "en": "to ridicule; to mock",
+   "en": "to mock",
    "mean": {
     "part": "口",
     "py": "kǒu",
@@ -6213,7 +6218,7 @@
   },
   "器": {
    "py": "qì",
-   "en": "device; tool",
+   "en": "device; tool; utensil",
    "hook": "four vessels 口 (kǒu) guarded by a 犬 (quǎn, dog) in the middle: utensil, instrument",
    "anchors": [
     {
@@ -6235,7 +6240,7 @@
   },
   "四": {
    "py": "sì",
-   "en": "four; 4",
+   "en": "four",
    "hook": "A child (儿) inside an enclosure (囗) counts four walls: four (四).",
    "anchors": [
     {
@@ -6275,7 +6280,7 @@
   },
   "因": {
    "py": "yīn",
-   "en": "because",
+   "en": "cause; reason; because",
    "hook": "大 (dà, a person) stretched out on a 囗 (mat) — what everything rests on: the basis, because",
    "anchors": [
     {
@@ -6330,7 +6335,7 @@
   },
   "国": {
    "py": "guó",
-   "en": "country",
+   "en": "country; nation",
    "hook": "囗 (walls) around 玉 (yù, jade), the ruler's seal: country",
    "origin": "Traditional form: 國.",
    "anchors": [
@@ -6353,7 +6358,7 @@
   },
   "图": {
    "py": "tú",
-   "en": "map; picture",
+   "en": "picture; map",
    "hook": "囗 (a frame) with 冬 (dōng) inside — your note: same 冬 (dōng) as 冬天 (dōngtiān); a mapped territory in its border",
    "origin": "Traditional form: 圖.",
    "anchors": [
@@ -6409,7 +6414,7 @@
     {
      "hz": "地",
      "py": "dì",
-     "en": "map"
+     "en": "ground"
     },
     {
      "hz": "场",
@@ -6430,7 +6435,7 @@
   },
   "地": {
    "py": "dì",
-   "en": "map",
+   "en": "ground; place; earth",
    "mean": {
     "part": "土",
     "py": "tǔ",
@@ -6479,7 +6484,7 @@
   },
   "场": {
    "py": "chǎng",
-   "en": "large place used for a specific purpose",
+   "en": "large place used for a specific purpose; stage",
    "mean": {
     "part": "土",
     "py": "tǔ",
@@ -6513,7 +6518,7 @@
     {
      "hz": "地",
      "py": "dì",
-     "en": "map"
+     "en": "ground"
     },
     {
      "hz": "坏",
@@ -6540,7 +6545,7 @@
     "py": "jí",
     "fit": "tone"
    },
-   "hook": "土 (tǔ, earth) + 及 (jí), which gives the sound (jí→jī)",
+   "hook": "土 (tǔ, earth) + 及 (jí), which gives the sound (jí→jī) — only ever in 垃圾 (lājī), garbage; learn the word, not the parts",
    "anchors": [
     {
      "hz": "垃圾",
@@ -6567,7 +6572,7 @@
     {
      "hz": "地",
      "py": "dì",
-     "en": "map"
+     "en": "ground"
     },
     {
      "hz": "场",
@@ -6617,7 +6622,7 @@
     {
      "hz": "地",
      "py": "dì",
-     "en": "map"
+     "en": "ground"
     },
     {
      "hz": "场",
@@ -6650,7 +6655,7 @@
   },
   "块": {
    "py": "kuài",
-   "en": "classifier for money and currency units",
+   "en": "piece; classifier for money and currency units",
    "mean": {
     "part": "土",
     "py": "tǔ",
@@ -6689,7 +6694,7 @@
     {
      "hz": "地",
      "py": "dì",
-     "en": "map"
+     "en": "ground"
     },
     {
      "hz": "场",
@@ -6711,7 +6716,7 @@
     "py": "tǔ",
     "en": "earth"
    },
-   "hook": "土 (tǔ, earth) + 立 (lì) — only ever in",
+   "hook": "土 (tǔ, earth) + 立 (lì) — only ever in 垃圾 (lājī), garbage; learn the word, not the parts",
    "anchors": [
     {
      "hz": "垃圾",
@@ -6738,7 +6743,7 @@
     {
      "hz": "地",
      "py": "dì",
-     "en": "map"
+     "en": "ground"
     },
     {
      "hz": "场",
@@ -6754,7 +6759,7 @@
   },
   "城": {
    "py": "chéng",
-   "en": "city",
+   "en": "city; town",
    "mean": {
     "part": "土",
     "py": "tǔ",
@@ -6792,7 +6797,7 @@
     {
      "hz": "地",
      "py": "dì",
-     "en": "map"
+     "en": "ground"
     },
     {
      "hz": "场",
@@ -6808,7 +6813,7 @@
   },
   "境": {
    "py": "jìng",
-   "en": "condition; circumstances",
+   "en": "condition; circumstances; place",
    "mean": {
     "part": "土",
     "py": "tǔ",
@@ -6846,7 +6851,7 @@
     {
      "hz": "地",
      "py": "dì",
-     "en": "map"
+     "en": "ground"
     },
     {
      "hz": "场",
@@ -6862,7 +6867,7 @@
   },
   "墨": {
    "py": "mò",
-   "en": "ink stick; ink",
+   "en": "ink stick; China ink",
    "mean": {
     "part": "土",
     "py": "tǔ",
@@ -6895,7 +6900,7 @@
     {
      "hz": "地",
      "py": "dì",
-     "en": "map"
+     "en": "ground"
     },
     {
      "hz": "场",
@@ -6911,13 +6916,13 @@
   },
   "士": {
    "py": "shì",
-   "en": "soldier; specialist worker",
+   "en": "soldier",
    "mean": {
     "part": "一",
     "py": "yī",
     "en": "one"
    },
-   "hook": "Ten (十) points make a soldier (士) stand proudly.",
+   "hook": "A soldier (士) stands beneath a ten-shaped banner (十), feet planted wide.",
    "anchors": [
     {
      "hz": "女士",
@@ -6968,14 +6973,14 @@
   },
   "处": {
    "py": "chù",
-   "en": "place; to deal with",
+   "en": "place; locality",
    "mean": {
     "part": "夂",
     "py": "zhéwénpáng",
     "en": "go"
    },
    "origin": "Traditional form: 處.",
-   "hook": "Go (夂) and seek fortune-telling (卜) to find a place (处).",
+   "hook": "Follow a fortune slip (卜) and go (夂) until you reach the marked place (处).",
    "anchors": [
     {
      "hz": "处所",
@@ -6996,7 +7001,7 @@
   },
   "备": {
    "py": "bèi",
-   "en": "to prepare; to equip",
+   "en": "to prepare",
    "hook": "夂 (a foot going out) to the 田 (tián, field) — gear laid out for the trip: to prepare",
    "origin": "Traditional form: 備.",
    "anchors": [
@@ -7019,7 +7024,7 @@
   },
   "复": {
    "py": "fù",
-   "en": "to repeat; again",
+   "en": "to return; again",
    "hook": "a foot going back over the road in the old graph — again, to repeat",
    "origin": "Traditional form: 復 / 複 / 覆.",
    "anchors": [
@@ -7187,7 +7192,7 @@
   "央": {
    "py": "yāng",
    "en": "center",
-   "hook": "A big (大) person (人) stands at the center (央).",
+   "hook": "A huge (大) person (人) stands dead-center in a crowd: center (央).",
    "anchors": [
     {
      "hz": "中央",
@@ -7208,8 +7213,8 @@
   },
   "失": {
    "py": "shī",
-   "en": "to lose",
-   "hook": "A man (夫) lets something fall away and lose it (失).",
+   "en": "to lose; to miss; to fail",
+   "hook": "A man (夫) drops a big (大) package; it falls away and is lost (失).",
    "anchors": [
     {
      "hz": "失去",
@@ -7230,14 +7235,14 @@
   },
   "头": {
    "py": "tou",
-   "en": "head; the top",
+   "en": "suffix for nouns; head (tóu)",
    "mean": {
     "part": "大",
     "py": "dà",
     "en": "big"
    },
    "origin": "Traditional form: 頭.",
-   "hook": "The big (大) shape is the head (头), the topmost part.",
+   "hook": "A big (大) person (人) balances a head on top: head (头).",
    "anchors": [
     {
      "hz": "头发",
@@ -7265,7 +7270,7 @@
   },
   "夸": {
    "py": "kuā",
-   "en": "to praise; to exaggerate",
+   "en": "to praise; to boast",
    "mean": {
     "part": "大",
     "py": "dà",
@@ -7294,13 +7299,13 @@
     {
      "hz": "头",
      "py": "tou",
-     "en": "head"
+     "en": "suffix for nouns"
     }
    ]
   },
   "奇": {
    "py": "qí",
-   "en": "strange; wonderful",
+   "en": "strange; odd; weird",
    "hook": "大 (dà, big) perched astride 可 (kě) — someone sitting oddly tall: strange",
    "anchors": [
     {
@@ -7339,7 +7344,7 @@
   },
   "奶": {
    "py": "nǎi",
-   "en": "milk",
+   "en": "milk; breast",
    "mean": {
     "part": "女",
     "py": "nǚ",
@@ -7486,7 +7491,7 @@
   },
   "如": {
    "py": "rú",
-   "en": "as",
+   "en": "as; such as",
    "hook": "女 (nǚ, woman) + 口 (kǒu, mouth) — doing as the word says, per the old books: as, if",
    "anchors": [
     {
@@ -7666,7 +7671,7 @@
   },
   "始": {
    "py": "shǐ",
-   "en": "to begin",
+   "en": "to begin; to start",
    "mean": {
     "part": "女",
     "py": "nǚ",
@@ -7818,7 +7823,7 @@
   },
   "姥": {
    "py": "lǎo",
-   "en": "grandma (maternal); old woman",
+   "en": "grandma (maternal)",
    "mean": {
     "part": "女",
     "py": "nǚ",
@@ -7867,7 +7872,7 @@
   },
   "姨": {
    "py": "yí",
-   "en": "aunt; mother's sister",
+   "en": "aunt",
    "mean": {
     "part": "女",
     "py": "nǚ",
@@ -7921,7 +7926,7 @@
   },
   "婚": {
    "py": "hūn",
-   "en": "marriage; wedding",
+   "en": "marriage; wedding; to marry",
    "mean": {
     "part": "女",
     "py": "nǚ",
@@ -7986,7 +7991,7 @@
     "py": "jiān",
     "fit": "rhyme"
    },
-   "hook": "A female (女) forced to combine everything (兼) starts to dislike it (嫌).",
+   "hook": "A woman (女) forced to combine (兼) two awful chores grows to dislike them (嫌).",
    "anchors": [
     {
      "hz": "嫌弃",
@@ -8029,7 +8034,7 @@
   },
   "子": {
    "py": "zi",
-   "en": "child; son",
+   "en": "child (zǐ); small thing (zǐ)",
    "hook": "子 looks like a bundled child with outstretched arms: a child (子).",
    "anchors": [
     {
@@ -8051,7 +8056,7 @@
   },
   "孔": {
    "py": "Kǒng",
-   "en": "hole",
+   "en": "surname Kong",
    "hook": "子 (zǐ, child) + 乚 (a hook) — an opening: hole; and the sage's surname",
    "anchors": [
     {
@@ -8116,7 +8121,7 @@
     {
      "hz": "定",
      "py": "dìng",
-     "en": "definitely"
+     "en": "to set"
     },
     {
      "hz": "室",
@@ -8127,7 +8132,7 @@
   },
   "孙": {
    "py": "sūn",
-   "en": "grandson",
+   "en": "grandson; descendant",
    "mean": {
     "part": "子",
     "py": "zǐ",
@@ -8166,7 +8171,7 @@
     {
      "hz": "孤",
      "py": "gū",
-     "en": "lonely"
+     "en": "lone"
     }
    ]
   },
@@ -8194,7 +8199,7 @@
   },
   "孟": {
    "py": "mèng",
-   "en": "eldest amongst brothers; first month of a season",
+   "en": "surname Meng",
    "hook": "A child (子) sitting on a container (皿) is the eldest (孟).",
    "anchors": [
     {
@@ -8233,7 +8238,7 @@
   },
   "孤": {
    "py": "gū",
-   "en": "lonely",
+   "en": "lone; lonely",
    "mean": {
     "part": "子",
     "py": "zǐ",
@@ -8311,7 +8316,7 @@
     {
      "hz": "孤",
      "py": "gū",
-     "en": "lonely"
+     "en": "lone"
     },
     {
      "hz": "孙",
@@ -8360,7 +8365,7 @@
     {
      "hz": "孤",
      "py": "gū",
-     "en": "lonely"
+     "en": "lone"
     },
     {
      "hz": "孙",
@@ -8388,7 +8393,7 @@
   },
   "守": {
    "py": "shǒu",
-   "en": "to guard; to defend",
+   "en": "to guard; to keep watch",
    "hook": "A tiny thing (寸) guarded under a roof (宀): guard (守).",
    "anchors": [
     {
@@ -8410,7 +8415,7 @@
   },
   "安": {
    "py": "ān",
-   "en": "calm; peaceful",
+   "en": "calm",
    "mean": {
     "part": "宀",
     "py": "bǎogàitóu",
@@ -8448,7 +8453,7 @@
     {
      "hz": "定",
      "py": "dìng",
-     "en": "definitely"
+     "en": "to set"
     },
     {
      "hz": "室",
@@ -8492,7 +8497,7 @@
     {
      "hz": "定",
      "py": "dìng",
-     "en": "definitely"
+     "en": "to set"
     },
     {
      "hz": "室",
@@ -8546,7 +8551,7 @@
     {
      "hz": "定",
      "py": "dìng",
-     "en": "definitely"
+     "en": "to set"
     },
     {
      "hz": "室",
@@ -8557,7 +8562,7 @@
   },
   "定": {
    "py": "dìng",
-   "en": "definitely",
+   "en": "to set; to fix; to make definite",
    "mean": {
     "part": "宀",
     "py": "bǎogàitóu",
@@ -8607,13 +8612,13 @@
   },
   "宜": {
    "py": "yí",
-   "en": "suitable; appropriate",
+   "en": "suitable",
    "mean": {
     "part": "宀",
     "py": "bǎogàitóu",
     "en": "roof"
    },
-   "hook": "且 (qiě) under 宀 (a roof) — meat laid on the altar-board originally: fitting, right",
+   "hook": "且 (qiě) under 宀 (a roof) — meat laid on the altar-board originally: fitting, right; cheap in 便宜 (piányi)",
    "anchors": [
     {
      "hz": "便宜",
@@ -8645,7 +8650,7 @@
     {
      "hz": "定",
      "py": "dìng",
-     "en": "definitely"
+     "en": "to set"
     },
     {
      "hz": "室",
@@ -8656,7 +8661,7 @@
   },
   "实": {
    "py": "shí",
-   "en": "real; really",
+   "en": "real; true; really",
    "mean": {
     "part": "宀",
     "py": "bǎogàitóu",
@@ -8695,7 +8700,7 @@
     {
      "hz": "定",
      "py": "dìng",
-     "en": "definitely"
+     "en": "to set"
     },
     {
      "hz": "室",
@@ -8706,7 +8711,7 @@
   },
   "客": {
    "py": "kè",
-   "en": "guest; visitor",
+   "en": "guest; customer; visitor",
    "mean": {
     "part": "宀",
     "py": "bǎogàitóu",
@@ -8749,7 +8754,7 @@
     {
      "hz": "定",
      "py": "dìng",
-     "en": "definitely"
+     "en": "to set"
     },
     {
      "hz": "室",
@@ -8760,7 +8765,7 @@
   },
   "室": {
    "py": "shì",
-   "en": "room; work unit",
+   "en": "room",
    "mean": {
     "part": "宀",
     "py": "bǎogàitóu",
@@ -8803,7 +8808,7 @@
     {
      "hz": "定",
      "py": "dìng",
-     "en": "definitely"
+     "en": "to set"
     },
     {
      "hz": "客",
@@ -8815,7 +8820,7 @@
   "害": {
    "py": "hài",
    "en": "to do harm to; harm",
-   "hook": "A mouth (口) under a roof (宀) brings harm (害).",
+   "hook": "Under a roof (宀), a mouth (口) bites someone and does harm (害).",
    "anchors": [
     {
      "hz": "害怕",
@@ -8870,7 +8875,7 @@
     {
      "hz": "定",
      "py": "dìng",
-     "en": "definitely"
+     "en": "to set"
     },
     {
      "hz": "室",
@@ -8886,7 +8891,7 @@
   },
   "容": {
    "py": "róng",
-   "en": "to contain; to hold",
+   "en": "to contain; to allow",
    "mean": {
     "part": "宀",
     "py": "bǎogàitóu",
@@ -8924,7 +8929,7 @@
     {
      "hz": "定",
      "py": "dìng",
-     "en": "definitely"
+     "en": "to set"
     },
     {
      "hz": "室",
@@ -8935,7 +8940,7 @@
   },
   "宾": {
    "py": "bīn",
-   "en": "guest; visitor",
+   "en": "guest",
    "mean": {
     "part": "宀",
     "py": "bǎogàitóu",
@@ -8974,7 +8979,7 @@
     {
      "hz": "定",
      "py": "dìng",
-     "en": "definitely"
+     "en": "to set"
     },
     {
      "hz": "室",
@@ -9058,7 +9063,7 @@
   "尚": {
    "py": "shàng",
    "en": "still; yet",
-   "hook": "At the border (冋), a mouth (口) says, “Still” (尚).",
+   "hook": "At the border (冋), a mouth (口) insists, “It’s still here” (尚).",
    "anchors": [
     {
      "hz": "时尚",
@@ -9130,7 +9135,7 @@
   },
   "就": {
    "py": "jiù",
-   "en": "Precisely",
+   "en": "just; then",
    "mean": {
     "part": "尤",
     "py": "yóu",
@@ -9182,7 +9187,7 @@
   },
   "尾": {
    "py": "wěi",
-   "en": "tail",
+   "en": "tail; remainder",
    "hook": "A furry tail (毛) trails behind a body (尸), making a tail (尾).",
    "anchors": [
     {
@@ -9206,7 +9211,7 @@
    "py": "céng",
    "en": "measure word for floors",
    "origin": "尸 (a house shell) + 云 (yún) — standing in for 曾 (céng), the true sound side of the old 層 (céng): a storey, a layer.",
-   "hook": "A corpse (尸) under clouds (云) marks one floor (层).",
+   "hook": "Corpses (尸) stack in layers beneath clouds (云), marking each floor (层).",
    "anchors": [
     {
      "hz": "一层",
@@ -9227,7 +9232,7 @@
   },
   "居": {
    "py": "jū",
-   "en": "to live",
+   "en": "to live; to stay; residence",
    "mean": {
     "part": "尸",
     "py": "shī",
@@ -9277,7 +9282,7 @@
   "山": {
    "py": "shān",
    "en": "mountain",
-   "hook": "Three mountain peaks form a mountain (山).",
+   "hook": "Three peaks rise from a receptacle (凵)-like valley, making a mountain (山).",
    "anchors": [
     {
      "hz": "爬山",
@@ -9311,7 +9316,7 @@
   },
   "工": {
    "py": "gōng",
-   "en": "work",
+   "en": "work; worker; skill",
    "hook": "A workman's tool gets the job done: work (工).",
    "anchors": [
     {
@@ -9360,7 +9365,7 @@
   },
   "差": {
    "py": "chà",
-   "en": "difference",
+   "en": "different; wrong; to fall short",
    "hook": "羊 (yáng)-ish top + 工 (gōng, work) — work gone crooked: to differ, to fall short",
    "anchors": [
     {
@@ -9383,7 +9388,7 @@
   "己": {
    "py": "jǐ",
    "en": "self",
-   "hook": "A woven-thread loom looks like your own little shape: self (己).",
+   "hook": "己 is a small bent figure pointing back to its own shape: self (己).",
    "anchors": [
     {
      "hz": "自己",
@@ -9421,8 +9426,8 @@
   },
   "巴": {
    "py": "bā",
-   "en": "to cling to",
-   "hook": "The sixth earthly branch (巳) curls and clings, like something that sticks (巴).",
+   "en": "to cling to; to stick to",
+   "hook": "A bent shape clamps onto a post, clinging (巴).",
    "anchors": [
     {
      "hz": "尾巴",
@@ -9443,7 +9448,7 @@
   },
   "巾": {
    "py": "jīn",
-   "en": "towel; general purpose cloth",
+   "en": "towel",
    "hook": "巾 looks like a towel hanging from a rack—grab the towel (巾).",
    "anchors": [
     {
@@ -9555,7 +9560,7 @@
   },
   "帮": {
    "py": "bāng",
-   "en": "to help; to assist",
+   "en": "to help; to assist; to support",
    "mean": {
     "part": "巾",
     "py": "jīn",
@@ -9600,7 +9605,7 @@
   },
   "常": {
    "py": "cháng",
-   "en": "often; frequently",
+   "en": "often; frequently; common",
    "mean": {
     "part": "巾",
     "py": "jīn",
@@ -9611,7 +9616,7 @@
     "py": "shàng",
     "fit": "rhyme"
    },
-   "hook": "A kerchief (巾) hangs there every day: always (常).",
+   "hook": "A kerchief (巾) appears often in the same place, making the sight common (常).",
    "anchors": [
     {
      "hz": "经常",
@@ -9644,7 +9649,7 @@
   },
   "帽": {
    "py": "mào",
-   "en": "hat",
+   "en": "hat; cap",
    "mean": {
     "part": "巾",
     "py": "jīn",
@@ -9734,7 +9739,7 @@
   "年": {
    "py": "nián",
    "en": "year",
-   "hook": "A dry (干) harvest carried home marks another year (年).",
+   "hook": "Ten (十) dry stalks (干) carried home mark another harvest year (年).",
    "anchors": [
     {
      "hz": "今年",
@@ -9828,7 +9833,7 @@
   },
   "应": {
    "py": "yīng",
-   "en": "should",
+   "en": "should; ought to",
    "hook": "the stump of 應 (yīng) — the falcon answering the call: should; to respond",
    "origin": "Traditional form: 應.",
    "anchors": [
@@ -9890,9 +9895,9 @@
   },
   "废": {
    "py": "fèi",
-   "en": "to discard; waste",
+   "en": "to discard; to abolish; waste",
    "origin": "Traditional form: 廢.",
-   "hook": "Send out (发) the broad old structure (广) to discard it (废).",
+   "hook": "A broad (广) old building is sent (发) away for demolition: discard or waste (废).",
    "anchors": [
     {
      "hz": "废物",
@@ -9913,7 +9918,7 @@
   },
   "度": {
    "py": "dù",
-   "en": "to pass; to spend (time)",
+   "en": "measure; degree",
    "hook": "Twenty (廿) hands (廾) measure inside a broad building (广): measure (度).",
    "anchors": [
     {
@@ -9935,7 +9940,7 @@
   },
   "座": {
    "py": "zuò",
-   "en": "seat",
+   "en": "seat; classifier for large immovable objects such as buildings, mountains",
    "mean": {
     "part": "广",
     "py": "guǎng",
@@ -9979,7 +9984,7 @@
   },
   "康": {
    "py": "kāng",
-   "en": "healthy; peaceful",
+   "en": "healthy",
    "hook": "grain sifting down under the 广 (roof) — full bins, good years: health",
    "anchors": [
     {
@@ -10001,7 +10006,7 @@
   },
   "廊": {
    "py": "láng",
-   "en": "corridor; veranda",
+   "en": "corridor; veranda; porch",
    "mean": {
     "part": "广",
     "py": "guǎng",
@@ -10045,7 +10050,7 @@
   },
   "开": {
    "py": "kāi",
-   "en": "to drive",
+   "en": "to open; to start; to turn on",
    "hook": "一 (yī, the bar) and 廾 (two hands) lifting it off the door: to open",
    "origin": "Traditional form: 開.",
    "anchors": [
@@ -10069,7 +10074,7 @@
   "弟": {
    "py": "dì",
    "en": "younger brother",
-   "hook": "A younger brother (弟) hangs (弔) a curved bow (弓) by the door.",
+   "hook": "The younger brother (弟) proudly displays his curved bow (弓) while an older sibling hangs it (弔).",
    "anchors": [
     {
      "hz": "弟弟",
@@ -10125,7 +10130,7 @@
    "py": "guī",
    "en": "to return; to go back to",
    "origin": "Traditional form: 歸.",
-   "hook": "A snout (彐) turns back after two steps (二) to return (归).",
+   "hook": "A snout (彐) makes a U-turn after two (二) steps and returns (归) to its starting place.",
    "anchors": [
     {
      "hz": "回归",
@@ -10146,8 +10151,8 @@
   },
   "当": {
    "py": "dāng",
-   "en": "to be; to act as",
-   "hook": "the simplified rubble of 當 (dāng) — one field standing for another",
+   "en": "to be; to act as; when",
+   "hook": "the simplified rubble of 當 (dāng) — one field standing for another: to serve as",
    "origin": "Traditional form: 噹 / 當.",
    "anchors": [
     {
@@ -10201,7 +10206,7 @@
   },
   "往": {
    "py": "wǎng",
-   "en": "to go",
+   "en": "to go (in a direction); towards",
    "mean": {
     "part": "彳",
     "py": "shuāngrénpáng",
@@ -10239,7 +10244,7 @@
     {
      "hz": "得",
      "py": "de",
-     "en": "runs fast — links verb to how"
+     "en": "structural particle: used after a verb"
     }
    ]
   },
@@ -10273,18 +10278,18 @@
     {
      "hz": "得",
      "py": "de",
-     "en": "runs fast — links verb to how"
+     "en": "structural particle: used after a verb"
     },
     {
      "hz": "往",
      "py": "wǎng",
-     "en": "to go"
+     "en": "to go (in a direction)"
     }
    ]
   },
   "得": {
    "py": "de",
-   "en": "runs fast — links verb to how",
+   "en": "structural particle: used after a verb",
    "mean": {
     "part": "彳",
     "py": "shuāngrénpáng",
@@ -10317,7 +10322,7 @@
     {
      "hz": "往",
      "py": "wǎng",
-     "en": "to go"
+     "en": "to go (in a direction)"
     }
    ]
   },
@@ -10346,7 +10351,7 @@
   "必": {
    "py": "bì",
    "en": "must; necessarily",
-   "hook": "心 (xīn, heart) with a stroke barred across it — the heart pinned down: must",
+   "hook": "心 (xīn, heart) with a stroke barred across it — the heart pinned down: must. 必须 (bìxū). A picture, not the real origin",
    "anchors": [
     {
      "hz": "必须",
@@ -10410,7 +10415,7 @@
     {
      "hz": "意",
      "py": "yì",
-     "en": "idea"
+     "en": "meaning"
     },
     {
      "hz": "感",
@@ -10475,7 +10480,7 @@
   },
   "忧": {
    "py": "yōu",
-   "en": "to worry; worried",
+   "en": "to worry; worried; anxiety",
    "mean": {
     "part": "忄",
     "py": "shùxīnpáng",
@@ -10590,7 +10595,7 @@
     "py": "xīn",
     "en": "heart"
    },
-   "hook": "乍 (zhà, sudden) + 心 (xīn, heart) — the heart pulled up short: how?",
+   "hook": "乍 (zhà, sudden) + 心 (xīn, heart) — the heart pulled up short: how? 怎么 (zěnme)",
    "anchors": [
     {
      "hz": "怎么",
@@ -10617,7 +10622,7 @@
     {
      "hz": "意",
      "py": "yì",
-     "en": "idea"
+     "en": "meaning"
     },
     {
      "hz": "感",
@@ -10633,7 +10638,7 @@
   },
   "怒": {
    "py": "nù",
-   "en": "anger",
+   "en": "anger; fury",
    "mean": {
     "part": "心",
     "py": "xīn",
@@ -10676,7 +10681,7 @@
     {
      "hz": "意",
      "py": "yì",
-     "en": "idea"
+     "en": "meaning"
     },
     {
      "hz": "感",
@@ -10736,7 +10741,7 @@
   },
   "思": {
    "py": "sī",
-   "en": "to think",
+   "en": "to think; to consider",
    "mean": {
     "part": "心",
     "py": "xīn",
@@ -10774,7 +10779,7 @@
     {
      "hz": "意",
      "py": "yì",
-     "en": "idea"
+     "en": "meaning"
     },
     {
      "hz": "感",
@@ -10824,7 +10829,7 @@
     {
      "hz": "意",
      "py": "yì",
-     "en": "idea"
+     "en": "meaning"
     },
     {
      "hz": "感",
@@ -10884,7 +10889,7 @@
   },
   "怪": {
    "py": "guài",
-   "en": "odd; strange",
+   "en": "strange; odd",
    "mean": {
     "part": "忄",
     "py": "shùxīnpáng",
@@ -10935,7 +10940,7 @@
    "py": "zǒng",
    "en": "always; overall",
    "origin": "Traditional form: 總.",
-   "hook": "Many mouths (口) speak with one mind (心): always (总).",
+   "hook": "Every mouth (口) gives one overall report from the heart (心): overall (总).",
    "anchors": [
     {
      "hz": "总是",
@@ -11048,7 +11053,7 @@
     {
      "hz": "意",
      "py": "yì",
-     "en": "idea"
+     "en": "meaning"
     },
     {
      "hz": "感",
@@ -11059,7 +11064,7 @@
   },
   "您": {
    "py": "nín",
-   "en": "you; honorific for 'you'",
+   "en": "you",
    "hook": "你 (nǐ, you) set over 心 (xīn, heart) — you, taken to heart: the polite you"
   },
   "情": {
@@ -11118,7 +11123,7 @@
   },
   "惜": {
    "py": "xī",
-   "en": "to pity",
+   "en": "to cherish; to pity",
    "sound": {
     "part": "昔",
     "py": "xī",
@@ -11156,7 +11161,7 @@
     "py": "guàn",
     "fit": "exact"
    },
-   "hook": "忄 (the heart) + 贯 (guàn, coins strung on one cord — also gives the sound): the heart running along its string — habit",
+   "hook": "忄 (the heart) + 贯 (guàn, coins strung on one cord — also gives the sound): the heart running along its string — habit, used to",
    "origin": "Traditional form: 慣.",
    "anchors": [
     {
@@ -11238,7 +11243,7 @@
     {
      "hz": "意",
      "py": "yì",
-     "en": "idea"
+     "en": "meaning"
     },
     {
      "hz": "感",
@@ -11254,7 +11259,7 @@
   },
   "意": {
    "py": "yì",
-   "en": "idea; meaning",
+   "en": "meaning; idea; intention",
    "mean": {
     "part": "心",
     "py": "xīn",
@@ -11303,7 +11308,7 @@
   },
   "感": {
    "py": "gǎn",
-   "en": "to feel; feeling",
+   "en": "to feel",
    "mean": {
     "part": "心",
     "py": "xīn",
@@ -11341,7 +11346,7 @@
     {
      "hz": "意",
      "py": "yì",
-     "en": "idea"
+     "en": "meaning"
     },
     {
      "hz": "忘",
@@ -11352,7 +11357,7 @@
   },
   "愿": {
    "py": "yuàn",
-   "en": "to be willing",
+   "en": "to be willing; wish",
    "mean": {
     "part": "心",
     "py": "xīn",
@@ -11396,7 +11401,7 @@
     {
      "hz": "意",
      "py": "yì",
-     "en": "idea"
+     "en": "meaning"
     },
     {
      "hz": "感",
@@ -11515,7 +11520,7 @@
   },
   "戏": {
    "py": "xì",
-   "en": "play; drama",
+   "en": "play; drama; show",
    "hook": "又 (a hand) + 戈 (gē, halberd) — stage-fighting with a prop spear: a play, a game",
    "origin": "Traditional form: 戲.",
    "anchors": [
@@ -11538,7 +11543,7 @@
   },
   "成": {
    "py": "chéng",
-   "en": "to finish; to become",
+   "en": "to become; to complete",
    "hook": "an axe-blade graph, finished in one casting — to become, to complete",
    "anchors": [
     {
@@ -11560,7 +11565,7 @@
   },
   "我": {
    "py": "wǒ",
-   "en": "I; me",
+   "en": "I; me; my",
    "hook": "I (我) grip a spear (戈) with my hand (扌), standing up for myself.",
    "anchors": [
     {
@@ -11582,7 +11587,7 @@
   },
   "或": {
    "py": "huò",
-   "en": "or; maybe",
+   "en": "or",
    "hook": "戈 (gē, a halberd) guarding 口 (kǒu, a walled town) — the old word for 国 (guó); borrowed for or",
    "anchors": [
     {
@@ -11604,7 +11609,7 @@
   },
   "户": {
    "py": "hù",
-   "en": "a household; door",
+   "en": "a household",
    "hook": "one leaf of the double door 门 (mén) — a single door: a household",
    "origin": "Traditional form: 戶.",
    "anchors": [
@@ -11659,7 +11664,7 @@
   },
   "所": {
    "py": "suǒ",
-   "en": "place; that which",
+   "en": "place",
    "hook": "戶 (hù, a door) + 斤 (jīn, an axe) — where the work happens: a place",
    "anchors": [
     {
@@ -11703,7 +11708,7 @@
   },
   "才": {
    "py": "cái",
-   "en": "only",
+   "en": "just now; only",
    "origin": "Traditional form: 纔.",
    "hook": "A hand (扌) holds two (二) fingers up—only this much (才).",
    "anchors": [
@@ -11754,7 +11759,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -11813,7 +11818,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -11863,7 +11868,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -11879,7 +11884,7 @@
   },
   "扬": {
    "py": "yáng",
-   "en": "to raise; to flutter",
+   "en": "to raise",
    "mean": {
     "part": "扌",
     "py": "tíshǒupáng",
@@ -11918,7 +11923,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -11968,7 +11973,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -11990,7 +11995,7 @@
     "py": "tíshǒupáng",
     "en": "hand"
    },
-   "hook": "扌 (hand) + 戈 (gē, halberd) — a hand patting around for the spear it put down",
+   "hook": "扌 (hand) + 戈 (gē, halberd) — a hand patting around for the spear it put down: to look for",
    "anchors": [
     {
      "hz": "找到",
@@ -12012,7 +12017,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "搬",
@@ -12028,7 +12033,7 @@
   },
   "把": {
    "py": "bǎ",
-   "en": "marks the object being disposed of",
+   "en": "to hold; to grasp",
    "mean": {
     "part": "扌",
     "py": "tíshǒupáng",
@@ -12104,7 +12109,7 @@
   },
   "折": {
    "py": "zhé",
-   "en": "discount",
+   "en": "discount; to fold",
    "mean": {
     "part": "扌",
     "py": "tíshǒupáng",
@@ -12138,7 +12143,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12193,7 +12198,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12209,9 +12214,9 @@
   },
   "报": {
    "py": "bào",
-   "en": "to report; newspaper",
+   "en": "newspaper",
    "origin": "Traditional form: 報.",
-   "hook": "A hand (扌) cuffs a criminal (卩) and reports it (报).",
+   "hook": "A hand (扌) stamps a seal (卩) onto a report and sends it out: report (报).",
    "anchors": [
     {
      "hz": "报纸",
@@ -12270,7 +12275,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12286,7 +12291,7 @@
   },
   "担": {
    "py": "dān",
-   "en": "to carry; to take responsibility",
+   "en": "to undertake; to carry; to shoulder",
    "mean": {
     "part": "扌",
     "py": "tíshǒupáng",
@@ -12325,7 +12330,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12341,7 +12346,7 @@
   },
   "招": {
    "py": "zhāo",
-   "en": "to beckon",
+   "en": "to recruit; to beckon; to provoke",
    "sound": {
     "part": "召",
     "py": "zhào",
@@ -12379,7 +12384,7 @@
     "py": "yòng",
     "fit": "tone"
    },
-   "hook": "扌 (a hand) + 用 (yòng), which gives the sound (yòng→yōng): arms full — to embrace",
+   "hook": "扌 (a hand) + 用 (yòng), which gives the sound (yòng→yōng): arms full — to embrace; to crowd in",
    "origin": "Traditional form: 擁.",
    "anchors": [
     {
@@ -12407,7 +12412,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12423,7 +12428,7 @@
   },
   "择": {
    "py": "zé",
-   "en": "to select",
+   "en": "to select; to choose",
    "origin": "Traditional form: 擇.",
    "hook": "A hand (扌) picks between two (二) options: select (择).",
    "anchors": [
@@ -12513,7 +12518,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12529,7 +12534,7 @@
   },
   "按": {
    "py": "àn",
-   "en": "to press; to push",
+   "en": "to press",
    "mean": {
     "part": "扌",
     "py": "tíshǒupáng",
@@ -12567,7 +12572,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12622,7 +12627,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12638,7 +12643,7 @@
   },
   "据": {
    "py": "jù",
-   "en": "according to",
+   "en": "according to; to act in accordance with",
    "mean": {
     "part": "扌",
     "py": "tíshǒupáng",
@@ -12649,7 +12654,7 @@
     "py": "jū",
     "fit": "tone"
    },
-   "hook": "扌 (a hand) + 居 (jū, to settle — also gives the sound, jū→jù): what the hand rests its weight on — a basis",
+   "hook": "扌 (a hand) + 居 (jū, to settle — also gives the sound, jū→jù): what the hand rests its weight on — a basis; according to",
    "origin": "Traditional form: 據.",
    "anchors": [
     {
@@ -12672,7 +12677,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12688,7 +12693,7 @@
   },
   "排": {
    "py": "pái",
-   "en": "to arrange in order",
+   "en": "to exclude; row; line",
    "mean": {
     "part": "扌",
     "py": "tíshǒupáng",
@@ -12721,7 +12726,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12775,7 +12780,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12791,7 +12796,7 @@
   },
   "提": {
    "py": "tí",
-   "en": "to lift; to raise (an issue)",
+   "en": "to lift; to mention",
    "mean": {
     "part": "扌",
     "py": "tíshǒupáng",
@@ -12824,7 +12829,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12873,7 +12878,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12889,7 +12894,7 @@
   },
   "摩": {
    "py": "mó",
-   "en": "to rub; rub, scour, grind",
+   "en": "to rub",
    "mean": {
     "part": "手",
     "py": "shǒu",
@@ -12923,7 +12928,7 @@
   },
   "操": {
    "py": "cāo",
-   "en": "to exercise; to operate",
+   "en": "to operate; to exercise; to manage",
    "mean": {
     "part": "扌",
     "py": "tíshǒupáng",
@@ -12961,7 +12966,7 @@
     {
      "hz": "把",
      "py": "bǎ",
-     "en": "marks the object being disposed of"
+     "en": "to hold"
     },
     {
      "hz": "找",
@@ -12977,7 +12982,7 @@
   },
   "收": {
    "py": "shōu",
-   "en": "to receive; to collect",
+   "en": "to receive; to collect; to put away",
    "mean": {
     "part": "攵",
     "py": "fǎnwénpáng",
@@ -13031,7 +13036,7 @@
   },
   "攻": {
    "py": "gōng",
-   "en": "to attack; to study",
+   "en": "to attack",
    "mean": {
     "part": "攵",
     "py": "fǎnwénpáng",
@@ -13139,7 +13144,7 @@
   },
   "故": {
    "py": "gù",
-   "en": "reason; old",
+   "en": "reason; cause; former",
    "mean": {
     "part": "攵",
     "py": "fǎnwénpáng",
@@ -13247,7 +13252,7 @@
   },
   "散": {
    "py": "sàn",
-   "en": "to scatter; to break up",
+   "en": "to scatter; to break up; to disperse",
    "mean": {
     "part": "攵",
     "py": "fǎnwénpáng",
@@ -13296,7 +13301,7 @@
   },
   "数": {
    "py": "shù",
-   "en": "number; to count",
+   "en": "number; figure; several",
    "mean": {
     "part": "攵",
     "py": "fǎnwénpáng",
@@ -13346,7 +13351,7 @@
   },
   "文": {
    "py": "wén",
-   "en": "culture; writing",
+   "en": "language; culture; writing",
    "hook": "a figure with patterns tattooed on the chest — marks, then writing",
    "anchors": [
     {
@@ -13403,7 +13408,7 @@
   "斤": {
    "py": "jīn",
    "en": "catty; (PRC) weight equal to 500 g",
-   "hook": "A factory (厂) puts a weight down (下): one catty (斤).",
+   "hook": "Under (下) a workshop (厂) scale hangs a clearly labeled catty weight (斤).",
    "anchors": [
     {
      "hz": "公斤",
@@ -13419,7 +13424,7 @@
   },
   "斧": {
    "py": "fǔ",
-   "en": "hatchet; axe, hatchet",
+   "en": "hatchet",
    "mean": {
     "part": "斤",
     "py": "jīn",
@@ -13493,7 +13498,7 @@
   "方": {
    "py": "fāng",
    "en": "direction",
-   "hook": "picture a flag on a bent pole marking a direction",
+   "hook": "picture a flag on a bent pole marking a direction — 北方 (běifāng), 地方 (dìfang). The strokes themselves tell no story",
    "anchors": [
     {
      "hz": "方向",
@@ -13514,7 +13519,7 @@
   },
   "旁": {
    "py": "páng",
-   "en": "one side; other",
+   "en": "one side",
    "mean": {
     "part": "立",
     "py": "lì",
@@ -13554,7 +13559,7 @@
   "旅": {
    "py": "lǚ",
    "en": "trip; travel",
-   "hook": "A traveler (旅) carries a family pack (氏) across a region (方).",
+   "hook": "A family (氏) with heads (亠) crosses a marked region (方): a trip (旅).",
    "anchors": [
     {
      "hz": "旅行",
@@ -13737,7 +13742,7 @@
   },
   "明": {
    "py": "míng",
-   "en": "bright; to understand",
+   "en": "bright; (of meaning) clear; next",
    "hook": "日 (rì, sun) + 月 (yuè, moon) — the two bright things in the sky: bright",
    "anchors": [
     {
@@ -13935,7 +13940,7 @@
     "en": "sun"
    },
    "origin": "日 (rì, sun) over a squashed 正 (zhèng, straight) — straight under the sun: to be, yes.",
-   "hook": "The sun (日) shines on a foot (疋): that is (是)!",
+   "hook": "A foot (疋) stops beneath the sun (日), declaring, “This is correct”: to be, correct (是).",
    "anchors": [
     {
      "hz": "但是",
@@ -13978,7 +13983,7 @@
   },
   "晚": {
    "py": "wǎn",
-   "en": "evening; night",
+   "en": "evening; late",
    "mean": {
     "part": "日",
     "py": "rì",
@@ -14081,7 +14086,7 @@
   },
   "智": {
    "py": "zhì",
-   "en": "wise; wisdom",
+   "en": "wisdom",
    "sound": {
     "part": "知",
     "py": "zhī",
@@ -14152,7 +14157,7 @@
   },
   "替": {
    "py": "tì",
-   "en": "to substitute for; to take the place of",
+   "en": "to substitute for; to take the place of; for",
    "hook": "two 夫 (fū, men) over 日 (rì, the day) — one stepping into the other's shift: to substitute",
    "anchors": [
     {
@@ -14219,7 +14224,7 @@
   "有": {
    "py": "yǒu",
    "en": "to have",
-   "hook": "Two (二) marks pin a moon (月) down: you have it (有).",
+   "hook": "Someone grips the moon (月) in both hands, proudly showing what they have (有).",
    "anchors": [
     {
      "hz": "没有",
@@ -14240,7 +14245,7 @@
   },
   "朋": {
    "py": "péng",
-   "en": "friend; friend, pal, acquaintance",
+   "en": "friend",
    "hook": "two strings of shells hung side by side in the old graph — paired: friend",
    "anchors": [
     {
@@ -14262,7 +14267,7 @@
   },
   "服": {
    "py": "fú",
-   "en": "clothes; dress",
+   "en": "clothes; to serve",
    "mean": {
     "part": "月",
     "py": "yuè",
@@ -14301,7 +14306,7 @@
   },
   "望": {
    "py": "wàng",
-   "en": "to hope",
+   "en": "to hope; to expect",
    "mean": {
     "part": "月",
     "py": "yuè",
@@ -14345,7 +14350,7 @@
   },
   "期": {
    "py": "qī",
-   "en": "period; a period of time",
+   "en": "period; term",
    "mean": {
     "part": "月",
     "py": "yuè",
@@ -14389,7 +14394,7 @@
   },
   "末": {
    "py": "mò",
-   "en": "end; tip",
+   "en": "end",
    "hook": "The tree (木)'s highest tip marks its end (末).",
    "anchors": [
     {
@@ -14412,7 +14417,7 @@
   "本": {
    "py": "běn",
    "en": "measure word for books",
-   "hook": "A tree (木) marked at its roots becomes a book measure (本).",
+   "hook": "A rooted tree (木) marks the base of one bound volume—the book measure (本).",
    "anchors": [
     {
      "hz": "本地",
@@ -14433,7 +14438,7 @@
   },
   "朱": {
    "py": "zhū",
-   "en": "vermilion; cinnabar",
+   "en": "surname Zhu",
    "origin": "Traditional form: 硃.",
    "hook": "A tree (木) drips vermilion sap, staining the wood red (朱).",
    "anchors": [
@@ -14456,7 +14461,7 @@
   },
   "朵": {
    "py": "duǒ",
-   "en": "flower",
+   "en": "classifier for flowers, clouds etc",
    "hook": "a bloom nodding on the 木 (mù, tree) — the measure for flowers and ears",
    "anchors": [
     {
@@ -14512,12 +14517,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -14566,12 +14571,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -14620,12 +14625,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -14636,7 +14641,7 @@
   },
   "杞": {
    "py": "qǐ",
-   "en": "Chinese wolfberry shrub",
+   "en": "Chinese wolfberry shrub (Lycium chinense)",
    "mean": {
     "part": "木",
     "py": "mù",
@@ -14647,7 +14652,7 @@
     "py": "jǐ",
     "fit": "rhyme"
    },
-   "hook": "A personal (己) tree (木) is a wolfberry shrub (杞).",
+   "hook": "A tree (木) covered in clusters of red berries is a wolfberry shrub (杞).",
    "anchors": [
     {
      "hz": "枸杞",
@@ -14674,12 +14679,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -14690,8 +14695,8 @@
   },
   "束": {
    "py": "shù",
-   "en": "to bind; bundle",
-   "hook": "Wood (木) is bound into a bundle (束).",
+   "en": "to bind; bunch; bundle",
+   "hook": "Wood (木) is cinched inside a surrounding opening (口), forming a bound bundle (束).",
    "anchors": [
     {
      "hz": "结束",
@@ -14737,13 +14742,8 @@
    "py": "lái",
    "en": "to come",
    "origin": "Traditional form: 來.",
-   "hook": "A tree (木) not yet (未) here will come (来).",
+   "hook": "A wooden (木) figure rushes toward you—an arrow points to its destination: come (来).",
    "anchors": [
-    {
-     "hz": "后来",
-     "py": "hòulái",
-     "en": "later"
-    },
     {
      "hz": "回来",
      "py": "huílai",
@@ -14753,12 +14753,17 @@
      "hz": "起来",
      "py": "qǐlai",
      "en": "get up"
+    },
+    {
+     "hz": "后来",
+     "py": "hòulái",
+     "en": "later"
     }
    ]
   },
   "杯": {
    "py": "bēi",
-   "en": "cup; cup, glass",
+   "en": "cup",
    "mean": {
     "part": "木",
     "py": "mù",
@@ -14791,12 +14796,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -14807,7 +14812,7 @@
   },
   "板": {
    "py": "bǎn",
-   "en": "board; plank",
+   "en": "board",
    "mean": {
     "part": "木",
     "py": "mù",
@@ -14846,12 +14851,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -14862,7 +14867,7 @@
   },
   "极": {
    "py": "jí",
-   "en": "extremely; utmost",
+   "en": "extremely",
    "mean": {
     "part": "木",
     "py": "mù",
@@ -14901,12 +14906,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -14917,7 +14922,7 @@
   },
   "林": {
    "py": "lín",
-   "en": "woods; forest",
+   "en": "forest",
    "hook": "木 (mù, tree) + 木 (mù, tree) — trees doubled: woods",
    "anchors": [
     {
@@ -14939,7 +14944,7 @@
   },
   "果": {
    "py": "guǒ",
-   "en": "fruit; result",
+   "en": "fruit",
    "hook": "fruit drawn round on a 木 (mù, tree) — the 田 (tián)-looking top is the fruit, not a field: fruit",
    "anchors": [
     {
@@ -14961,7 +14966,7 @@
   },
   "查": {
    "py": "chá",
-   "en": "to check; to look up",
+   "en": "to check; to investigate; to look up",
    "hook": "木 (mù, wood) + 旦 (dàn, dawn) — going over the timber at first light: to inspect",
    "anchors": [
     {
@@ -15017,12 +15022,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -15071,12 +15076,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "树",
@@ -15087,7 +15092,7 @@
   },
   "样": {
    "py": "yàng",
-   "en": "manner; appearance",
+   "en": "way; appearance; classifier: kind, type",
    "mean": {
     "part": "木",
     "py": "mù",
@@ -15126,7 +15131,7 @@
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -15180,12 +15185,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -15196,7 +15201,7 @@
   },
   "格": {
    "py": "gé",
-   "en": "square; grid",
+   "en": "grid",
    "mean": {
     "part": "木",
     "py": "mù",
@@ -15234,12 +15239,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -15288,12 +15293,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -15342,12 +15347,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -15358,7 +15363,7 @@
   },
   "检": {
    "py": "jiǎn",
-   "en": "to check; to examine",
+   "en": "to check",
    "mean": {
     "part": "木",
     "py": "mù",
@@ -15397,12 +15402,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -15413,7 +15418,7 @@
   },
   "森": {
    "py": "sēn",
-   "en": "densely wooded; (fig.) (bound form) multitudinous",
+   "en": "densely wooded",
    "hook": "three 木 (mù, trees) — woods too deep to see out of",
    "anchors": [
     {
@@ -15430,7 +15435,7 @@
   },
   "椅": {
    "py": "yǐ",
-   "en": "chair; chair, seat",
+   "en": "chair",
    "mean": {
     "part": "木",
     "py": "mù",
@@ -15468,12 +15473,12 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "楼",
      "py": "lóu",
-     "en": "building"
+     "en": "house with more than 1 story"
     },
     {
      "hz": "校",
@@ -15484,8 +15489,8 @@
   },
   "楚": {
    "py": "chǔ",
-   "en": "clear; distinct",
-   "hook": "two 木 (mù, trees) over 疋 (pǐ)",
+   "en": "clear",
+   "hook": "two 木 (mù, trees) over 疋 (pǐ) — an old thorn-bush word surviving in 清楚 (qīngchu), clear",
    "anchors": [
     {
      "hz": "清楚",
@@ -15506,7 +15511,7 @@
   },
   "楼": {
    "py": "lóu",
-   "en": "building",
+   "en": "house with more than 1 story; floor",
    "mean": {
     "part": "木",
     "py": "mù",
@@ -15545,7 +15550,7 @@
     {
      "hz": "样",
      "py": "yàng",
-     "en": "manner"
+     "en": "way"
     },
     {
      "hz": "校",
@@ -15561,7 +15566,7 @@
   },
   "次": {
    "py": "cì",
-   "en": "classifier for enumerated events: time; next in sequence",
+   "en": "classifier for enumerated events: time",
    "hook": "two strokes + 欠 (qiàn, a yawning mouth) — pausing for breath: a stop, hence a time",
    "anchors": [
     {
@@ -15583,8 +15588,8 @@
   },
   "欢": {
    "py": "huān",
-   "en": "happy",
-   "hook": "又 (a hand) + 欠 (qiàn, an open mouth) — head thrown back mid-cheer: joy",
+   "en": "happy; joyous",
+   "hook": "又 (a hand) + 欠 (qiàn, an open mouth) — head thrown back mid-cheer: joy, to like",
    "origin": "Traditional form: 歡.",
    "anchors": [
     {
@@ -15606,7 +15611,7 @@
   },
   "款": {
    "py": "kuǎn",
-   "en": "funds",
+   "en": "funds; classifier for versions or models (of a product)",
    "mean": {
     "part": "欠",
     "py": "qiàn",
@@ -15680,7 +15685,7 @@
   "止": {
    "py": "zhǐ",
    "en": "to stop; to prohibit",
-   "hook": "A foot (止) reaches the top (上)—stop (止) there.",
+   "hook": "A foot stops firmly at the top (上) of a slope: stop (止).",
    "anchors": [
     {
      "hz": "停止",
@@ -15701,7 +15706,7 @@
   },
   "正": {
    "py": "zhèng",
-   "en": "just (at that time); right",
+   "en": "proper; exactly; straight",
    "hook": "一 (yī, the line) + 止 (zhǐ, a foot) — a foot stopping exactly at the line: upright, exactly",
    "anchors": [
     {
@@ -15745,7 +15750,7 @@
   },
   "死": {
    "py": "sǐ",
-   "en": "to die; impassable",
+   "en": "to die",
    "mean": {
     "part": "歹",
     "py": "dǎi",
@@ -15773,7 +15778,7 @@
   "段": {
    "py": "duàn",
    "en": "measure word for sections or periods",
-   "hook": "A weapon (殳) cuts stone into one measured section (段).",
+   "hook": "A small table (几) gets repeated blows (又) from a weapon (殳), dividing it into measured sections (段).",
    "anchors": [
     {
      "hz": "阶段",
@@ -15816,7 +15821,7 @@
   },
   "每": {
    "py": "měi",
-   "en": "each; every",
+   "en": "every; each",
    "hook": "Every (每) mother (母) checks on her children each morning.",
    "anchors": [
     {
@@ -15897,8 +15902,8 @@
   },
   "毛": {
    "py": "máo",
-   "en": "hair; feather",
-   "hook": "Two (二) lines hold seven (七) loose strands of hair (毛).",
+   "en": "hair",
+   "hook": "A central tuft sprouts several bristling hairs, forming hair (毛).",
    "anchors": [
     {
      "hz": "毛笔",
@@ -15919,7 +15924,7 @@
   },
   "气": {
    "py": "qì",
-   "en": "air; weather",
+   "en": "air; weather; to get angry",
    "hook": "wisps of rising vapor — breath, air",
    "origin": "Traditional form: 氣.",
    "anchors": [
@@ -15964,7 +15969,7 @@
   },
   "永": {
    "py": "yǒng",
-   "en": "forever",
+   "en": "forever; always",
    "hook": "Water (水) flows forever (永).",
    "anchors": [
     {
@@ -15986,7 +15991,7 @@
   },
   "求": {
    "py": "qiú",
-   "en": "to seek",
+   "en": "to seek; to request",
    "hook": "a fur coat drawn whole — the original 裘 (qiú), begged for when winter came: to seek",
    "anchors": [
     {
@@ -16008,13 +16013,13 @@
   },
   "汉": {
    "py": "Hàn",
-   "en": "Chinese (language); Han ethnic group",
+   "en": "man",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
     "en": "water"
    },
-   "hook": "氵 (water) — the Han river first, then the people named after it",
+   "hook": "氵 (water) — the Han river first, then the people named after it: 汉语 (Hànyǔ). The 又 (yòu) is all that survived of the old right side",
    "origin": "Traditional form: 漢.",
    "anchors": [
     {
@@ -16042,7 +16047,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16058,7 +16063,7 @@
   },
   "汽": {
    "py": "qì",
-   "en": "steam; vapor",
+   "en": "vapor",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
@@ -16096,7 +16101,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16118,7 +16123,7 @@
     "py": "sāndiǎnshuǐ",
     "en": "water"
    },
-   "hook": "氵 (water) + 殳 (a hand with a pole) — pushed under the water: sunk, gone; hence",
+   "hook": "氵 (water) + 殳 (a hand with a pole) — pushed under the water: sunk, gone; hence 没有 (méiyǒu), not have",
    "origin": "Traditional form: 沒.",
    "anchors": [
     {
@@ -16141,7 +16146,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16156,7 +16161,7 @@
     {
      "hz": "汉",
      "py": "Hàn",
-     "en": "Chinese (language)"
+     "en": "man"
     }
    ]
   },
@@ -16200,7 +16205,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16216,7 +16221,7 @@
   },
   "法": {
    "py": "fǎ",
-   "en": "law; method",
+   "en": "method",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
@@ -16249,7 +16254,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16265,7 +16270,7 @@
   },
   "注": {
    "py": "zhù",
-   "en": "to note",
+   "en": "to focus on a single point; to concentrate",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
@@ -16304,7 +16309,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16320,7 +16325,7 @@
   },
   "泳": {
    "py": "yǒng",
-   "en": "swimming; to swim",
+   "en": "to swim; swimming",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
@@ -16358,7 +16363,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16397,7 +16402,7 @@
   },
   "洋": {
    "py": "yáng",
-   "en": "ocean",
+   "en": "foreign; ocean",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
@@ -16435,7 +16440,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16484,7 +16489,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "清",
@@ -16494,13 +16499,13 @@
     {
      "hz": "汉",
      "py": "Hàn",
-     "en": "Chinese (language)"
+     "en": "man"
     }
    ]
   },
   "活": {
    "py": "huó",
-   "en": "to live; alive",
+   "en": "to live; alive; living",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
@@ -16533,7 +16538,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16582,7 +16587,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16592,7 +16597,7 @@
     {
      "hz": "汉",
      "py": "Hàn",
-     "en": "Chinese (language)"
+     "en": "man"
     }
    ]
   },
@@ -16636,7 +16641,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16652,7 +16657,7 @@
   },
   "游": {
    "py": "yóu",
-   "en": "to tour; to travel",
+   "en": "to swim; to travel",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
@@ -16700,13 +16705,13 @@
     {
      "hz": "汉",
      "py": "Hàn",
-     "en": "Chinese (language)"
+     "en": "man"
     }
    ]
   },
   "滑": {
    "py": "huá",
-   "en": "to slip; to slide",
+   "en": "to slip; to slide; slippery",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
@@ -16739,7 +16744,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16755,14 +16760,14 @@
   },
   "满": {
    "py": "mǎn",
-   "en": "full; satisfied",
+   "en": "full; to fill",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
     "en": "water"
    },
    "origin": "Traditional form: 滿.",
-   "hook": "Water (氵) fills every space until it is full (满).",
+   "hook": "Water (氵) rises through grass (艹), filling both sides (两) completely: full (满).",
    "anchors": [
     {
      "hz": "满意",
@@ -16789,7 +16794,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16805,7 +16810,7 @@
   },
   "漂": {
    "py": "piào",
-   "en": "to float; to drift",
+   "en": "to float (piāo)",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
@@ -16843,7 +16848,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16859,7 +16864,7 @@
   },
   "演": {
    "py": "yǎn",
-   "en": "to perform; to stage (a show)",
+   "en": "to perform",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
@@ -16892,7 +16897,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -16908,7 +16913,7 @@
   },
   "澡": {
    "py": "zǎo",
-   "en": "bath; wash, bathe",
+   "en": "bath",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
@@ -16946,7 +16951,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -17068,7 +17073,7 @@
     {
      "hz": "照",
      "py": "zhào",
-     "en": "to take (a photo)"
+     "en": "to shine"
     },
     {
      "hz": "然",
@@ -17084,7 +17089,7 @@
   },
   "炼": {
    "py": "liàn",
-   "en": "to refine; to smelt",
+   "en": "to refine; to temper",
    "mean": {
     "part": "火",
     "py": "huǒ",
@@ -17096,7 +17101,7 @@
     "fit": "rhyme"
    },
    "origin": "Traditional form: 煉.",
-   "hook": "Fire (火) refines what you choose (柬) into something pure (炼).",
+   "hook": "Fire (火) refines a letter-like bundle (柬) into something strong: refine (炼).",
    "anchors": [
     {
      "hz": "锻炼",
@@ -17146,7 +17151,7 @@
     "en": "fire"
    },
    "origin": "Traditional form: 燭.",
-   "hook": "Fire (火) around an insect (虫) glows like a candle (烛).",
+   "hook": "Fire (火) burns above an insect (虫) sealed inside wax: candle (烛).",
    "anchors": [
     {
      "hz": "蜡烛",
@@ -17278,7 +17283,7 @@
     {
      "hz": "照",
      "py": "zhào",
-     "en": "to take (a photo)"
+     "en": "to shine"
     },
     {
      "hz": "然",
@@ -17289,7 +17294,7 @@
   },
   "然": {
    "py": "rán",
-   "en": "so; thus",
+   "en": "so; thus; like this",
    "mean": {
     "part": "灬",
     "py": "sìdiǎndǐ",
@@ -17327,7 +17332,7 @@
     {
      "hz": "照",
      "py": "zhào",
-     "en": "to take (a photo)"
+     "en": "to shine"
     },
     {
      "hz": "热",
@@ -17338,7 +17343,7 @@
   },
   "照": {
    "py": "zhào",
-   "en": "to take (a photo); photo",
+   "en": "to shine; according to; to take (a photo)",
    "mean": {
     "part": "灬",
     "py": "sìdiǎndǐ",
@@ -17545,7 +17550,7 @@
   },
   "父": {
    "py": "fù",
-   "en": "father; male relative of father's generation",
+   "en": "father",
    "hook": "a hand holding the axe (or the rod) — the father",
    "anchors": [
     {
@@ -17574,7 +17579,7 @@
     "en": "father"
    },
    "origin": "父 (fù, father) on top — the old 爺 (yé) had 耶 (yé) below it for sound: grandpa.",
-   "hook": "A father (父) with a seal (卩) is grandpa (爷).",
+   "hook": "A father (父) proudly wears a grandparent seal (卩) while caring for a child, becoming grandpa (爷).",
    "anchors": [
     {
      "hz": "爷爷",
@@ -17641,7 +17646,7 @@
   },
   "片": {
    "py": "piàn",
-   "en": "thin piece; sheet",
+   "en": "thin piece; a slice; film",
    "hook": "片 looks like half a tree trunk—a thin piece (片) sliced away.",
    "anchors": [
     {
@@ -17685,7 +17690,7 @@
   },
   "牛": {
    "py": "niú",
-   "en": "cow; ox",
+   "en": "cow",
    "hook": "牛 (ox) looks like an ox’s horned head.",
    "anchors": [
     {
@@ -17829,7 +17834,7 @@
   },
   "狂": {
    "py": "kuáng",
-   "en": "mad; wild",
+   "en": "mad; wild; violent",
    "mean": {
     "part": "犭",
     "py": "fǎnquǎnpáng",
@@ -17991,7 +17996,7 @@
   },
   "独": {
    "py": "dú",
-   "en": "alone",
+   "en": "alone; independent; only",
    "mean": {
     "part": "犭",
     "py": "fǎnquǎnpáng",
@@ -18041,7 +18046,7 @@
   },
   "猛": {
    "py": "měng",
-   "en": "ferocious; fierce",
+   "en": "ferocious; fierce; violent",
    "mean": {
     "part": "犭",
     "py": "fǎnquǎnpáng",
@@ -18199,7 +18204,7 @@
   },
   "献": {
    "py": "xiàn",
-   "en": "to offer; to present",
+   "en": "to offer; to present; to donate",
    "mean": {
     "part": "犬",
     "py": "quǎn",
@@ -18227,8 +18232,8 @@
   },
   "王": {
    "py": "wáng",
-   "en": "king or monarch; best or strongest of its type",
-   "hook": "A perfect ten (十) bridges earth (土): king (王).",
+   "en": "king or monarch",
+   "hook": "A king (王) stands above the earth (土), his royal bar (十) spanning heaven and earth.",
    "anchors": [
     {
      "hz": "国王",
@@ -18249,7 +18254,7 @@
   },
   "玩": {
    "py": "wán",
-   "en": "to play",
+   "en": "to play; to have fun",
    "mean": {
     "part": "王",
     "py": "wáng",
@@ -18277,7 +18282,7 @@
     {
      "hz": "现",
      "py": "xiàn",
-     "en": "present"
+     "en": "to appear"
     },
     {
      "hz": "球",
@@ -18287,7 +18292,7 @@
     {
      "hz": "理",
      "py": "lǐ",
-     "en": "to manage"
+     "en": "reason"
     },
     {
      "hz": "环",
@@ -18298,14 +18303,14 @@
   },
   "环": {
    "py": "huán",
-   "en": "ring; to surround",
+   "en": "ring",
    "mean": {
     "part": "王",
     "py": "wáng",
     "en": "jade"
    },
    "origin": "王 (jade) + 不 (bù) — what is left of 睘 (huán), the sound side of the old 環 (huán): a jade ring.",
-   "hook": "Jade (王) says no (不) to gaps, forming a ring (环).",
+   "hook": "Jade (王) forms an unbroken loop: no gaps (不) in the ring (环).",
    "anchors": [
     {
      "hz": "环境",
@@ -18327,7 +18332,7 @@
     {
      "hz": "现",
      "py": "xiàn",
-     "en": "present"
+     "en": "to appear"
     },
     {
      "hz": "球",
@@ -18337,7 +18342,7 @@
     {
      "hz": "理",
      "py": "lǐ",
-     "en": "to manage"
+     "en": "reason"
     },
     {
      "hz": "玩",
@@ -18348,7 +18353,7 @@
   },
   "现": {
    "py": "xiàn",
-   "en": "present",
+   "en": "to appear; now",
    "mean": {
     "part": "王",
     "py": "wáng",
@@ -18387,7 +18392,7 @@
     {
      "hz": "理",
      "py": "lǐ",
-     "en": "to manage"
+     "en": "reason"
     },
     {
      "hz": "玩",
@@ -18453,12 +18458,12 @@
     {
      "hz": "现",
      "py": "xiàn",
-     "en": "present"
+     "en": "to appear"
     },
     {
      "hz": "理",
      "py": "lǐ",
-     "en": "to manage"
+     "en": "reason"
     },
     {
      "hz": "玩",
@@ -18474,7 +18479,7 @@
   },
   "理": {
    "py": "lǐ",
-   "en": "to manage; to handle",
+   "en": "reason; to manage",
    "mean": {
     "part": "王",
     "py": "wáng",
@@ -18507,7 +18512,7 @@
     {
      "hz": "现",
      "py": "xiàn",
-     "en": "present"
+     "en": "to appear"
     },
     {
      "hz": "球",
@@ -18528,7 +18533,7 @@
   },
   "瓜": {
    "py": "guā",
-   "en": "melon; gourd",
+   "en": "melon; gourd; squash",
    "hook": "瓜 (melon) looks like vines growing around a melon at their base.",
    "anchors": [
     {
@@ -18631,7 +18636,7 @@
   },
   "用": {
    "py": "yòng",
-   "en": "to need",
+   "en": "to use; to make use of; to employ",
    "hook": "a bucket put to work, by the oldest guesses — to use",
    "anchors": [
     {
@@ -18653,7 +18658,7 @@
   },
   "电": {
    "py": "diàn",
-   "en": "electricity; phone call or telegram etc",
+   "en": "electricity",
    "hook": "lightning forking down through the cloud of the old 電 (diàn): electricity. A picture, not a formula",
    "origin": "Traditional form: 電.",
    "anchors": [
@@ -18759,13 +18764,13 @@
     {
      "hz": "略",
      "py": "lüè",
-     "en": "strategy"
+     "en": "brief"
     }
    ]
   },
   "留": {
    "py": "liú",
-   "en": "to stay",
+   "en": "to stay; to remain; to keep",
    "mean": {
     "part": "田",
     "py": "tián",
@@ -18793,7 +18798,7 @@
     {
      "hz": "略",
      "py": "lüè",
-     "en": "strategy"
+     "en": "brief"
     },
     {
      "hz": "界",
@@ -18804,7 +18809,7 @@
   },
   "略": {
    "py": "lüè",
-   "en": "strategy; brief",
+   "en": "brief; strategy; to omit",
    "mean": {
     "part": "田",
     "py": "tián",
@@ -18843,7 +18848,7 @@
   },
   "疯": {
    "py": "fēng",
-   "en": "insane; mad",
+   "en": "insane; mad; wild",
    "mean": {
     "part": "疒",
     "py": "bìngzìpáng",
@@ -18947,7 +18952,7 @@
   },
   "病": {
    "py": "bìng",
-   "en": "illness; disease",
+   "en": "illness; disease; to fall ill",
    "mean": {
     "part": "疒",
     "py": "bìngzìpáng",
@@ -19001,7 +19006,7 @@
   },
   "症": {
    "py": "zhèng",
-   "en": "disease",
+   "en": "disease; illness",
    "mean": {
     "part": "疒",
     "py": "bìngzìpáng",
@@ -19160,7 +19165,7 @@
   },
   "瘫": {
    "py": "tān",
-   "en": "paralyzed; (fig.) limp",
+   "en": "paralyzed; incapacitated from weakness or exhaustion",
    "mean": {
     "part": "疒",
     "py": "bìngzìpáng",
@@ -19293,7 +19298,7 @@
   },
   "皮": {
    "py": "pí",
-   "en": "skin; leather",
+   "en": "skin",
    "hook": "A hand (又) taps (攴) to strip skin (皮).",
    "anchors": [
     {
@@ -19315,7 +19320,7 @@
   },
   "盘": {
    "py": "pán",
-   "en": "tray; plate",
+   "en": "plate; tray",
    "mean": {
     "part": "皿",
     "py": "mǐn",
@@ -19343,7 +19348,7 @@
   },
   "目": {
    "py": "mù",
-   "en": "eye; to look",
+   "en": "eye",
    "hook": "目 is an eye drawn on its side—its frame and two lines show the eye (目).",
    "anchors": [
     {
@@ -19382,7 +19387,7 @@
   },
   "相": {
    "py": "xiāng",
-   "en": "each other; picture",
+   "en": "each other; mutually",
    "hook": "木 (mù, tree) + 目 (mù, eye) — an eye sizing up a tree: mutual; looks (xiàng)",
    "anchors": [
     {
@@ -19404,7 +19409,7 @@
   },
   "看": {
    "py": "kàn",
-   "en": "to read",
+   "en": "to look at; to see; to watch",
    "mean": {
     "part": "目",
     "py": "mù",
@@ -19453,8 +19458,8 @@
   },
   "真": {
    "py": "zhēn",
-   "en": "really; true",
-   "hook": "stroke-shifted past its story",
+   "en": "really; true; real",
+   "hook": "stroke-shifted past its story — anchor it in 认真 (rènzhēn): true, really",
    "anchors": [
     {
      "hz": "真的",
@@ -19503,7 +19508,7 @@
     {
      "hz": "看",
      "py": "kàn",
-     "en": "to read"
+     "en": "to look at"
     },
     {
      "hz": "睡",
@@ -19524,7 +19529,7 @@
   },
   "着": {
    "py": "zhe",
-   "en": "is placed there",
+   "en": "aspect particle indicating action in progress or ongoing state",
    "hook": "a sheep 羊 (yáng) held in the 目 (mù, eye) — a gaze that stays put: the -ing particle",
    "origin": "Traditional form: 著.",
    "anchors": [
@@ -19575,7 +19580,7 @@
     {
      "hz": "看",
      "py": "kàn",
-     "en": "to read"
+     "en": "to look at"
     },
     {
      "hz": "睡",
@@ -19596,7 +19601,7 @@
   },
   "睡": {
    "py": "shuì",
-   "en": "to sleep; to lie down",
+   "en": "to sleep",
    "mean": {
     "part": "目",
     "py": "mù",
@@ -19629,7 +19634,7 @@
     {
      "hz": "看",
      "py": "kàn",
-     "en": "to read"
+     "en": "to look at"
     },
     {
      "hz": "眼",
@@ -19732,18 +19737,18 @@
     {
      "hz": "医",
      "py": "yī",
-     "en": "doctor"
+     "en": "medical"
     },
     {
      "hz": "矮",
      "py": "ǎi",
-     "en": "short"
+     "en": "(of a person) short"
     }
    ]
   },
   "矮": {
    "py": "ǎi",
-   "en": "short",
+   "en": "(of a person) short; low",
    "mean": {
     "part": "矢",
     "py": "shǐ",
@@ -19771,7 +19776,7 @@
     {
      "hz": "医",
      "py": "yī",
-     "en": "doctor"
+     "en": "medical"
     },
     {
      "hz": "短",
@@ -19809,7 +19814,7 @@
   },
   "礼": {
    "py": "lǐ",
-   "en": "gift; rite",
+   "en": "gift; rite; courtesy",
    "mean": {
     "part": "礻",
     "py": "shìzìpáng",
@@ -19838,13 +19843,13 @@
     {
      "hz": "神",
      "py": "shén",
-     "en": "supernatural"
+     "en": "spirit"
     }
    ]
   },
   "神": {
    "py": "shén",
-   "en": "supernatural; magical",
+   "en": "spirit; god",
    "mean": {
     "part": "礻",
     "py": "shìzìpáng",
@@ -19900,7 +19905,7 @@
   },
   "禁": {
    "py": "jìn",
-   "en": "to endure; to prohibit",
+   "en": "to prohibit; to forbid",
    "mean": {
     "part": "示",
     "py": "shì",
@@ -19933,7 +19938,7 @@
   "离": {
    "py": "lí",
    "en": "away from",
-   "hook": "the top of an old bird-snare graph, stroke soup now — just know",
+   "hook": "the top of an old bird-snare graph, stroke soup now — just know 离开 (líkāi), to leave, and 离 (lí), apart from",
    "origin": "Traditional form: 離.",
    "anchors": [
     {
@@ -20217,7 +20222,7 @@
   },
   "突": {
    "py": "tū",
-   "en": "sudden",
+   "en": "sudden; to protrude",
    "hook": "犬 (quǎn, a dog) bolting out of 穴 (xué, a hole) — out of nowhere: suddenly",
    "anchors": [
     {
@@ -20322,8 +20327,8 @@
   },
   "童": {
    "py": "tóng",
-   "en": "child; child, boy, servant boy",
-   "hook": "A child (童) stands (立) in the village (里).",
+   "en": "child",
+   "hook": "A child (童) stands (立) playing in the village (里).",
    "anchors": [
     {
      "hz": "儿童",
@@ -20422,7 +20427,7 @@
     "py": "dì",
     "fit": "exact"
    },
-   "hook": "Bamboo (竹) strips line up in order to mark an ordinal (第).",
+   "hook": "Numbered bamboo (竹) strips line up from first to last, marking each ordinal rank (第).",
    "anchors": [
     {
      "hz": "第一",
@@ -20443,7 +20448,7 @@
   },
   "笼": {
    "py": "lóng",
-   "en": "cage; basket",
+   "en": "cage",
    "mean": {
     "part": "竹",
     "py": "zhú",
@@ -20596,7 +20601,7 @@
   },
   "筷": {
    "py": "kuài",
-   "en": "chopsticks",
+   "en": "chopstick",
    "mean": {
     "part": "竹",
     "py": "zhú",
@@ -20650,7 +20655,7 @@
   },
   "简": {
    "py": "jiǎn",
-   "en": "simple; uncomplicated",
+   "en": "simple",
    "mean": {
     "part": "竹",
     "py": "zhú",
@@ -20705,13 +20710,13 @@
   },
   "算": {
    "py": "suàn",
-   "en": "to calculate; to figure out",
-   "hook": "Bamboo (竹) rods become a counting tool (具) to calculate (算).",
+   "en": "to calculate; to count; to consider (to be ...)",
+   "hook": "A tool (具) counts bamboo rods (竹) one by one to calculate (算).",
    "anchors": [
     {
      "hz": "打算",
      "py": "dǎsuàn",
-     "en": "plan"
+     "en": "to plan"
     },
     {
      "hz": "算了",
@@ -20721,13 +20726,13 @@
     {
      "hz": "算数",
      "py": "suànshù",
-     "en": "count"
+     "en": "to count"
     }
    ]
   },
   "箱": {
    "py": "xiāng",
-   "en": "box; trunk",
+   "en": "box; trunk; chest",
    "mean": {
     "part": "竹",
     "py": "zhú",
@@ -20781,7 +20786,7 @@
   },
   "篮": {
    "py": "lán",
-   "en": "basket (receptacle); basket",
+   "en": "basket (receptacle); basket (in basketball)",
    "mean": {
     "part": "竹",
     "py": "zhú",
@@ -20832,7 +20837,7 @@
   "米": {
    "py": "mǐ",
    "en": "metre",
-   "hook": "Ten (十) and eight (八) spread outward like rice grains: one metre (米) measured wide.",
+   "hook": "A wood (木) ruler spans one metre (米), marked by grains of rice scattered in a cross.",
    "anchors": [
     {
      "hz": "米饭",
@@ -20892,7 +20897,7 @@
   },
   "系": {
    "py": "xì",
-   "en": "to connect; to relate to",
+   "en": "to relate to",
    "mean": {
     "part": "糸",
     "py": "mì",
@@ -21048,7 +21053,7 @@
   },
   "纪": {
    "py": "jì",
-   "en": "age",
+   "en": "age; era",
    "mean": {
     "part": "纟",
     "py": "jiǎosīpáng",
@@ -21103,7 +21108,7 @@
   },
   "纸": {
    "py": "zhǐ",
-   "en": "paper; classifier for documents, letters etc",
+   "en": "paper",
    "mean": {
     "part": "纟",
     "py": "jiǎosīpáng",
@@ -21158,7 +21163,7 @@
   },
   "练": {
    "py": "Liàn",
-   "en": "to practice; to train",
+   "en": "to practice; to train; to drill",
    "mean": {
     "part": "纟",
     "py": "jiǎosīpáng",
@@ -21170,7 +21175,7 @@
     "fit": "rhyme"
    },
    "origin": "Traditional form: 練.",
-   "hook": "Choose (柬) silk (纟) again and again to practice (练) until it is perfect.",
+   "hook": "Someone repeatedly binds silk (纟) into a chosen bundle (柬), practicing (练) until skilled.",
    "anchors": [
     {
      "hz": "练习",
@@ -21213,7 +21218,7 @@
   },
   "终": {
    "py": "zhōng",
-   "en": "finally, in the end",
+   "en": "end; finish",
    "mean": {
     "part": "纟",
     "py": "jiǎosīpáng",
@@ -21268,7 +21273,7 @@
   },
   "绍": {
    "py": "shào",
-   "en": "to continue; to carry on",
+   "en": "to continue",
    "mean": {
     "part": "纟",
     "py": "jiǎosīpáng",
@@ -21373,7 +21378,7 @@
   },
   "结": {
    "py": "jié",
-   "en": "knot; to tie",
+   "en": "knot; to tie; to bind",
    "mean": {
     "part": "纟",
     "py": "jiǎosīpáng",
@@ -21473,7 +21478,7 @@
   },
   "绩": {
    "py": "jì",
-   "en": "accomplishment",
+   "en": "accomplishment; merit",
    "mean": {
     "part": "纟",
     "py": "jiǎosīpáng",
@@ -21596,7 +21601,7 @@
   },
   "羊": {
    "py": "yáng",
-   "en": "sheep; goat",
+   "en": "sheep",
    "hook": "horns, ears and muzzle head-on — the sheep itself",
    "anchors": [
     {
@@ -21618,7 +21623,7 @@
   },
   "美": {
    "py": "měi",
-   "en": "beautiful; USA",
+   "en": "beautiful; good",
    "hook": "羊 (yáng, sheep) + 大 (dà, big) — a big sheep was beauty to a herder: beautiful",
    "anchors": [
     {
@@ -21716,7 +21721,7 @@
   },
   "考": {
    "py": "kǎo",
-   "en": "to take an exam; to test",
+   "en": "to test; to take an exam",
    "mean": {
     "part": "耂",
     "py": "lǎozìtóu",
@@ -21748,7 +21753,7 @@
   },
   "者": {
    "py": "zhě",
-   "en": "one who (is) ...; (after a noun) person involved in ...",
+   "en": "one who (is) ...; -er",
    "hook": "an old sign with a muddled history — pure grammar glue now: the one who",
    "anchors": [
     {
@@ -21770,8 +21775,8 @@
   },
   "而": {
    "py": "ér",
-   "en": "and",
-   "hook": "a beard drawn hanging from a jaw — loaned out as grammar glue long ago",
+   "en": "and; but (not)",
+   "hook": "a beard drawn hanging from a jaw — loaned out as grammar glue long ago: and",
    "anchors": [
     {
      "hz": "而且",
@@ -21793,7 +21798,7 @@
   "耳": {
    "py": "ěr",
    "en": "ear",
-   "hook": "Two (二) curves make what looks like an ear: an ear (耳).",
+   "hook": "A side-view ear (耳) has two inner folds (二).",
    "anchors": [
     {
      "hz": "耳朵",
@@ -21814,7 +21819,7 @@
   },
   "聊": {
    "py": "liáo",
-   "en": "to chat; temporarily",
+   "en": "to chat",
    "mean": {
     "part": "耳",
     "py": "ěr",
@@ -21858,7 +21863,7 @@
   },
   "聪": {
    "py": "cōng",
-   "en": "clever",
+   "en": "clever; intelligent",
    "mean": {
     "part": "耳",
     "py": "ěr",
@@ -21903,7 +21908,7 @@
   },
   "肉": {
    "py": "ròu",
-   "en": "meat",
+   "en": "meat; flesh",
    "hook": "Meat (肉) hangs between ribs, with a person (人) inside.",
    "anchors": [
     {
@@ -21937,7 +21942,7 @@
     "fit": "exact"
    },
    "origin": "Traditional form: 膚.",
-   "hook": "Flesh (月) forms the outer skin (肤) of a person (夫).",
+   "hook": "Flesh (月) wraps a man (夫) in a tight outer suit: skin (肤).",
    "anchors": [
     {
      "hz": "皮肤",
@@ -21950,9 +21955,9 @@
      "en": "skin color"
     },
     {
-     "hz": "肤浅",
-     "py": "fūqiǎn",
-     "en": "superficial"
+     "hz": "肌肤",
+     "py": "jīfū",
+     "en": "skin"
     }
    ],
    "family": [
@@ -21980,23 +21985,23 @@
   },
   "育": {
    "py": "yù",
-   "en": "to have children; to raise or bring up",
-   "hook": "A pregnant woman (月) carries her baby: raising (育) it takes care.",
+   "en": "to raise or bring up; to educate",
+   "hook": "Under the moon (月), a baby learns while being raised: educate (育).",
    "anchors": [
-    {
-     "hz": "体育",
-     "py": "tǐyù",
-     "en": "physical education"
-    },
     {
      "hz": "教育",
      "py": "jiàoyù",
      "en": "education"
     },
     {
-     "hz": "养育",
-     "py": "yǎngyù",
-     "en": "raise children"
+     "hz": "体育",
+     "py": "tǐyù",
+     "en": "sports"
+    },
+    {
+     "hz": "体育场",
+     "py": "tǐyùchǎng",
+     "en": "stadium"
     }
    ]
   },
@@ -22047,7 +22052,7 @@
   },
   "背": {
    "py": "bēi",
-   "en": "to carry on one's back; (fig.) to bear",
+   "en": "to carry on one's back; to shoulder",
    "mean": {
     "part": "月",
     "py": "yuè",
@@ -22058,7 +22063,7 @@
     "py": "běi",
     "fit": "tone"
    },
-   "hook": "North (北) rests on your flesh (月): carry on your back (背).",
+   "hook": "A person shoulders a load on their fleshly back (月), carrying it north (北) as carry (背).",
    "anchors": [
     {
      "hz": "背包",
@@ -22066,14 +22071,14 @@
      "en": "backpack"
     },
     {
-     "hz": "背带",
-     "py": "bēidài",
-     "en": "shoulder strap"
+     "hz": "背书",
+     "py": "bèishū",
+     "en": "memorize"
     },
     {
-     "hz": "背负",
-     "py": "bēifù",
-     "en": "carry on back"
+     "hz": "背着",
+     "py": "bēizhe",
+     "en": "carrying"
     }
    ],
    "family": [
@@ -22204,7 +22209,7 @@
   },
   "胡": {
    "py": "hú",
-   "en": "beard",
+   "en": "beard; mustache",
    "mean": {
     "part": "月",
     "py": "yuè",
@@ -22442,7 +22447,7 @@
     "py": "yuè",
     "en": "flesh"
    },
-   "hook": "A humble, low (卑) piece of flesh (月) is the spleen (脾).",
+   "hook": "Low (卑), tucked-away flesh (月) hides a bean-shaped blood filter: spleen (脾).",
    "anchors": [
     {
      "hz": "脾气",
@@ -22450,14 +22455,14 @@
      "en": "temper"
     },
     {
-     "hz": "脾胃",
-     "py": "píwèi",
-     "en": "spleen and stomach"
-    },
-    {
      "hz": "脾脏",
      "py": "pízàng",
      "en": "spleen"
+    },
+    {
+     "hz": "脾胃",
+     "py": "píwèi",
+     "en": "spleen and stomach"
     }
    ],
    "family": [
@@ -22485,9 +22490,9 @@
   },
   "腊": {
    "py": "là",
-   "en": "the 12th lunar month; dried meat",
+   "en": "cured in winter, esp. in the 12th lunar month; the 12th lunar month",
    "origin": "Traditional form: 臘.",
-   "hook": "The month (月) remembering the past (昔) is the twelfth lunar month (腊).",
+   "hook": "In the twelfth month (月), meat saved from the past (昔) becomes cured meat (腊).",
    "anchors": [
     {
      "hz": "腊肉",
@@ -22495,20 +22500,20 @@
      "en": "cured meat"
     },
     {
-     "hz": "腊月",
-     "py": "làyuè",
-     "en": "twelfth lunar month"
-    },
-    {
      "hz": "腊肠",
      "py": "làcháng",
      "en": "Chinese sausage"
+    },
+    {
+     "hz": "腊月",
+     "py": "làyuè",
+     "en": "twelfth lunar month"
     }
    ]
   },
   "腔": {
    "py": "qiāng",
-   "en": "speech; talk",
+   "en": "speech",
    "mean": {
     "part": "月",
     "py": "yuè",
@@ -22611,8 +22616,8 @@
   },
   "自": {
    "py": "zì",
-   "en": "self; oneself",
-   "hook": "自 looks like a nose—point at your nose to say yourself (自).",
+   "en": "self; from",
+   "hook": "自 looks like a nose; point to it, and your eye (目) identifies yourself (自).",
    "anchors": [
     {
      "hz": "自己",
@@ -22688,7 +22693,7 @@
   },
   "舒": {
    "py": "shū",
-   "en": "to relax",
+   "en": "to relax; to stretch",
    "mean": {
     "part": "舍",
     "py": "shě",
@@ -22808,8 +22813,8 @@
   },
   "色": {
    "py": "sè",
-   "en": "color",
-   "hook": "A person greatly desires (巴) one vivid color (色).",
+   "en": "color; look; appearance",
+   "hook": "An anxious desire (巴) grabs red, blue, and white paint to change someone’s appearance and color (色).",
    "anchors": [
     {
      "hz": "颜色",
@@ -22819,18 +22824,18 @@
     {
      "hz": "红色",
      "py": "hóngsè",
-     "en": "red"
+     "en": "red color"
     },
     {
      "hz": "白色",
      "py": "báisè",
-     "en": "white"
+     "en": "white color"
     }
    ]
   },
   "节": {
    "py": "jié",
-   "en": "joint; section",
+   "en": "section; seasonal festival; joint",
    "mean": {
     "part": "艹",
     "py": "cǎozìtóu",
@@ -22918,7 +22923,7 @@
     {
      "hz": "节",
      "py": "jié",
-     "en": "joint"
+     "en": "section"
     },
     {
      "hz": "茶",
@@ -22967,7 +22972,7 @@
     {
      "hz": "节",
      "py": "jié",
-     "en": "joint"
+     "en": "section"
     },
     {
      "hz": "茶",
@@ -22983,7 +22988,7 @@
   },
   "英": {
    "py": "yīng",
-   "en": "English",
+   "en": "outstanding; excellent",
    "mean": {
     "part": "艹",
     "py": "cǎozìtóu",
@@ -23016,7 +23021,7 @@
     {
      "hz": "节",
      "py": "jié",
-     "en": "joint"
+     "en": "section"
     },
     {
      "hz": "茶",
@@ -23032,7 +23037,7 @@
   },
   "苹": {
    "py": "píng",
-   "en": "apple",
+   "en": "duckweed",
    "mean": {
     "part": "艹",
     "py": "cǎozìtóu",
@@ -23071,7 +23076,7 @@
     {
      "hz": "节",
      "py": "jié",
-     "en": "joint"
+     "en": "section"
     },
     {
      "hz": "茶",
@@ -23087,7 +23092,7 @@
   },
   "茶": {
    "py": "chá",
-   "en": "tea",
+   "en": "tea; tea plant",
    "mean": {
     "part": "艹",
     "py": "cǎozìtóu",
@@ -23120,7 +23125,7 @@
     {
      "hz": "节",
      "py": "jié",
-     "en": "joint"
+     "en": "section"
     },
     {
      "hz": "花",
@@ -23174,7 +23179,7 @@
     {
      "hz": "节",
      "py": "jié",
-     "en": "joint"
+     "en": "section"
     },
     {
      "hz": "茶",
@@ -23229,7 +23234,7 @@
     {
      "hz": "节",
      "py": "jié",
-     "en": "joint"
+     "en": "section"
     },
     {
      "hz": "茶",
@@ -23278,7 +23283,7 @@
     {
      "hz": "节",
      "py": "jié",
-     "en": "joint"
+     "en": "section"
     },
     {
      "hz": "茶",
@@ -23310,7 +23315,7 @@
     "py": "táo",
     "fit": "exact"
    },
-   "hook": "艹 (plants) + 匋 (táo), which gives the sound",
+   "hook": "艹 (plants) + 匋 (táo), which gives the sound — only ever in 葡萄 (pútao), grapes; learn the word",
    "anchors": [
     {
      "hz": "葡萄",
@@ -23337,7 +23342,7 @@
     {
      "hz": "节",
      "py": "jié",
-     "en": "joint"
+     "en": "section"
     },
     {
      "hz": "茶",
@@ -23353,7 +23358,7 @@
   },
   "落": {
    "py": "luò",
-   "en": "to fall or drop; (of the sun) to set",
+   "en": "to fall or drop; (of the sun) to set; to lag or fall behind",
    "mean": {
     "part": "艹",
     "py": "cǎozìtóu",
@@ -23364,7 +23369,7 @@
     "py": "luò",
     "fit": "exact"
    },
-   "hook": "Grass (艹) drops beside the river city (洛) as it falls (落).",
+   "hook": "Grass (艹) tumbles into the Luo River (洛), showing how things fall (落).",
    "anchors": [
     {
      "hz": "落后",
@@ -23391,7 +23396,7 @@
     {
      "hz": "节",
      "py": "jié",
-     "en": "joint"
+     "en": "section"
     },
     {
      "hz": "茶",
@@ -23418,7 +23423,7 @@
     "py": "pú",
     "fit": "exact"
    },
-   "hook": "艹 (plants) + 匍 (pú, to crawl — it gives the sound): the vine that crawls",
+   "hook": "艹 (plants) + 匍 (pú, to crawl — it gives the sound): the vine that crawls — only in 葡萄 (pútao), grapes",
    "anchors": [
     {
      "hz": "葡萄",
@@ -23445,7 +23450,7 @@
     {
      "hz": "节",
      "py": "jié",
-     "en": "joint"
+     "en": "section"
     },
     {
      "hz": "茶",
@@ -23495,7 +23500,7 @@
     {
      "hz": "节",
      "py": "jié",
-     "en": "joint"
+     "en": "section"
     },
     {
      "hz": "茶",
@@ -23511,7 +23516,7 @@
   },
   "蕉": {
    "py": "jiāo",
-   "en": "banana; plantain",
+   "en": "banana",
    "mean": {
     "part": "艹",
     "py": "cǎozìtóu",
@@ -23544,7 +23549,7 @@
     {
      "hz": "节",
      "py": "jié",
-     "en": "joint"
+     "en": "section"
     },
     {
      "hz": "茶",
@@ -23560,7 +23565,7 @@
   },
   "虎": {
    "py": "hǔ",
-   "en": "tiger; brave, fierce",
+   "en": "tiger",
    "sound": {
     "part": "虍",
     "py": "hū",
@@ -23587,14 +23592,14 @@
   },
   "虫": {
    "py": "chóng",
-   "en": "insects, worms",
+   "en": "lower form of animal life, including insects, insect larvae",
    "sound": {
     "part": "中",
     "py": "zhōng",
     "fit": "rhyme"
    },
    "origin": "Traditional form: 蟲.",
-   "hook": "A tiny wriggling bug (虫) fills the shape with its little body and legs.",
+   "hook": "A tiny insect (虫) sits inside the central opening (口), exactly in the middle (中).",
    "anchors": [
     {
      "hz": "虫子",
@@ -23672,7 +23677,7 @@
   },
   "蜡": {
    "py": "là",
-   "en": "wax",
+   "en": "wax; candle",
    "mean": {
     "part": "虫",
     "py": "chóng",
@@ -23708,7 +23713,7 @@
   "行": {
    "py": "xíng",
    "en": "to travel",
-   "hook": "a crossroads drawn whole — walking it (xíng",
+   "hook": "a crossroads drawn whole — walking it (xíng, 旅行 (lǚxíng)) and the rows of shops that lined it (háng, 银行 (yínháng))",
    "anchors": [
     {
      "hz": "旅行",
@@ -23778,7 +23783,7 @@
   },
   "补": {
    "py": "bǔ",
-   "en": "to repair; to patch",
+   "en": "to repair; to patch; to mend",
    "mean": {
     "part": "衤",
     "py": "yīzìpáng",
@@ -23789,7 +23794,7 @@
     "py": "bǔ",
     "fit": "exact"
    },
-   "hook": "衤 (the clothes radical) + 卜 (bǔ, which gives the sound): cloth patched over the hole — to mend",
+   "hook": "衤 (the clothes radical) + 卜 (bǔ, which gives the sound): cloth patched over the hole — to mend; to fill in",
    "origin": "Traditional form: 補.",
    "anchors": [
     {
@@ -23822,19 +23827,19 @@
     {
      "hz": "衬",
      "py": "chèn",
-     "en": "(of garments) against the skin"
+     "en": "to line"
     },
     {
      "hz": "衫",
      "py": "shān",
-     "en": "shirt"
+     "en": "garment"
     }
    ]
   },
   "表": {
    "py": "biǎo",
-   "en": "to show; watch (timepiece)",
-   "hook": "衣 (yī, clothes) worn fur side out — the outside: surface, to show",
+   "en": "a table (listing information); a form; watch (timepiece)",
+   "hook": "衣 (yī, clothes) worn fur side out — the outside: surface, to show; 手表 (shǒubiǎo) sits on the outside of the wrist",
    "origin": "Traditional form: 錶.",
    "anchors": [
     {
@@ -23856,7 +23861,7 @@
   },
   "衫": {
    "py": "shān",
-   "en": "shirt; garment",
+   "en": "garment",
    "mean": {
     "part": "衤",
     "py": "yīzìpáng",
@@ -23899,18 +23904,18 @@
     {
      "hz": "衬",
      "py": "chèn",
-     "en": "(of garments) against the skin"
+     "en": "to line"
     },
     {
      "hz": "被",
      "py": "bèi",
-     "en": "by (structural word)"
+     "en": "quilt"
     }
    ]
   },
   "衬": {
    "py": "chèn",
-   "en": "(of garments) against the skin; to line",
+   "en": "to line; lining",
    "mean": {
     "part": "衤",
     "py": "yīzìpáng",
@@ -23954,18 +23959,18 @@
     {
      "hz": "衫",
      "py": "shān",
-     "en": "shirt"
+     "en": "garment"
     },
     {
      "hz": "被",
      "py": "bèi",
-     "en": "by (structural word)"
+     "en": "quilt"
     }
    ]
   },
   "袖": {
    "py": "xiù",
-   "en": "sleeve; to tuck inside one's sleeve",
+   "en": "sleeve",
    "mean": {
     "part": "衤",
     "py": "yīzìpáng",
@@ -23976,7 +23981,7 @@
     "py": "yóu",
     "fit": "rhyme"
    },
-   "hook": "Clothes (衤) hide what comes from inside (由) in a sleeve (袖).",
+   "hook": "Clothes (衤) hang as a long arm-covering tube: sleeve (袖).",
    "anchors": [
     {
      "hz": "袖子",
@@ -24008,18 +24013,18 @@
     {
      "hz": "衬",
      "py": "chèn",
-     "en": "(of garments) against the skin"
+     "en": "to line"
     },
     {
      "hz": "衫",
      "py": "shān",
-     "en": "shirt"
+     "en": "garment"
     }
    ]
   },
   "被": {
    "py": "bèi",
-   "en": "by (structural word)",
+   "en": "quilt; used to indicate passive voice",
    "mean": {
     "part": "衤",
     "py": "yīzìpáng",
@@ -24057,12 +24062,12 @@
     {
      "hz": "衬",
      "py": "chèn",
-     "en": "(of garments) against the skin"
+     "en": "to line"
     },
     {
      "hz": "衫",
      "py": "shān",
-     "en": "shirt"
+     "en": "garment"
     }
    ]
   },
@@ -24106,17 +24111,17 @@
     {
      "hz": "衬",
      "py": "chèn",
-     "en": "(of garments) against the skin"
+     "en": "to line"
     },
     {
      "hz": "衫",
      "py": "shān",
-     "en": "shirt"
+     "en": "garment"
     },
     {
      "hz": "被",
      "py": "bèi",
-     "en": "by (structural word)"
+     "en": "quilt"
     }
    ]
   },
@@ -24161,24 +24166,24 @@
     {
      "hz": "衬",
      "py": "chèn",
-     "en": "(of garments) against the skin"
+     "en": "to line"
     },
     {
      "hz": "衫",
      "py": "shān",
-     "en": "shirt"
+     "en": "garment"
     },
     {
      "hz": "被",
      "py": "bèi",
-     "en": "by (structural word)"
+     "en": "quilt"
     }
    ]
   },
   "西": {
    "py": "xī",
    "en": "west",
-   "hook": "A bird settles in an enclosure (囗) at sunset, marking the west (西).",
+   "hook": "A bird settles inside an enclosure (囗) beneath the setting sun: west (西).",
    "anchors": [
     {
      "hz": "东西",
@@ -24199,7 +24204,7 @@
   },
   "要": {
    "py": "yào",
-   "en": "to want; to need",
+   "en": "to want",
    "hook": "覀 (a cover) + 女 (nǚ, woman) — originally a drawing of the waist (腰 (yāo) still keeps the sound): to want",
    "anchors": [
     {
@@ -24244,14 +24249,14 @@
   },
   "观": {
    "py": "guān",
-   "en": "to look at; to watch",
+   "en": "to look at; to watch; to observe",
    "mean": {
     "part": "见",
     "py": "jiàn",
     "en": "see"
    },
    "origin": "见 (jiàn, to see) with 又 (yòu) standing in for 雚 (guàn), the old sound side — to view, a sight. Traditional form: 觀.",
-   "hook": "See (见) it again (又) to observe (观).",
+   "hook": "A child leans toward a window, seeing (见) and seeing again (又) to observe (观).",
    "anchors": [
     {
      "hz": "观看",
@@ -24369,8 +24374,8 @@
   },
   "角": {
    "py": "jiǎo",
-   "en": "jiao",
-   "hook": "A rhinoceros horn (角) juts out sharply.",
+   "en": "corner; unit of money equal to 0.1 yuan, or 10 cents (a dime)",
+   "hook": "A horn (角) juts from the corner where two sides (二) meet, ready for use (用).",
    "anchors": [
     {
      "hz": "角落",
@@ -24523,7 +24528,7 @@
   },
   "议": {
    "py": "yì",
-   "en": "to discuss; to suggest",
+   "en": "to discuss",
    "mean": {
     "part": "讠",
     "py": "yánzìpáng",
@@ -24578,7 +24583,7 @@
   },
   "记": {
    "py": "jì",
-   "en": "to remember",
+   "en": "to remember; to record",
    "mean": {
     "part": "讠",
     "py": "yánzìpáng",
@@ -24943,7 +24948,7 @@
   },
   "该": {
    "py": "gāi",
-   "en": "should",
+   "en": "should; ought to",
    "mean": {
     "part": "讠",
     "py": "yánzìpáng",
@@ -24998,7 +25003,7 @@
   },
   "语": {
    "py": "yǔ",
-   "en": "language; speech",
+   "en": "language",
    "mean": {
     "part": "讠",
     "py": "yánzìpáng",
@@ -25203,7 +25208,7 @@
   },
   "课": {
    "py": "kè",
-   "en": "class; lesson",
+   "en": "class; lesson; subject",
    "mean": {
     "part": "讠",
     "py": "yánzìpáng",
@@ -25408,7 +25413,7 @@
   },
   "贡": {
    "py": "gòng",
-   "en": "tribute; to offer tribute",
+   "en": "tribute",
    "mean": {
     "part": "贝",
     "py": "bèi",
@@ -25513,7 +25518,7 @@
   },
   "败": {
    "py": "bài",
-   "en": "to lose; to fail",
+   "en": "to lose (to an opponent); to fail",
    "mean": {
     "part": "攵",
     "py": "fǎnwénpáng",
@@ -25663,7 +25668,7 @@
   },
   "贷": {
    "py": "dài",
-   "en": "to lend on interest",
+   "en": "to lend on interest; a loan",
    "mean": {
     "part": "贝",
     "py": "bèi",
@@ -25818,7 +25823,7 @@
   },
   "赤": {
    "py": "chì",
-   "en": "red; scarlet",
+   "en": "red; bare; naked",
    "hook": "Earth (土) glowing with fire (火) turns red (赤).",
    "anchors": [
     {
@@ -26009,7 +26014,7 @@
   },
   "趣": {
    "py": "qù",
-   "en": "interesting; what attracts one's attention",
+   "en": "interesting; to interest",
    "mean": {
     "part": "走",
     "py": "zǒu",
@@ -26188,7 +26193,7 @@
   },
   "距": {
    "py": "jù",
-   "en": "to be at a distance of ... from",
+   "en": "distance; to be at a distance of ... from",
    "mean": {
     "part": "足",
     "py": "zú",
@@ -26253,7 +26258,7 @@
     "py": "gěn",
     "fit": "tone"
    },
-   "hook": "足 (the foot) + 艮 (gěn, which gives the sound: gěn→gēn): the heel — and to follow at someone's heel",
+   "hook": "足 (the foot) + 艮 (gěn, which gives the sound: gěn→gēn): the heel — and to follow at someone's heel: with",
    "anchors": [
     {
      "hz": "跟着",
@@ -26547,7 +26552,7 @@
   },
   "轻": {
    "py": "qīng",
-   "en": "light",
+   "en": "light; easy",
    "mean": {
     "part": "车",
     "py": "chē",
@@ -26581,7 +26586,7 @@
     {
      "hz": "较",
      "py": "jiào",
-     "en": "to compare"
+     "en": "(before an adjective) relatively"
     },
     {
      "hz": "辈",
@@ -26592,7 +26597,7 @@
   },
   "较": {
    "py": "jiào",
-   "en": "to compare",
+   "en": "(before an adjective) relatively; to compare",
    "mean": {
     "part": "车",
     "py": "chē",
@@ -26681,7 +26686,7 @@
     {
      "hz": "较",
      "py": "jiào",
-     "en": "to compare"
+     "en": "(before an adjective) relatively"
     },
     {
      "hz": "辈",
@@ -26692,7 +26697,7 @@
   },
   "辈": {
    "py": "bèi",
-   "en": "generation; group of people",
+   "en": "generation",
    "mean": {
     "part": "车",
     "py": "chē",
@@ -26736,13 +26741,13 @@
     {
      "hz": "较",
      "py": "jiào",
-     "en": "to compare"
+     "en": "(before an adjective) relatively"
     }
    ]
   },
   "边": {
    "py": "bian",
-   "en": "side; edge",
+   "en": "side (biān); edge (biān)",
    "mean": {
     "part": "辶",
     "py": "zǒuzhīdǐ",
@@ -26776,7 +26781,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -26831,7 +26836,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -26841,13 +26846,13 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
   "过": {
    "py": "guò",
-   "en": "indicates past tense",
+   "en": "to cross; to pass (time); experienced action marker (guo)",
    "mean": {
     "part": "辶",
     "py": "zǒuzhīdǐ",
@@ -26886,7 +26891,7 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     },
     {
      "hz": "近",
@@ -26897,7 +26902,7 @@
   },
   "迎": {
    "py": "yíng",
-   "en": "to welcome",
+   "en": "to welcome; to meet",
    "mean": {
     "part": "辶",
     "py": "zǒuzhīdǐ",
@@ -26930,7 +26935,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -26940,7 +26945,7 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
@@ -26985,7 +26990,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -26995,7 +27000,7 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
@@ -27039,7 +27044,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -27049,7 +27054,7 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
@@ -27089,12 +27094,12 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     },
     {
      "hz": "近",
@@ -27134,7 +27139,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -27144,7 +27149,7 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     },
     {
      "hz": "近",
@@ -27155,7 +27160,7 @@
   },
   "进": {
    "py": "jìn",
-   "en": "to go in",
+   "en": "to enter; to go in",
    "mean": {
     "part": "辶",
     "py": "zǒuzhīdǐ",
@@ -27189,7 +27194,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -27199,7 +27204,7 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
@@ -27244,7 +27249,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -27254,13 +27259,13 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
   "迟": {
    "py": "chí",
-   "en": "late",
+   "en": "late; delayed; slow",
    "mean": {
     "part": "辶",
     "py": "zǒuzhīdǐ",
@@ -27299,7 +27304,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -27309,7 +27314,7 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
@@ -27348,7 +27353,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -27358,13 +27363,13 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
   "选": {
    "py": "xuǎn",
-   "en": "to choose",
+   "en": "to choose; to pick",
    "mean": {
     "part": "辶",
     "py": "zǒuzhīdǐ",
@@ -27403,7 +27408,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -27413,13 +27418,13 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
   "递": {
    "py": "dì",
-   "en": "to deliver; to hand over",
+   "en": "to deliver; to hand over; to pass on",
    "mean": {
     "part": "辶",
     "py": "zǒuzhīdǐ",
@@ -27458,7 +27463,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -27468,7 +27473,7 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
@@ -27480,7 +27485,7 @@
     "py": "zǒuzhīdǐ",
     "en": "walk"
    },
-   "hook": "Walk (辶) along the extra stretch (余) to find the way (途).",
+   "hook": "A person (人) walks (辶) along a marked route to a gathering (亼), the way (途).",
    "anchors": [
     {
      "hz": "途中",
@@ -27488,14 +27493,14 @@
      "en": "on the way"
     },
     {
-     "hz": "旅途",
-     "py": "lǚtú",
-     "en": "journey"
+     "hz": "中途",
+     "py": "zhōngtú",
+     "en": "midway"
     },
     {
-     "hz": "前途",
-     "py": "qiántú",
-     "en": "future prospects"
+     "hz": "长途",
+     "py": "chángtú",
+     "en": "long distance"
     }
    ],
    "family": [
@@ -27507,7 +27512,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -27517,7 +27522,7 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
@@ -27561,7 +27566,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -27571,7 +27576,7 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
@@ -27615,7 +27620,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -27625,13 +27630,13 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
   "道": {
    "py": "dào",
-   "en": "road; way",
+   "en": "way; road",
    "mean": {
     "part": "辶",
     "py": "zǒuzhīdǐ",
@@ -27664,7 +27669,7 @@
     {
      "hz": "过",
      "py": "guò",
-     "en": "indicates past tense"
+     "en": "to cross"
     },
     {
      "hz": "还",
@@ -27674,7 +27679,7 @@
     {
      "hz": "边",
      "py": "bian",
-     "en": "side"
+     "en": "side (biān)"
     }
    ]
   },
@@ -27702,7 +27707,7 @@
   },
   "邮": {
    "py": "yóu",
-   "en": "mail; post (office)",
+   "en": "post (office); mail",
    "mean": {
     "part": "阝",
     "py": "ěrduopáng",
@@ -27736,7 +27741,7 @@
     {
      "hz": "都",
      "py": "dōu",
-     "en": "all are"
+     "en": "all"
     },
     {
      "hz": "院",
@@ -27746,18 +27751,18 @@
     {
      "hz": "阿",
      "py": "ā",
-     "en": "prefix for people's names"
+     "en": "prefix used before monosyllabic names"
     },
     {
      "hz": "附",
      "py": "fù",
-     "en": "to be close to"
+     "en": "to attach"
     }
    ]
   },
   "邻": {
    "py": "lín",
-   "en": "neighbor",
+   "en": "neighbor; adjacent",
    "mean": {
     "part": "阝",
     "py": "ěrduopáng",
@@ -27786,7 +27791,7 @@
     {
      "hz": "都",
      "py": "dōu",
-     "en": "all are"
+     "en": "all"
     },
     {
      "hz": "院",
@@ -27796,18 +27801,18 @@
     {
      "hz": "阿",
      "py": "ā",
-     "en": "prefix for people's names"
+     "en": "prefix used before monosyllabic names"
     },
     {
      "hz": "附",
      "py": "fù",
-     "en": "to be close to"
+     "en": "to attach"
     }
    ]
   },
   "部": {
    "py": "bù",
-   "en": "part",
+   "en": "department; part; classifier for works of literature, films, machines etc",
    "mean": {
     "part": "阝",
     "py": "ěrduopáng",
@@ -27835,7 +27840,7 @@
     {
      "hz": "都",
      "py": "dōu",
-     "en": "all are"
+     "en": "all"
     },
     {
      "hz": "院",
@@ -27845,18 +27850,18 @@
     {
      "hz": "阿",
      "py": "ā",
-     "en": "prefix for people's names"
+     "en": "prefix used before monosyllabic names"
     },
     {
      "hz": "附",
      "py": "fù",
-     "en": "to be close to"
+     "en": "to attach"
     }
    ]
   },
   "都": {
    "py": "dōu",
-   "en": "all are",
+   "en": "all",
    "mean": {
     "part": "阝",
     "py": "ěrduopáng",
@@ -27889,12 +27894,12 @@
     {
      "hz": "阿",
      "py": "ā",
-     "en": "prefix for people's names"
+     "en": "prefix used before monosyllabic names"
     },
     {
      "hz": "附",
      "py": "fù",
-     "en": "to be close to"
+     "en": "to attach"
     },
     {
      "hz": "阴",
@@ -27905,7 +27910,7 @@
   },
   "酒": {
    "py": "jiǔ",
-   "en": "alcoholic beverage; wine",
+   "en": "wine; liquor; alcoholic beverage",
    "mean": {
     "part": "氵",
     "py": "sāndiǎnshuǐ",
@@ -27943,7 +27948,7 @@
     {
      "hz": "游",
      "py": "yóu",
-     "en": "to tour"
+     "en": "to swim"
     },
     {
      "hz": "洗",
@@ -27959,7 +27964,7 @@
   },
   "酸": {
    "py": "suān",
-   "en": "sour",
+   "en": "sour; tart",
    "mean": {
     "part": "酉",
     "py": "yǒu",
@@ -28031,7 +28036,7 @@
   },
   "野": {
    "py": "yě",
-   "en": "feral",
+   "en": "field; feral",
    "mean": {
     "part": "里",
     "py": "lǐ",
@@ -28065,7 +28070,7 @@
   },
   "量": {
    "py": "liàng",
-   "en": "quantity; amount",
+   "en": "quantity; amount; capacity",
    "mean": {
     "part": "里",
     "py": "lǐ",
@@ -28093,14 +28098,14 @@
     {
      "hz": "野",
      "py": "yě",
-     "en": "feral"
+     "en": "field"
     }
    ]
   },
   "金": {
    "py": "jīn",
    "en": "gold; money",
-   "hook": "A cast-iron bell gleams like gold (金).",
+   "hook": "A person (人) holds jade (王) from the earth (土), revealing valuable gold (金).",
    "anchors": [
     {
      "hz": "黄金",
@@ -28121,7 +28126,7 @@
   },
   "针": {
    "py": "zhēn",
-   "en": "pin",
+   "en": "needle; pin",
    "mean": {
     "part": "钅",
     "py": "jīnzìpáng",
@@ -28281,7 +28286,7 @@
   },
   "钥": {
    "py": "yào",
-   "en": "key; also pr. [yao4]",
+   "en": "key (yuè)",
    "mean": {
     "part": "钅",
     "py": "jīnzìpáng",
@@ -28481,7 +28486,7 @@
   },
   "银": {
    "py": "yín",
-   "en": "silver; silver-colored",
+   "en": "silver; relating to money or currency",
    "mean": {
     "part": "钅",
     "py": "jīnzìpáng",
@@ -28581,7 +28586,7 @@
   },
   "锻": {
    "py": "duàn",
-   "en": "to forge",
+   "en": "to forge; to discipline",
    "mean": {
     "part": "钅",
     "py": "jīnzìpáng",
@@ -28631,7 +28636,7 @@
   },
   "镜": {
    "py": "jìng",
-   "en": "mirror; glasses",
+   "en": "mirror; lens",
    "mean": {
     "part": "钅",
     "py": "jīnzìpáng",
@@ -28686,7 +28691,7 @@
   },
   "长": {
    "py": "cháng",
-   "en": "the Great Wall",
+   "en": "long",
    "origin": "Traditional form: 長.",
    "hook": "An old man with long hair and a cane stretches like the Great Wall (长).",
    "anchors": [
@@ -28860,7 +28865,7 @@
   },
   "闻": {
    "py": "wén",
-   "en": "to hear; news",
+   "en": "to hear; to smell",
    "mean": {
     "part": "耳",
     "py": "ěr",
@@ -28934,7 +28939,7 @@
     {
      "hz": "都",
      "py": "dōu",
-     "en": "all are"
+     "en": "all"
     },
     {
      "hz": "院",
@@ -28944,18 +28949,18 @@
     {
      "hz": "阿",
      "py": "ā",
-     "en": "prefix for people's names"
+     "en": "prefix used before monosyllabic names"
     },
     {
      "hz": "附",
      "py": "fù",
-     "en": "to be close to"
+     "en": "to attach"
     }
    ]
   },
   "阴": {
    "py": "yīn",
-   "en": "overcast (weather); cloudy",
+   "en": "overcast (weather); cloudy; shady",
    "mean": {
     "part": "阝",
     "py": "ěrduopáng",
@@ -28984,7 +28989,7 @@
     {
      "hz": "都",
      "py": "dōu",
-     "en": "all are"
+     "en": "all"
     },
     {
      "hz": "院",
@@ -28994,18 +28999,18 @@
     {
      "hz": "阿",
      "py": "ā",
-     "en": "prefix for people's names"
+     "en": "prefix used before monosyllabic names"
     },
     {
      "hz": "附",
      "py": "fù",
-     "en": "to be close to"
+     "en": "to attach"
     }
    ]
   },
   "阿": {
    "py": "ā",
-   "en": "prefix for people's names",
+   "en": "prefix used before monosyllabic names",
    "mean": {
     "part": "阝",
     "py": "ěrduopáng",
@@ -29033,7 +29038,7 @@
     {
      "hz": "都",
      "py": "dōu",
-     "en": "all are"
+     "en": "all"
     },
     {
      "hz": "院",
@@ -29043,7 +29048,7 @@
     {
      "hz": "附",
      "py": "fù",
-     "en": "to be close to"
+     "en": "to attach"
     },
     {
      "hz": "阴",
@@ -29054,7 +29059,7 @@
   },
   "附": {
    "py": "fù",
-   "en": "to be close to; to attach",
+   "en": "to attach; to be close to",
    "mean": {
     "part": "阝",
     "py": "ěrduopáng",
@@ -29087,7 +29092,7 @@
     {
      "hz": "都",
      "py": "dōu",
-     "en": "all are"
+     "en": "all"
     },
     {
      "hz": "院",
@@ -29097,7 +29102,7 @@
     {
      "hz": "阿",
      "py": "ā",
-     "en": "prefix for people's names"
+     "en": "prefix used before monosyllabic names"
     },
     {
      "hz": "阴",
@@ -29141,17 +29146,17 @@
     {
      "hz": "都",
      "py": "dōu",
-     "en": "all are"
+     "en": "all"
     },
     {
      "hz": "阿",
      "py": "ā",
-     "en": "prefix for people's names"
+     "en": "prefix used before monosyllabic names"
     },
     {
      "hz": "附",
      "py": "fù",
-     "en": "to be close to"
+     "en": "to attach"
     },
     {
      "hz": "阴",
@@ -29162,7 +29167,7 @@
   },
   "除": {
    "py": "chú",
-   "en": "except; to remove",
+   "en": "except; not including",
    "mean": {
     "part": "阝",
     "py": "ěrduopáng",
@@ -29190,7 +29195,7 @@
     {
      "hz": "都",
      "py": "dōu",
-     "en": "all are"
+     "en": "all"
     },
     {
      "hz": "院",
@@ -29200,12 +29205,12 @@
     {
      "hz": "阿",
      "py": "ā",
-     "en": "prefix for people's names"
+     "en": "prefix used before monosyllabic names"
     },
     {
      "hz": "附",
      "py": "fù",
-     "en": "to be close to"
+     "en": "to attach"
     }
    ]
   },
@@ -29413,7 +29418,7 @@
   },
   "需": {
    "py": "xū",
-   "en": "to need",
+   "en": "to need; to require",
    "mean": {
     "part": "雨",
     "py": "yǔ",
@@ -29462,7 +29467,7 @@
   },
   "震": {
    "py": "zhèn",
-   "en": "to shake; to quake",
+   "en": "to shake; to quake; shocked",
    "mean": {
     "part": "雨",
     "py": "yǔ",
@@ -29516,13 +29521,13 @@
   },
   "霸": {
    "py": "bà",
-   "en": "hegemon; tyrant",
+   "en": "tyrant; to rule by force",
    "mean": {
     "part": "雨",
     "py": "yǔ",
     "en": "rain"
    },
-   "hook": "Under rain (雨), leather (革) becomes a tyrant (霸).",
+   "hook": "In rain (雨), a leather (革)-armored tyrant (霸) forces everyone beneath his command.",
    "anchors": [
     {
      "hz": "霸气",
@@ -29565,7 +29570,7 @@
   },
   "青": {
    "py": "qīng",
-   "en": "green",
+   "en": "green; blue",
    "hook": "sprouting 生 (shēng) over 丹 (dān, a well of dye) — the green-blue that lends its sound to 请 (qǐng), 清 (qīng), 情 (qíng), 晴 (qíng) and 睛 (jīng)",
    "anchors": [
     {
@@ -29587,7 +29592,7 @@
   },
   "静": {
    "py": "jìng",
-   "en": "quiet; still",
+   "en": "quiet; still; calm",
    "mean": {
     "part": "青",
     "py": "qīng",
@@ -29615,7 +29620,7 @@
   },
   "非": {
    "py": "fēi",
-   "en": "not; wrong",
+   "en": "not; non-",
    "hook": "Two bird wings opposed mean not (非).",
    "anchors": [
     {
@@ -29637,9 +29642,9 @@
   },
   "面": {
    "py": "miàn",
-   "en": "face; noodles",
-   "origin": "a face drawn around 目 (mù, an eye): face, surface. Traditional form: 麵.",
-   "hook": "面 looks like a person's face: touch your face (面).",
+   "en": "face; surface; noodles",
+   "origin": "a face drawn around 目 (mù, an eye): face, surface — and the noodles of 面条 (miàntiáo). Traditional form: 麵.",
+   "hook": "A face (面) fills an enclosure (囗), becoming the whole surface in front of you.",
    "anchors": [
     {
      "hz": "面包",
@@ -29687,7 +29692,7 @@
   },
   "音": {
    "py": "yīn",
-   "en": "sound; noise",
+   "en": "sound; noise; tone",
    "hook": "言 (yán, words) with a mark on the tongue in the old graph — sound leaving the mouth",
    "anchors": [
     {
@@ -29709,13 +29714,13 @@
   },
   "顺": {
    "py": "shùn",
-   "en": "to follow",
+   "en": "to obey; to follow; along",
    "mean": {
     "part": "页",
     "py": "yè",
     "en": "page"
    },
-   "hook": "川 (chuān, a river) + 页 (yè, a head) — the head going the way the river runs",
+   "hook": "川 (chuān, a river) + 页 (yè, a head) — the head going the way the river runs: to go along with",
    "origin": "Traditional form: 順.",
    "anchors": [
     {
@@ -29738,7 +29743,7 @@
     {
      "hz": "题",
      "py": "tí",
-     "en": "title"
+     "en": "topic"
     },
     {
      "hz": "顾",
@@ -29748,7 +29753,7 @@
     {
      "hz": "颜",
      "py": "yán",
-     "en": "color"
+     "en": "face"
     },
     {
      "hz": "领",
@@ -29760,7 +29765,7 @@
   "须": {
    "py": "xū",
    "en": "must; to have to",
-   "hook": "彡 (hairs) + 页 (yè, a head) — whiskers on the face",
+   "hook": "彡 (hairs) + 页 (yè, a head) — whiskers on the face: 胡须 (húxū); borrowed for 必须 (bìxū), must",
    "origin": "Traditional form: 須 / 鬚.",
    "anchors": [
     {
@@ -29782,7 +29787,7 @@
   },
   "顾": {
    "py": "gù",
-   "en": "to look after",
+   "en": "to look after; to attend to",
    "mean": {
     "part": "页",
     "py": "yè",
@@ -29811,17 +29816,17 @@
     {
      "hz": "题",
      "py": "tí",
-     "en": "title"
+     "en": "topic"
     },
     {
      "hz": "颜",
      "py": "yán",
-     "en": "color"
+     "en": "face"
     },
     {
      "hz": "顺",
      "py": "shùn",
-     "en": "to follow"
+     "en": "to obey"
     },
     {
      "hz": "领",
@@ -29832,7 +29837,7 @@
   },
   "领": {
    "py": "lǐng",
-   "en": "to lead",
+   "en": "to lead; to receive",
    "mean": {
     "part": "页",
     "py": "yè",
@@ -29866,7 +29871,7 @@
     {
      "hz": "题",
      "py": "tí",
-     "en": "title"
+     "en": "topic"
     },
     {
      "hz": "顾",
@@ -29876,18 +29881,18 @@
     {
      "hz": "颜",
      "py": "yán",
-     "en": "color"
+     "en": "face"
     },
     {
      "hz": "顺",
      "py": "shùn",
-     "en": "to follow"
+     "en": "to obey"
     }
    ]
   },
   "题": {
    "py": "tí",
-   "en": "title",
+   "en": "topic; exam question",
    "mean": {
     "part": "页",
     "py": "yè",
@@ -29916,12 +29921,12 @@
     {
      "hz": "颜",
      "py": "yán",
-     "en": "color"
+     "en": "face"
     },
     {
      "hz": "顺",
      "py": "shùn",
-     "en": "to follow"
+     "en": "to obey"
     },
     {
      "hz": "领",
@@ -29932,7 +29937,7 @@
   },
   "颜": {
    "py": "yán",
-   "en": "color",
+   "en": "face; countenance",
    "mean": {
     "part": "页",
     "py": "yè",
@@ -29966,7 +29971,7 @@
     {
      "hz": "题",
      "py": "tí",
-     "en": "title"
+     "en": "topic"
     },
     {
      "hz": "顾",
@@ -29976,7 +29981,7 @@
     {
      "hz": "顺",
      "py": "shùn",
-     "en": "to follow"
+     "en": "to obey"
     },
     {
      "hz": "领",
@@ -29987,7 +29992,7 @@
   },
   "风": {
    "py": "fēng",
-   "en": "wind; news",
+   "en": "wind",
    "origin": "the sail-shape of the old 風 (fēng), the 虫 (chóng) inside blown away — wind.",
    "hook": "A small table (几) catches the wind (风) inside its frame.",
    "anchors": [
@@ -30028,7 +30033,7 @@
   },
   "食": {
    "py": "shí",
-   "en": "to eat; food",
+   "en": "food; to eat",
    "hook": "a lid over a full food vessel — a meal: food",
    "anchors": [
     {
@@ -30260,7 +30265,7 @@
   },
   "馆": {
    "py": "guǎn",
-   "en": "term for certain service establishments; building",
+   "en": "term for certain service establishments",
    "mean": {
     "part": "饣",
     "py": "shízìpáng",
@@ -30315,7 +30320,7 @@
   },
   "馊": {
    "py": "sōu",
-   "en": "rancid; soured (as food)",
+   "en": "soured (as food); rancid",
    "sound": {
     "part": "叟",
     "py": "sǒu",
@@ -30445,7 +30450,7 @@
   },
   "骗": {
    "py": "piàn",
-   "en": "to cheat",
+   "en": "to cheat; to deceive",
    "mean": {
     "part": "马",
     "py": "mǎ",
@@ -30530,7 +30535,7 @@
   },
   "鲜": {
    "py": "xiān",
-   "en": "fresh",
+   "en": "fresh; delicious",
    "mean": {
     "part": "鱼",
     "py": "yú",
@@ -30635,7 +30640,7 @@
     "en": "bird"
    },
    "origin": "又 (a hand, standing in for 奚 (xī), the old sound side) + 鸟 (niǎo, bird) — the yard bird: chicken. Traditional form: 雞 / 鷄.",
-   "hook": "Another (又) bird (鸟) is a chicken (鸡).",
+   "hook": "Another (又) bird (鸟) joins one already perched and transforms into a clucking chicken (鸡).",
    "anchors": [
     {
      "hz": "鸡蛋",
@@ -30743,7 +30748,7 @@
   },
   "黄": {
    "py": "huáng",
-   "en": "yellow; pornographic",
+   "en": "yellow",
    "hook": "a man wearing a jade pendant in the old graph — the color of the jade: yellow",
    "origin": "Traditional form: 黃.",
    "anchors": [
@@ -30820,7 +30825,7 @@
   },
   "龙": {
    "py": "lóng",
-   "en": "Chinese dragon; dragon",
+   "en": "Chinese dragon; dragon; dinosaur",
    "hook": "the coiled dragon of 龍 (lóng), shrunk to a scribble — dragon",
    "origin": "Traditional form: 龍.",
    "anchors": [
