@@ -161,12 +161,6 @@
 "sung": 0,
 "takes": 1
 },
-"02e769d773d8.mp3": {
-"heard": 0.867,
-"ok": true,
-"sung": 1,
-"takes": 2
-},
 "030457bda459.mp3": {
 "heard": 1.0,
 "ok": true,
@@ -611,12 +605,6 @@
 "sung": 0,
 "takes": 0
 },
-"10067ea9a2f1.mp3": {
-"heard": 1.0,
-"ok": true,
-"sung": 0,
-"takes": 1
-},
 "101a3ea5f35d.mp3": {
 "heard": 0.8,
 "ok": true,
@@ -814,6 +802,12 @@
 "ok": true,
 "sung": 0,
 "takes": 1
+},
+"1557bfa5c6b8.mp3": {
+"heard": 1.0,
+"ok": true,
+"sung": 0,
+"takes": 4
 },
 "157a329e2d77.mp3": {
 "heard": 1.0,
@@ -1368,12 +1362,6 @@
 "takes": 2
 },
 "2305f1b0d379.mp3": {
-"heard": 1.0,
-"ok": true,
-"sung": 0,
-"takes": 1
-},
-"23123c145d66.mp3": {
 "heard": 1.0,
 "ok": true,
 "sung": 0,
@@ -2303,12 +2291,6 @@
 "sung": 0,
 "takes": 1
 },
-"3987f50a44a8.mp3": {
-"heard": 0.9,
-"ok": true,
-"sung": 0,
-"takes": 2
-},
 "398a751e7d1a.mp3": {
 "heard": 1.0,
 "ok": true,
@@ -2548,12 +2530,6 @@
 "ok": true,
 "sung": 0,
 "takes": 4
-},
-"40dc000bbaf3.mp3": {
-"heard": 0.818,
-"ok": true,
-"sung": 0,
-"takes": 1
 },
 "41379edef014.mp3": {
 "heard": 0.8,
@@ -2975,12 +2951,6 @@
 "sung": 0,
 "takes": 0
 },
-"4bb27bfb6479.mp3": {
-"heard": 0.9,
-"ok": true,
-"sung": 0,
-"takes": 2
-},
 "4bc923fc068c.mp3": {
 "heard": 1.0,
 "ok": true,
@@ -3148,12 +3118,6 @@
 "ok": true,
 "sung": 0,
 "takes": 1
-},
-"5090db8d6c36.mp3": {
-"heard": 1.0,
-"ok": true,
-"sung": 1,
-"takes": 2
 },
 "510febfbd79b.mp3": {
 "heard": 1.0,
@@ -3591,10 +3555,10 @@
 "dropped": true,
 "heard": 0,
 "last": [
-"sung: vibrato 1150 ms; slow and flat: 2.03 syl/s, 48% flat pitch"
+"sung: vibrato 700 ms; note held 710 ms"
 ],
 "ok": false,
-"sung": 9,
+"sung": 8,
 "takes": 8
 },
 "5bbf50206fbb.mp3": {
@@ -3663,12 +3627,6 @@
 "sung": 0,
 "takes": 1
 },
-"5d335c46eb4c.mp3": {
-"heard": 0.95,
-"ok": true,
-"sung": 0,
-"takes": 1
-},
 "5d5336f4ae7c.mp3": {
 "heard": 0.909,
 "ok": true,
@@ -3716,6 +3674,12 @@
 "ok": true,
 "sung": 0,
 "takes": 0
+},
+"5e3b4fb75ecb.mp3": {
+"heard": 1.0,
+"ok": true,
+"sung": 0,
+"takes": 1
 },
 "5e4d3ceaf76b.mp3": {
 "heard": 0.938,
@@ -4251,6 +4215,12 @@
 "sung": 0,
 "takes": 0
 },
+"6a5c3a149100.mp3": {
+"heard": 1.0,
+"ok": true,
+"sung": 0,
+"takes": 3
+},
 "6a6a80bd8dff.mp3": {
 "heard": 1.0,
 "ok": true,
@@ -4300,12 +4270,6 @@
 "takes": 3
 },
 "6ae92e3944f7.mp3": {
-"heard": 1.0,
-"ok": true,
-"sung": 0,
-"takes": 1
-},
-"6afb5c57fa9e.mp3": {
 "heard": 1.0,
 "ok": true,
 "sung": 0,
@@ -4446,9 +4410,9 @@
 "6e0c08a5a746.mp3": {
 "dropped": true,
 "heard": 0.4,
-"last": "自己能起",
+"last": "自己珍惜",
 "ok": false,
-"sung": 0,
+"sung": 4,
 "takes": 8
 },
 "6e10e501ee45.mp3": {
@@ -4939,12 +4903,6 @@
 },
 "792e32abfcfc.mp3": {
 "heard": 0.941,
-"ok": true,
-"sung": 0,
-"takes": 1
-},
-"7964fbb06d81.mp3": {
-"heard": 0.867,
 "ok": true,
 "sung": 0,
 "takes": 1
@@ -5777,6 +5735,12 @@
 "sung": 0,
 "takes": 0
 },
+"8e48098cacfc.mp3": {
+"heard": 0.938,
+"ok": true,
+"sung": 0,
+"takes": 1
+},
 "8e5456b8862d.mp3": {
 "heard": 0.9,
 "ok": true,
@@ -5788,6 +5752,12 @@
 "ok": true,
 "sung": 0,
 "takes": 2
+},
+"8e78a5ae7127.mp3": {
+"heard": 1.0,
+"ok": true,
+"sung": 0,
+"takes": 1
 },
 "8ea161470e72.mp3": {
 "heard": 1.0,
@@ -6359,6 +6329,12 @@
 "sung": 0,
 "takes": 1
 },
+"9d782c748eca.mp3": {
+"heard": 1.0,
+"ok": true,
+"sung": 1,
+"takes": 2
+},
 "9d81b9ee4a8a.mp3": {
 "heard": 1.0,
 "ok": true,
@@ -6856,6 +6832,12 @@
 "ok": true,
 "sung": 0,
 "takes": 2
+},
+"aab915d94847.mp3": {
+"heard": 0.938,
+"ok": true,
+"sung": 0,
+"takes": 1
 },
 "aafca2442f72.mp3": {
 "heard": 0.8,
@@ -7487,6 +7469,12 @@
 "sung": 0,
 "takes": 0
 },
+"bacc1dc23e88.mp3": {
+"heard": 0.833,
+"ok": true,
+"sung": 0,
+"takes": 5
+},
 "bacd9bb2f609.mp3": {
 "heard": 1.0,
 "ok": true,
@@ -7498,6 +7486,12 @@
 "ok": true,
 "sung": 1,
 "takes": 2
+},
+"bae6eb28ee2f.mp3": {
+"heard": 1.0,
+"ok": true,
+"sung": 0,
+"takes": 1
 },
 "bb1125e5eb2d.mp3": {
 "heard": 0.824,
@@ -8537,6 +8531,12 @@
 "sung": 0,
 "takes": 0
 },
+"d3467a926285.mp3": {
+"heard": 1.0,
+"ok": true,
+"sung": 1,
+"takes": 2
+},
 "d347557c7552.mp3": {
 "heard": 1.0,
 "ok": true,
@@ -8710,6 +8710,12 @@
 "ok": true,
 "sung": 0,
 "takes": 0
+},
+"d877789b5a7a.mp3": {
+"heard": 0.938,
+"ok": true,
+"sung": 0,
+"takes": 1
 },
 "d8781f7fab48.mp3": {
 "heard": 0.938,
@@ -8981,6 +8987,12 @@
 "sung": 0,
 "takes": 1
 },
+"de5b85e238de.mp3": {
+"heard": 1.0,
+"ok": true,
+"sung": 1,
+"takes": 4
+},
 "de85c82aa182.mp3": {
 "heard": 1.0,
 "ok": true,
@@ -9124,12 +9136,6 @@
 "ok": true,
 "sung": 0,
 "takes": 1
-},
-"e1e8a00d714f.mp3": {
-"heard": 1.0,
-"ok": true,
-"sung": 0,
-"takes": 2
 },
 "e20335e0dff4.mp3": {
 "heard": 1.0,
@@ -9340,12 +9346,6 @@
 "ok": true,
 "sung": 0,
 "takes": 0
-},
-"e6744629e1c5.mp3": {
-"heard": 0.95,
-"ok": true,
-"sung": 0,
-"takes": 1
 },
 "e69b461778fb.mp3": {
 "heard": 0.909,
@@ -9652,12 +9652,6 @@
 "ok": true,
 "sung": 0,
 "takes": 0
-},
-"ed26f57121a7.mp3": {
-"heard": 1.0,
-"ok": true,
-"sung": 0,
-"takes": 1
 },
 "ed3c6ba192d5.mp3": {
 "heard": 1.0,
@@ -10324,6 +10318,12 @@
 "ok": true,
 "sung": 0,
 "takes": 0
+},
+"fd29140fa822.mp3": {
+"heard": 1.0,
+"ok": true,
+"sung": 0,
+"takes": 2
 },
 "fd2d0e67f2a1.mp3": {
 "heard": 1.0,
