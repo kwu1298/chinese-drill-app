@@ -579,11 +579,6 @@
      "en": "music"
     },
     {
-     "hz": "快乐",
-     "py": "kuàilè",
-     "en": "happy"
-    },
-    {
      "hz": "乐器",
      "py": "yuèqì",
      "en": "musical instrument"
@@ -726,16 +721,6 @@
      "hz": "了解",
      "py": "liǎojiě",
      "en": "understand"
-    },
-    {
-     "hz": "除了",
-     "py": "chúle",
-     "en": "except"
-    },
-    {
-     "hz": "为了",
-     "py": "wèile",
-     "en": "in order to"
     }
    ]
   },
@@ -1927,14 +1912,14 @@
      "en": "convenient"
     },
     {
-     "hz": "便宜",
-     "py": "piányi",
-     "en": "cheap"
-    },
-    {
      "hz": "便利",
      "py": "biànlì",
      "en": "convenient"
+    },
+    {
+     "hz": "便条",
+     "py": "biàntiáo",
+     "en": "note"
     }
    ],
    "family": [
@@ -2433,11 +2418,6 @@
      "hz": "儿子",
      "py": "érzi",
      "en": "son"
-    },
-    {
-     "hz": "哪儿",
-     "py": "nǎr",
-     "en": "where"
     },
     {
      "hz": "女儿",
@@ -3999,16 +3979,6 @@
      "hz": "钥匙",
      "py": "yàoshi",
      "en": "key"
-    },
-    {
-     "hz": "汤匙",
-     "py": "tāngchí",
-     "en": "tablespoon"
-    },
-    {
-     "hz": "茶匙",
-     "py": "cháchí",
-     "en": "teaspoon"
     }
    ]
   },
@@ -4425,14 +4395,14 @@
      "en": "discover"
     },
     {
-     "hz": "头发",
-     "py": "tóufa",
-     "en": "hair"
-    },
-    {
      "hz": "发烧",
      "py": "fāshāo",
      "en": "have a fever"
+    },
+    {
+     "hz": "出发",
+     "py": "chūfā",
+     "en": "set off"
     }
    ]
   },
@@ -5054,23 +5024,6 @@
     "fit": "tone"
    },
    "hook": "口 (the mouth radical, for spoken particles) + 巴 (bā), which gives the sound — the soft push at the end of a sentence: let's, I suppose",
-   "anchors": [
-    {
-     "hz": "网吧",
-     "py": "wǎngbā",
-     "en": "internet cafe"
-    },
-    {
-     "hz": "酒吧",
-     "py": "jiǔbā",
-     "en": "bar; pub"
-    },
-    {
-     "hz": "吧台",
-     "py": "bātái",
-     "en": "bar counter"
-    }
-   ],
    "family": [
     {
      "hz": "吃",
@@ -5433,17 +5386,12 @@
    "hook": "口 (the mouth radical) + 乍 (zhà), which hints the sound (zhà→zǎ) — dialect shorthand for 怎么 (zěnme): how",
    "anchors": [
     {
-     "hz": "咋呼",
-     "py": "zhāhu",
-     "en": "bluster"
-    },
-    {
-     "hz": "咋舌",
-     "py": "zéshé",
-     "en": "be speechless"
-    },
-    {
      "hz": "不咋地",
+     "py": "bùzǎde",
+     "en": "not very good"
+    },
+    {
+     "hz": "不咋的",
      "py": "bùzǎde",
      "en": "not very good"
     }
@@ -5551,9 +5499,9 @@
      "en": "café"
     },
     {
-     "hz": "咖喱",
-     "py": "gālí",
-     "en": "curry"
+     "hz": "咖啡豆",
+     "py": "kāfēidòu",
+     "en": "coffee beans"
     }
    ],
    "family": [
@@ -5845,16 +5793,6 @@
      "hz": "天啊",
      "py": "tiān'a",
      "en": "oh my gosh"
-    },
-    {
-     "hz": "啊呀",
-     "py": "āyā",
-     "en": "oh dear"
-    },
-    {
-     "hz": "啊哟",
-     "py": "āyo",
-     "en": "oh"
     }
    ],
    "family": [
@@ -6988,14 +6926,14 @@
      "en": "place"
     },
     {
-     "hz": "处理",
-     "py": "chǔlǐ",
-     "en": "deal with"
-    },
-    {
      "hz": "住处",
      "py": "zhùchù",
      "en": "residence"
+    },
+    {
+     "hz": "到处",
+     "py": "dàochù",
+     "en": "everywhere"
     }
    ]
   },
@@ -7245,11 +7183,6 @@
    "hook": "A big (大) person (人) balances a head on top: head (头).",
    "anchors": [
     {
-     "hz": "头发",
-     "py": "tóufa",
-     "en": "hair"
-    },
-    {
      "hz": "手指头",
      "py": "shǒuzhǐtou",
      "en": "finger"
@@ -7455,11 +7388,6 @@
    },
    "hook": "女 (nǚ, woman) with 子 (zǐ, child) — a mother holding her child: good",
    "anchors": [
-    {
-     "hz": "好奇",
-     "py": "hàoqí",
-     "en": "curious"
-    },
     {
      "hz": "好吃",
      "py": "hǎochī",
@@ -9703,14 +9631,14 @@
      "en": "clean"
     },
     {
-     "hz": "干活",
-     "py": "gànhuó",
-     "en": "work"
-    },
-    {
      "hz": "干燥",
      "py": "gānzào",
      "en": "dry"
+    },
+    {
+     "hz": "干杯",
+     "py": "gānbēi",
+     "en": "cheers"
     }
    ]
   },
@@ -9841,16 +9769,6 @@
      "hz": "应该",
      "py": "yīnggāi",
      "en": "should"
-    },
-    {
-     "hz": "应用",
-     "py": "yìngyòng",
-     "en": "application"
-    },
-    {
-     "hz": "反应",
-     "py": "fǎnyìng",
-     "en": "reaction"
     }
    ]
   },
@@ -10308,9 +10226,9 @@
      "en": "remember"
     },
     {
-     "hz": "得到",
-     "py": "dédào",
-     "en": "obtain"
+     "hz": "舍得",
+     "py": "shěde",
+     "en": "be willing"
     }
    ],
    "family": [
@@ -13212,19 +13130,9 @@
    "hook": "孝 (xiào, a child honoring the old), which hints the sound (xiào→jiào), + 攵 (a hand with a rod): the rod and the lesson — to teach",
    "anchors": [
     {
-     "hz": "教室",
-     "py": "jiàoshì",
-     "en": "classroom"
-    },
-    {
      "hz": "教书",
      "py": "jiāoshū",
      "en": "teach"
-    },
-    {
-     "hz": "教学",
-     "py": "jiàoxué",
-     "en": "teaching"
     }
    ],
    "family": [
@@ -14122,14 +14030,9 @@
      "en": "even more"
     },
     {
-     "hz": "更新",
-     "py": "gēngxīn",
-     "en": "update"
-    },
-    {
-     "hz": "更换",
-     "py": "gēnghuàn",
-     "en": "replace"
+     "hz": "更是",
+     "py": "gèngshì",
+     "en": "even more so"
     }
    ]
   },
@@ -14142,16 +14045,6 @@
      "hz": "曾经",
      "py": "céngjīng",
      "en": "once"
-    },
-    {
-     "hz": "曾祖父",
-     "py": "zēngzǔfù",
-     "en": "great-grandfather"
-    },
-    {
-     "hz": "曾孙",
-     "py": "zēngsūn",
-     "en": "great-grandchild"
     }
    ]
   },
@@ -16827,16 +16720,6 @@
      "hz": "漂亮",
      "py": "piàoliang",
      "en": "pretty"
-    },
-    {
-     "hz": "漂浮",
-     "py": "piāofú",
-     "en": "float"
-    },
-    {
-     "hz": "漂白",
-     "py": "piǎobái",
-     "en": "bleach"
     }
    ],
    "family": [
@@ -17660,9 +17543,9 @@
      "en": "photo"
     },
     {
-     "hz": "片子",
-     "py": "piānzi",
-     "en": "film"
+     "hz": "药片",
+     "py": "yàopiàn",
+     "en": "pill"
     }
    ]
   },
@@ -17907,14 +17790,14 @@
      "en": "puppy"
     },
     {
-     "hz": "狗狗",
-     "py": "gǒugōu",
-     "en": "doggie"
-    },
-    {
      "hz": "狗粮",
      "py": "gǒuliáng",
      "en": "dog food"
+    },
+    {
+     "hz": "狗窝",
+     "py": "gǒuwō",
+     "en": "doghouse"
     }
    ],
    "family": [
@@ -19401,9 +19284,9 @@
      "en": "believe"
     },
     {
-     "hz": "相片",
-     "py": "xiàngpiàn",
-     "en": "photo"
+     "hz": "相亲",
+     "py": "xiāngqīn",
+     "en": "blind date"
     }
    ]
   },
@@ -19531,19 +19414,7 @@
    "py": "zhe",
    "en": "aspect particle indicating action in progress or ongoing state",
    "hook": "a sheep 羊 (yáng) held in the 目 (mù, eye) — a gaze that stays put: the -ing particle",
-   "origin": "Traditional form: 著.",
-   "anchors": [
-    {
-     "hz": "着急",
-     "py": "zháojí",
-     "en": "be anxious"
-    },
-    {
-     "hz": "睡着",
-     "py": "shuìzháo",
-     "en": "fall asleep"
-    }
-   ]
+   "origin": "Traditional form: 著."
   },
   "睛": {
    "py": "jīng",
@@ -20571,9 +20442,9 @@
      "en": "answer"
     },
     {
-     "hz": "答应",
-     "py": "dāying",
-     "en": "agree; promise"
+     "hz": "答复",
+     "py": "dáfù",
+     "en": "reply"
     }
    ],
    "family": [
@@ -20915,11 +20786,6 @@
      "hz": "系统",
      "py": "xìtǒng",
      "en": "system"
-    },
-    {
-     "hz": "系上",
-     "py": "jìshang",
-     "en": "tie up"
     }
    ]
   },
@@ -22071,11 +21937,6 @@
      "en": "backpack"
     },
     {
-     "hz": "背书",
-     "py": "bèishū",
-     "en": "memorize"
-    },
-    {
      "hz": "背着",
      "py": "bēizhe",
      "en": "carrying"
@@ -22683,11 +22544,6 @@
      "hz": "舍不得",
      "py": "shěbude",
      "en": "hate to give up"
-    },
-    {
-     "hz": "宿舍",
-     "py": "sùshè",
-     "en": "dormitory"
     }
    ]
   },
@@ -23721,14 +23577,14 @@
      "en": "travel"
     },
     {
-     "hz": "银行",
-     "py": "yínháng",
-     "en": "bank"
-    },
-    {
      "hz": "步行",
      "py": "bùxíng",
      "en": "walk"
+    },
+    {
+     "hz": "行走",
+     "py": "xíngzǒu",
+     "en": "walk around"
     }
    ]
   },
@@ -24218,9 +24074,9 @@
      "en": "want"
     },
     {
-     "hz": "要求",
-     "py": "yāoqiú",
-     "en": "request"
+     "hz": "重要",
+     "py": "zhòngyào",
+     "en": "important"
     }
    ]
   },
@@ -24349,11 +24205,6 @@
      "en": "feel; think"
     },
     {
-     "hz": "睡觉",
-     "py": "shuìjiào",
-     "en": "sleep"
-    },
-    {
      "hz": "感觉",
      "py": "gǎnjué",
      "en": "feeling"
@@ -24383,14 +24234,14 @@
      "en": "corner"
     },
     {
-     "hz": "角色",
-     "py": "juésè",
-     "en": "role"
-    },
-    {
      "hz": "角度",
      "py": "jiǎodù",
      "en": "angle"
+    },
+    {
+     "hz": "三角形",
+     "py": "sānjiǎoxíng",
+     "en": "triangle"
     }
    ]
   },
@@ -25283,9 +25134,9 @@
      "en": "who's afraid"
     },
     {
-     "hz": "没谁了",
-     "py": "méiséile",
-     "en": "ไม่มี one compares"
+     "hz": "爱谁谁",
+     "py": "àishéishéi",
+     "en": "whatever"
     }
    ],
    "family": [
@@ -27868,23 +27719,6 @@
     "en": "city"
    },
    "hook": "者 (zhě, the sound side, dū drifted to dōu) + 阝 (a city) — the capital; hence all",
-   "anchors": [
-    {
-     "hz": "都会",
-     "py": "dūhuì",
-     "en": "all can"
-    },
-    {
-     "hz": "都市",
-     "py": "dūshì",
-     "en": "city"
-    },
-    {
-     "hz": "首都",
-     "py": "shǒudū",
-     "en": "capital city"
-    }
-   ],
    "family": [
     {
      "hz": "院",
@@ -28696,19 +28530,9 @@
    "hook": "An old man with long hair and a cane stretches like the Great Wall (长).",
    "anchors": [
     {
-     "hz": "长大",
-     "py": "zhǎngdà",
-     "en": "grow up"
-    },
-    {
      "hz": "长短",
      "py": "chángduǎn",
      "en": "length"
-    },
-    {
-     "hz": "长辈",
-     "py": "zhǎngbèi",
-     "en": "elder"
     }
    ]
   },
