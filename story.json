@@ -1,99 +1,257 @@
 {
- "date": "2026-12-10",
- "kind": "scene",
- "title_py": "zǎo shuì qián de bāo",
- "title_hz": "早睡前的包",
- "chapter": "b3-12",
+ "date": "2026-12-11",
+ "kind": "parable",
+ "title_py": "Shǒu zhū dài tù",
+ "title_hz": "守株待兔",
+ "tale": {
+  "hz": "守株待兔",
+  "py": "shǒu zhū dài tù",
+  "en": "Waiting for luck to repeat itself instead of working for it.",
+  "literal": "guard a tree stump, waiting for rabbits"
+ },
+ "new": [
+  {
+   "hz": "守株待兔",
+   "py": "shǒu zhū dài tù",
+   "en": "Waiting for luck to repeat itself instead of working for it.",
+   "literal": "guard a tree stump, waiting for rabbits"
+  },
+  {
+   "hz": "宋国",
+   "py": "Sòngguó",
+   "en": "the state of Song"
+  },
+  {
+   "hz": "碰",
+   "py": "pèng",
+   "en": "hit"
+  },
+  {
+   "hz": "草",
+   "py": "cǎo",
+   "en": "weeds"
+  },
+  {
+   "hz": "笑",
+   "py": "xiào",
+   "en": "laugh"
+  },
+  {
+   "hz": "等",
+   "py": "děng",
+   "en": ""
+  }
+ ],
  "sentences": [
   {
-   "hz": "今天太阳才从东边出来，我就发现他把包放在椅子边了。",
-   "py": "Jīntiān tàiyáng cái cóng dōngbiān chūlái，wǒ jiù fāxiàn tā bǎ bāo fàng zài yǐzi biān le。",
-   "en": "Today, the sun had only just come up in the east when I noticed that he had put his bag beside the chair.",
-   "audio": "0f7ebc357d1b.mp3",
+   "hz": "宋国有一人，在地里作事。",
+   "py": "Sòngguó yǒu yī rén, zài dì lǐ zuò shì.",
+   "en": "In the state of Song, there was a man working in the fields.",
+   "audio": "a137d70d207e.mp3",
    "words": [
     {
-     "hz": "今天",
-     "py": "jīntiān"
+     "hz": "宋国",
+     "py": "Sòngguó"
     },
     {
-     "hz": "太阳",
-     "py": "tàiyáng"
+     "hz": "有",
+     "py": "yǒu"
     },
     {
-     "hz": "才",
-     "py": "cái"
+     "hz": "一人",
+     "py": "yī rén"
     },
     {
-     "hz": "从",
-     "py": "cóng"
+     "hz": "在",
+     "py": "zài"
     },
     {
-     "hz": "东边",
-     "py": "dōngbiān"
+     "hz": "地里",
+     "py": "dì lǐ"
     },
     {
-     "hz": "出来",
-     "py": "chūlái"
+     "hz": "作事",
+     "py": "zuò shì"
+    }
+   ]
+  },
+  {
+   "hz": "一天，一只兔行得快，头碰株，没气了。",
+   "py": "Yì tiān, yì zhī tù xíng de kuài, tóu pèng zhū, méi qì le.",
+   "en": "One day, a rabbit ran fast, hit its head on a stump, and stopped breathing.",
+   "audio": "430a614579b6.mp3",
+   "words": [
+    {
+     "hz": "一天",
+     "py": "yì tiān"
     },
     {
-     "hz": "我",
-     "py": "wǒ"
+     "hz": "一只",
+     "py": "yì zhī"
     },
     {
-     "hz": "就",
-     "py": "jiù"
+     "hz": "兔",
+     "py": "tù"
     },
     {
-     "hz": "发现",
-     "py": "fāxiàn"
+     "hz": "行得快",
+     "py": "xíng de kuài"
     },
+    {
+     "hz": "头",
+     "py": "tóu"
+    },
+    {
+     "hz": "碰",
+     "py": "pèng"
+    },
+    {
+     "hz": "株",
+     "py": "zhū"
+    },
+    {
+     "hz": "没气了",
+     "py": "méi qì le"
+    }
+   ]
+  },
+  {
+   "hz": "一人放下手中物，坐在株边，天天等兔。",
+   "py": "Yī rén fàng xià shǒu zhōng wù, zuò zài zhū biān, tiān tiān děng tù.",
+   "en": "The man put down what was in his hands, sat beside the stump, and waited for a rabbit every day.",
+   "audio": "2d664e778e19.mp3",
+   "words": [
+    {
+     "hz": "一人",
+     "py": "yī rén"
+    },
+    {
+     "hz": "放下",
+     "py": "fàng xià"
+    },
+    {
+     "hz": "手中",
+     "py": "shǒu zhōng"
+    },
+    {
+     "hz": "物",
+     "py": "wù"
+    },
+    {
+     "hz": "坐在",
+     "py": "zuò zài"
+    },
+    {
+     "hz": "株边",
+     "py": "zhū biān"
+    },
+    {
+     "hz": "天天",
+     "py": "tiān tiān"
+    },
+    {
+     "hz": "等",
+     "py": "děng"
+    },
+    {
+     "hz": "兔",
+     "py": "tù"
+    }
+   ]
+  },
+  {
+   "hz": "他等了很多天，兔没有再来。",
+   "py": "Tā děng le hěn duō tiān, tù méiyǒu zài lái.",
+   "en": "He waited for many days, but no rabbit came again.",
+   "audio": "566f38cec67a.mp3",
+   "words": [
     {
      "hz": "他",
      "py": "tā"
     },
     {
-     "hz": "把",
-     "py": "bǎ"
-    },
-    {
-     "hz": "包",
-     "py": "bāo"
-    },
-    {
-     "hz": "放在",
-     "py": "fàng zài"
-    },
-    {
-     "hz": "椅子",
-     "py": "yǐzi"
-    },
-    {
-     "hz": "边",
-     "py": "biān"
+     "hz": "等",
+     "py": "děng"
     },
     {
      "hz": "了",
      "py": "le"
+    },
+    {
+     "hz": "很多天",
+     "py": "hěn duō tiān"
+    },
+    {
+     "hz": "兔",
+     "py": "tù"
+    },
+    {
+     "hz": "没有",
+     "py": "méiyǒu"
+    },
+    {
+     "hz": "再来",
+     "py": "zài lái"
     }
    ]
   },
   {
-   "hz": "经理生气了，说他明天早上八点就要到公司。",
-   "py": "Jīnglǐ shēngqì le，shuō tā míngtiān zǎoshang bā diǎn jiù yào dào gōngsī。",
-   "en": "The manager was angry and said that he had to be at the company by eight tomorrow morning.",
-   "audio": "a818729874ab.mp3",
+   "hz": "他不再作事，地里多草。",
+   "py": "Tā bù zài zuò shì, dì lǐ duō cǎo.",
+   "en": "He stopped working, and the fields filled with weeds.",
+   "audio": "39647d978c56.mp3",
    "words": [
     {
-     "hz": "经理",
-     "py": "jīnglǐ"
+     "hz": "他",
+     "py": "tā"
     },
     {
-     "hz": "生气",
-     "py": "shēngqì"
+     "hz": "不再",
+     "py": "bù zài"
     },
     {
-     "hz": "了",
-     "py": "le"
+     "hz": "作事",
+     "py": "zuò shì"
+    },
+    {
+     "hz": "地里",
+     "py": "dì lǐ"
+    },
+    {
+     "hz": "多",
+     "py": "duō"
+    },
+    {
+     "hz": "草",
+     "py": "cǎo"
+    }
+   ]
+  },
+  {
+   "hz": "宋国人看见，都笑他，说他只想等兔，不想作事。",
+   "py": "Sòngguó rén kàn jiàn, dōu xiào tā, shuō tā zhǐ xiǎng děng tù, bù xiǎng zuò shì.",
+   "en": "The people of Song saw this and laughed at him, saying that he only wanted to wait for a rabbit and did not want to work.",
+   "audio": "f60229fd60ab.mp3",
+   "words": [
+    {
+     "hz": "宋国人",
+     "py": "Sòngguó rén"
+    },
+    {
+     "hz": "看见",
+     "py": "kàn jiàn"
+    },
+    {
+     "hz": "都",
+     "py": "dōu"
+    },
+    {
+     "hz": "笑",
+     "py": "xiào"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
     },
     {
      "hz": "说",
@@ -104,158 +262,67 @@
      "py": "tā"
     },
     {
-     "hz": "明天",
-     "py": "míngtiān"
+     "hz": "只想",
+     "py": "zhǐ xiǎng"
     },
     {
-     "hz": "早上",
-     "py": "zǎoshang"
+     "hz": "等",
+     "py": "děng"
     },
     {
-     "hz": "八点",
-     "py": "bā diǎn"
+     "hz": "兔",
+     "py": "tù"
     },
     {
-     "hz": "就",
-     "py": "jiù"
+     "hz": "不想",
+     "py": "bù xiǎng"
     },
     {
-     "hz": "要",
-     "py": "yào"
-    },
-    {
-     "hz": "到",
-     "py": "dào"
-    },
-    {
-     "hz": "公司",
-     "py": "gōngsī"
+     "hz": "作事",
+     "py": "zuò shì"
     }
    ]
   },
   {
-   "hz": "我问他为什么这么早就睡觉，他说飞机明天起飞。",
-   "py": "Wǒ wèn tā wèishénme zhème zǎo jiù shuìjiào，tā shuō fēijī míngtiān qǐfēi。",
-   "en": "I asked why he was going to bed so early, and he said the plane would take off tomorrow.",
-   "audio": "8c60eaa3ac68.mp3",
+   "hz": "只等兔再来，不想作事，什么也没有。",
+   "py": "Zhǐ děng tù zài lái, bù xiǎng zuò shì, shénme yě méiyǒu.",
+   "en": "If you only wait for luck to return and do not work, you will gain nothing.",
+   "audio": "f26e53250b4b.mp3",
    "words": [
     {
-     "hz": "我",
-     "py": "wǒ"
+     "hz": "只等",
+     "py": "zhǐ děng"
     },
     {
-     "hz": "问",
-     "py": "wèn"
+     "hz": "兔",
+     "py": "tù"
     },
     {
-     "hz": "他",
-     "py": "tā"
+     "hz": "再来",
+     "py": "zài lái"
     },
     {
-     "hz": "为什么",
-     "py": "wèishénme"
+     "hz": "不想",
+     "py": "bù xiǎng"
     },
     {
-     "hz": "这么",
-     "py": "zhème"
+     "hz": "作事",
+     "py": "zuò shì"
     },
     {
-     "hz": "早",
-     "py": "zǎo"
+     "hz": "什么",
+     "py": "shénme"
     },
     {
-     "hz": "就",
-     "py": "jiù"
+     "hz": "也",
+     "py": "yě"
     },
     {
-     "hz": "睡觉",
-     "py": "shuìjiào"
-    },
-    {
-     "hz": "他",
-     "py": "tā"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    },
-    {
-     "hz": "飞机",
-     "py": "fēijī"
-    },
-    {
-     "hz": "明天",
-     "py": "míngtiān"
-    },
-    {
-     "hz": "起飞",
-     "py": "qǐfēi"
+     "hz": "没有",
+     "py": "méiyǒu"
     }
-   ]
-  },
-  {
-   "hz": "我把水放进包里，他把自己的事告诉我，还说别生气。",
-   "py": "Wǒ bǎ shuǐ fàng jìn bāo lǐ，tā bǎ zìjǐ de shì gàosu wǒ，hái shuō bié shēngqì。",
-   "en": "I put water in his bag, and he told me what was going on, adding that I should not be angry.",
-   "audio": "b8faf00e90b3.mp3",
-   "words": [
-    {
-     "hz": "我",
-     "py": "wǒ"
-    },
-    {
-     "hz": "把",
-     "py": "bǎ"
-    },
-    {
-     "hz": "水",
-     "py": "shuǐ"
-    },
-    {
-     "hz": "放进",
-     "py": "fàng jìn"
-    },
-    {
-     "hz": "包里",
-     "py": "bāo lǐ"
-    },
-    {
-     "hz": "他",
-     "py": "tā"
-    },
-    {
-     "hz": "把",
-     "py": "bǎ"
-    },
-    {
-     "hz": "自己的",
-     "py": "zìjǐ de"
-    },
-    {
-     "hz": "事",
-     "py": "shì"
-    },
-    {
-     "hz": "告诉",
-     "py": "gàosu"
-    },
-    {
-     "hz": "我",
-     "py": "wǒ"
-    },
-    {
-     "hz": "还",
-     "py": "hái"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    },
-    {
-     "hz": "别生气",
-     "py": "bié shēngqì"
-    }
-   ]
+   ],
+   "moral": true
   }
  ]
 }
