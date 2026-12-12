@@ -1,0 +1,395 @@
+{
+ "date": "2026-12-12",
+ "kind": "slang",
+ "title_py": "Ài nǐ lǎo jǐ",
+ "title_hz": "爱你老己",
+ "new": [
+  {
+   "hz": "夯爆了",
+   "py": "hāng bào le",
+   "en": "absolutely top-tier; amazing",
+   "note": "Over-the-top praise for food, a show, a look or a design. 夯 is the top rung of the joke tier list 夯 > 顶级 > 人上人 > NPC > 拉. Use only the praise end: the 拉 end is crude.",
+   "slang": true
+  },
+  {
+   "hz": "爱你老己",
+   "py": "ài nǐ lǎo jǐ",
+   "en": "love you, me (be kind to yourself)",
+   "note": "Warm, self-mocking self-care: 老己 means 'my old self', like an old friend. Often 爱你老己，明天见, said after a small treat or a rough day.",
+   "slang": true
+  },
+  {
+   "hz": "手搓",
+   "py": "shǒu cuō",
+   "en": "handmade, done by hand (not AI)",
+   "note": "Said with pride or as a joke about a PPT, poster or piece of writing made fully by hand, in contrast with AI-generated output.",
+   "slang": true
+  },
+  {
+   "hz": "好久",
+   "py": "hǎo jiǔ",
+   "en": ""
+  },
+  {
+   "hz": "不用怕",
+   "py": "bú yòng pà",
+   "en": ""
+  },
+  {
+   "hz": "吃完",
+   "py": "chī wán",
+   "en": ""
+  }
+ ],
+ "sentences": [
+  {
+   "hz": "李说“今天工作忙吗？我在公司手搓图，做了好久。”",
+   "py": "Lǐ shuō “Jīntiān gōngzuò máng ma? Wǒ zài gōngsī shǒu cuō tú, zuò le hǎo jiǔ.”",
+   "en": "Li says, “Busy at work today? I’ve been hand-making a graphic at the office for ages.”",
+   "audio": "ab4161ca5ef1.mp3",
+   "words": [
+    {
+     "hz": "李",
+     "py": "Lǐ"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "今天",
+     "py": "jīntiān"
+    },
+    {
+     "hz": "工作",
+     "py": "gōngzuò"
+    },
+    {
+     "hz": "忙吗",
+     "py": "máng ma"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "在",
+     "py": "zài"
+    },
+    {
+     "hz": "公司",
+     "py": "gōngsī"
+    },
+    {
+     "hz": "手搓",
+     "py": "shǒu cuō"
+    },
+    {
+     "hz": "图",
+     "py": "tú"
+    },
+    {
+     "hz": "做",
+     "py": "zuò"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    },
+    {
+     "hz": "好久",
+     "py": "hǎo jiǔ"
+    }
+   ]
+  },
+  {
+   "hz": "周说“忙到头了，我从早做到现在，脑子都快睡着了。”",
+   "py": "Zhōu shuō “Máng dào tóu le, wǒ cóng zǎo zuò dào xiànzài, nǎozi dōu kuài shuìzháo le.”",
+   "en": "Zhou says, “I’m completely worn out. I’ve been working since morning; my brain is about to fall asleep.”",
+   "audio": "506005a3850a.mp3",
+   "words": [
+    {
+     "hz": "周",
+     "py": "Zhōu"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "忙到头",
+     "py": "máng dào tóu"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "从早",
+     "py": "cóng zǎo"
+    },
+    {
+     "hz": "做到现在",
+     "py": "zuò dào xiànzài"
+    },
+    {
+     "hz": "脑子",
+     "py": "nǎozi"
+    },
+    {
+     "hz": "都",
+     "py": "dōu"
+    },
+    {
+     "hz": "快",
+     "py": "kuài"
+    },
+    {
+     "hz": "睡着",
+     "py": "shuìzháo"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    }
+   ]
+  },
+  {
+   "hz": "李说“不用怕，我带了茶和饭，先吃点，爱你老己，明天见。”",
+   "py": "Lǐ shuō “Bú yòng pà, wǒ dài le chá hé fàn, xiān chī diǎn, ài nǐ lǎo jǐ, míngtiān jiàn.”",
+   "en": "Li says, “Don’t worry. I brought tea and food. Eat something first. Love you, old me. See you tomorrow.”",
+   "audio": "fa5bfd891ceb.mp3",
+   "words": [
+    {
+     "hz": "李",
+     "py": "Lǐ"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "不用怕",
+     "py": "bú yòng pà"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "带了",
+     "py": "dài le"
+    },
+    {
+     "hz": "茶",
+     "py": "chá"
+    },
+    {
+     "hz": "和",
+     "py": "hé"
+    },
+    {
+     "hz": "饭",
+     "py": "fàn"
+    },
+    {
+     "hz": "先",
+     "py": "xiān"
+    },
+    {
+     "hz": "吃点",
+     "py": "chī diǎn"
+    },
+    {
+     "hz": "爱你老己",
+     "py": "ài nǐ lǎo jǐ"
+    },
+    {
+     "hz": "明天见",
+     "py": "míngtiān jiàn"
+    }
+   ]
+  },
+  {
+   "hz": "周说“这家店的饭夯爆了，吃完我就能做事了。”",
+   "py": "Zhōu shuō “Zhè jiā diàn de fàn hāng bào le, chī wán wǒ jiù néng zuò shì le.”",
+   "en": "Zhou says, “The food here is absolutely top-tier. After eating, I’ll be able to work again.”",
+   "audio": "47d972b28046.mp3",
+   "words": [
+    {
+     "hz": "周",
+     "py": "Zhōu"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "这家店",
+     "py": "zhè jiā diàn"
+    },
+    {
+     "hz": "的",
+     "py": "de"
+    },
+    {
+     "hz": "饭",
+     "py": "fàn"
+    },
+    {
+     "hz": "夯爆了",
+     "py": "hāng bào le"
+    },
+    {
+     "hz": "吃完",
+     "py": "chī wán"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "能",
+     "py": "néng"
+    },
+    {
+     "hz": "做事",
+     "py": "zuò shì"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    }
+   ]
+  },
+  {
+   "hz": "李说“那我们吃完去看戏，再回家睡。”",
+   "py": "Lǐ shuō “Nà wǒmen chī wán qù kàn xì, zài huí jiā shuì.”",
+   "en": "Li says, “Then let’s see a show after we eat, and go home to sleep.”",
+   "audio": "3d11165e9d60.mp3",
+   "words": [
+    {
+     "hz": "李",
+     "py": "Lǐ"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "那",
+     "py": "nà"
+    },
+    {
+     "hz": "我们",
+     "py": "wǒmen"
+    },
+    {
+     "hz": "吃完",
+     "py": "chī wán"
+    },
+    {
+     "hz": "去",
+     "py": "qù"
+    },
+    {
+     "hz": "看戏",
+     "py": "kàn xì"
+    },
+    {
+     "hz": "再",
+     "py": "zài"
+    },
+    {
+     "hz": "回家",
+     "py": "huí jiā"
+    },
+    {
+     "hz": "睡",
+     "py": "shuì"
+    }
+   ]
+  },
+  {
+   "hz": "周说“听说那部戏的女主很美，大家都说好看。”",
+   "py": "Zhōu shuō “Tīngshuō nà bù xì de nǚzhǔ hěn měi, dàjiā dōu shuō hǎokàn.”",
+   "en": "Zhou says, “I heard the leading actress in that show is beautiful. Everyone says it’s good.”",
+   "audio": "4f4e7f29ae10.mp3",
+   "words": [
+    {
+     "hz": "周",
+     "py": "Zhōu"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "听说",
+     "py": "tīngshuō"
+    },
+    {
+     "hz": "那部戏",
+     "py": "nà bù xì"
+    },
+    {
+     "hz": "的",
+     "py": "de"
+    },
+    {
+     "hz": "女主",
+     "py": "nǚzhǔ"
+    },
+    {
+     "hz": "很美",
+     "py": "hěn měi"
+    },
+    {
+     "hz": "大家",
+     "py": "dàjiā"
+    },
+    {
+     "hz": "都",
+     "py": "dōu"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "好看",
+     "py": "hǎokàn"
+    }
+   ]
+  },
+  {
+   "hz": "夯爆了、爱你老己、手搓。",
+   "py": "hāng bào le, ài nǐ lǎo jǐ, shǒu cuō.",
+   "en": "Slang recap: 夯爆了 = absolutely top-tier; amazing; 爱你老己 = love you, me (be kind to yourself); 手搓 = handmade, done by hand (not AI)",
+   "audio": "f0a7f2ab8b25.mp3",
+   "words": [
+    {
+     "hz": "夯爆了",
+     "py": "hāng bào le"
+    },
+    {
+     "hz": "爱你老己",
+     "py": "ài nǐ lǎo jǐ"
+    },
+    {
+     "hz": "手搓",
+     "py": "shǒu cuō"
+    }
+   ],
+   "recap": true
+  }
+ ]
+}
