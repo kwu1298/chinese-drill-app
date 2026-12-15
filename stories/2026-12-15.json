@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-15",
+ "kind": "parable",
+ "title_py": "zì xiāng máo dùn",
+ "title_hz": "自相矛盾",
+ "tale": {
+  "hz": "自相矛盾",
+  "py": "zì xiāng máo dùn",
+  "en": "Contradicting oneself.",
+  "literal": "his own spear against his own shield"
+ },
+ "new": [
+  {
+   "hz": "自相矛盾",
+   "py": "zì xiāng máo dùn",
+   "en": "Contradicting oneself.",
+   "literal": "his own spear against his own shield"
+  },
+  {
+   "hz": "楚国",
+   "py": "Chǔ guó",
+   "en": "the state of Chu"
+  },
+  {
+   "hz": "举起",
+   "py": "jǔ qǐ",
+   "en": ""
+  },
+  {
+   "hz": "在旁",
+   "py": "zài páng",
+   "en": ""
+  },
+  {
+   "hz": "回答",
+   "py": "huí dá",
+   "en": ""
+  }
+ ],
+ "sentences": [
+  {
+   "hz": "从前，楚国有一人，在路边卖矛和盾。",
+   "py": "Cóngqián，Chǔguó yǒu yī rén，zài lùbiān mài máo hé dùn。",
+   "en": "Long ago, a man in the state of Chu sold spears and shields.",
+   "audio": "c0fcc03e1eac.mp3",
+   "words": [
+    {
+     "hz": "从前",
+     "py": "cóngqián"
+    },
+    {
+     "hz": "楚国",
+     "py": "Chǔguó"
+    },
+    {
+     "hz": "有",
+     "py": "yǒu"
+    },
+    {
+     "hz": "一人",
+     "py": "yī rén"
+    },
+    {
+     "hz": "在",
+     "py": "zài"
+    },
+    {
+     "hz": "路边",
+     "py": "lùbiān"
+    },
+    {
+     "hz": "卖",
+     "py": "mài"
+    },
+    {
+     "hz": "矛",
+     "py": "máo"
+    },
+    {
+     "hz": "和",
+     "py": "hé"
+    },
+    {
+     "hz": "盾",
+     "py": "dùn"
+    }
+   ]
+  },
+  {
+   "hz": "他举起盾说，此盾无物能过。",
+   "py": "Tā jǔ qǐ dùn shuō，cǐ dùn wú wù néng guò。",
+   "en": "He raised a shield and said that nothing could pass through it.",
+   "audio": "ef00c023c348.mp3",
+   "words": [
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "举起",
+     "py": "jǔ qǐ"
+    },
+    {
+     "hz": "盾",
+     "py": "dùn"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "此盾",
+     "py": "cǐ dùn"
+    },
+    {
+     "hz": "无物",
+     "py": "wú wù"
+    },
+    {
+     "hz": "能过",
+     "py": "néng guò"
+    }
+   ]
+  },
+  {
+   "hz": "他又举起矛说，此矛能过所有物。",
+   "py": "Tā yòu jǔ qǐ máo shuō，cǐ máo néng guò suǒ yǒu wù。",
+   "en": "Then he raised a spear and said that it could pass through everything.",
+   "audio": "61d369194cde.mp3",
+   "words": [
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "又",
+     "py": "yòu"
+    },
+    {
+     "hz": "举起",
+     "py": "jǔ qǐ"
+    },
+    {
+     "hz": "矛",
+     "py": "máo"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "此矛",
+     "py": "cǐ máo"
+    },
+    {
+     "hz": "能过",
+     "py": "néng guò"
+    },
+    {
+     "hz": "所有物",
+     "py": "suǒ yǒu wù"
+    }
+   ]
+  },
+  {
+   "hz": "有人在旁问他，你的矛能过你的盾吗？",
+   "py": "Yǒu rén zài páng wèn tā，nǐ de máo néng guò nǐ de dùn ma？",
+   "en": "Someone nearby asked him whether his spear could pass through his shield.",
+   "audio": "451f9a9b4cd4.mp3",
+   "words": [
+    {
+     "hz": "有人",
+     "py": "yǒu rén"
+    },
+    {
+     "hz": "在旁",
+     "py": "zài páng"
+    },
+    {
+     "hz": "问",
+     "py": "wèn"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "你的",
+     "py": "nǐ de"
+    },
+    {
+     "hz": "矛",
+     "py": "máo"
+    },
+    {
+     "hz": "能过",
+     "py": "néng guò"
+    },
+    {
+     "hz": "你的",
+     "py": "nǐ de"
+    },
+    {
+     "hz": "盾",
+     "py": "dùn"
+    },
+    {
+     "hz": "吗",
+     "py": "ma"
+    }
+   ]
+  },
+  {
+   "hz": "他无话可说，也不能回答。",
+   "py": "Tā wú huà kě shuō，yě bù néng huí dá。",
+   "en": "He had nothing to say and could not answer.",
+   "audio": "90eca38ceb41.mp3",
+   "words": [
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "无话",
+     "py": "wú huà"
+    },
+    {
+     "hz": "可说",
+     "py": "kě shuō"
+    },
+    {
+     "hz": "也",
+     "py": "yě"
+    },
+    {
+     "hz": "不能",
+     "py": "bù néng"
+    },
+    {
+     "hz": "回答",
+     "py": "huí dá"
+    }
+   ]
+  },
+  {
+   "hz": "大家见此，都说他的话自相矛盾。",
+   "py": "Dà jiā jiàn cǐ，dōu shuō tā de huà zì xiāng máo dùn。",
+   "en": "Everyone saw this and said that his words contradicted each other.",
+   "audio": "1a773a66a114.mp3",
+   "words": [
+    {
+     "hz": "大家",
+     "py": "dà jiā"
+    },
+    {
+     "hz": "见此",
+     "py": "jiàn cǐ"
+    },
+    {
+     "hz": "都说",
+     "py": "dōu shuō"
+    },
+    {
+     "hz": "他的",
+     "py": "tā de"
+    },
+    {
+     "hz": "话",
+     "py": "huà"
+    },
+    {
+     "hz": "自相矛盾",
+     "py": "zì xiāng máo dùn"
+    }
+   ]
+  },
+  {
+   "hz": "说话做事不能自相矛盾。",
+   "py": "Shuō huà zuò shì bù néng zì xiāng máo dùn。",
+   "en": "Do not contradict yourself in words or actions.",
+   "audio": "ed4238170ef9.mp3",
+   "words": [
+    {
+     "hz": "说话",
+     "py": "shuō huà"
+    },
+    {
+     "hz": "做事",
+     "py": "zuò shì"
+    },
+    {
+     "hz": "不能",
+     "py": "bù néng"
+    },
+    {
+     "hz": "自相矛盾",
+     "py": "zì xiāng máo dùn"
+    }
+   ],
+   "moral": true
+  }
+ ]
+}
