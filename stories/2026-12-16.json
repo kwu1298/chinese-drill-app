@@ -1,0 +1,383 @@
+{
+ "date": "2026-12-16",
+ "kind": "slang",
+ "title_py": "zhōumò ānpái",
+ "title_hz": "周末安排",
+ "new": [
+  {
+   "hz": "邪修",
+   "py": "xié xiū",
+   "en": "an unorthodox shortcut or hack that weirdly works",
+   "note": "From xianxia novels (heterodox cultivation). Now used half-admiringly for odd but effective methods in cooking, study or work: 邪修做法, 万物皆可邪修.",
+   "slang": true
+  },
+  {
+   "hz": "活人感",
+   "py": "huó rén gǎn",
+   "en": "a real-person feel; genuine, unscripted",
+   "note": "Praise for someone or something that feels authentically human (a blogger, a brand, an official account), the opposite of scripted or robotic (人机感).",
+   "slang": true
+  },
+  {
+   "hz": "硬控",
+   "py": "yìng kòng",
+   "en": "to completely hook, to have someone transfixed",
+   "note": "From games (a hard-control stun). Now used when a song, show or cute thing grabs you so hard you can't move on: 被XX硬控了.",
+   "slang": true
+  },
+  {
+   "hz": "安排",
+   "py": "ānpái",
+   "en": "arrangement; plan"
+  },
+  {
+   "hz": "表",
+   "py": "biǎo",
+   "en": ""
+  },
+  {
+   "hz": "真",
+   "py": "zhēn",
+   "en": ""
+  }
+ ],
+ "sentences": [
+  {
+   "hz": "李说“周末去哪儿？这部戏硬控我到三点。”",
+   "py": "Lǐ shuō “zhōumò qù nǎr? zhè bù xì yìng kòng wǒ dào sān diǎn.”",
+   "en": "Li said, “Where are we going this weekend? This show had me hooked until three.”",
+   "audio": "ce64ad2a8d3d.mp3",
+   "words": [
+    {
+     "hz": "李",
+     "py": "Lǐ"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "周末",
+     "py": "zhōumò"
+    },
+    {
+     "hz": "去",
+     "py": "qù"
+    },
+    {
+     "hz": "哪儿",
+     "py": "nǎr"
+    },
+    {
+     "hz": "这",
+     "py": "zhè"
+    },
+    {
+     "hz": "部",
+     "py": "bù"
+    },
+    {
+     "hz": "戏",
+     "py": "xì"
+    },
+    {
+     "hz": "硬控",
+     "py": "yìng kòng"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "到",
+     "py": "dào"
+    },
+    {
+     "hz": "三",
+     "py": "sān"
+    },
+    {
+     "hz": "点",
+     "py": "diǎn"
+    }
+   ]
+  },
+  {
+   "hz": "周说“我今天好多工作，老板还要我看表。”",
+   "py": "Zhōu shuō “wǒ jīntiān hǎoduō gōngzuò, lǎobǎn hái yào wǒ kàn biǎo.”",
+   "en": "Zhou said, “I have tons of work today, and the boss still wants me to check spreadsheets.”",
+   "audio": "b0d1dcc5380b.mp3",
+   "words": [
+    {
+     "hz": "周",
+     "py": "Zhōu"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "今天",
+     "py": "jīntiān"
+    },
+    {
+     "hz": "好多",
+     "py": "hǎoduō"
+    },
+    {
+     "hz": "工作",
+     "py": "gōngzuò"
+    },
+    {
+     "hz": "老板",
+     "py": "lǎobǎn"
+    },
+    {
+     "hz": "还要",
+     "py": "hái yào"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "看",
+     "py": "kàn"
+    },
+    {
+     "hz": "表",
+     "py": "biǎo"
+    }
+   ]
+  },
+  {
+   "hz": "李说“我有邪修做法，先喝水吃饭，脑子就亮了。”",
+   "py": "Lǐ shuō “wǒ yǒu xié xiū zuòfǎ, xiān hē shuǐ chī fàn, nǎozi jiù liàng le.”",
+   "en": "Li said, “I have an unorthodox hack: drink water and eat first, and my brain lights up.”",
+   "audio": "432710213c7d.mp3",
+   "words": [
+    {
+     "hz": "李",
+     "py": "Lǐ"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "有",
+     "py": "yǒu"
+    },
+    {
+     "hz": "邪修",
+     "py": "xié xiū"
+    },
+    {
+     "hz": "做法",
+     "py": "zuòfǎ"
+    },
+    {
+     "hz": "先",
+     "py": "xiān"
+    },
+    {
+     "hz": "喝水",
+     "py": "hē shuǐ"
+    },
+    {
+     "hz": "吃饭",
+     "py": "chī fàn"
+    },
+    {
+     "hz": "脑子",
+     "py": "nǎozi"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "亮了",
+     "py": "liàng le"
+    }
+   ]
+  },
+  {
+   "hz": "周说“这算休息吧？听着真有用。”",
+   "py": "Zhōu shuō “zhè suàn xiūxi ba? tīngzhe zhēn yǒuyòng.”",
+   "en": "Zhou said, “That counts as a break, right? Sounds like it really works.”",
+   "audio": "6e0eb7323f93.mp3",
+   "words": [
+    {
+     "hz": "周",
+     "py": "Zhōu"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "这",
+     "py": "zhè"
+    },
+    {
+     "hz": "算",
+     "py": "suàn"
+    },
+    {
+     "hz": "休息",
+     "py": "xiūxi"
+    },
+    {
+     "hz": "吧",
+     "py": "ba"
+    },
+    {
+     "hz": "听着",
+     "py": "tīngzhe"
+    },
+    {
+     "hz": "真",
+     "py": "zhēn"
+    },
+    {
+     "hz": "有用",
+     "py": "yǒuyòng"
+    }
+   ]
+  },
+  {
+   "hz": "李说“那家店发的话真有活人感，不冷。”",
+   "py": "Lǐ shuō “nà jiā diàn fā de huà zhēn yǒu huó rén gǎn, bù lěng.”",
+   "en": "Li said, “What that shop posts really has a real-person feel—not cold.”",
+   "audio": "b6272c7e802d.mp3",
+   "words": [
+    {
+     "hz": "李",
+     "py": "Lǐ"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "那家店",
+     "py": "nà jiā diàn"
+    },
+    {
+     "hz": "发",
+     "py": "fā"
+    },
+    {
+     "hz": "的",
+     "py": "de"
+    },
+    {
+     "hz": "话",
+     "py": "huà"
+    },
+    {
+     "hz": "真",
+     "py": "zhēn"
+    },
+    {
+     "hz": "有",
+     "py": "yǒu"
+    },
+    {
+     "hz": "活人感",
+     "py": "huó rén gǎn"
+    },
+    {
+     "hz": "不",
+     "py": "bù"
+    },
+    {
+     "hz": "冷",
+     "py": "lěng"
+    }
+   ]
+  },
+  {
+   "hz": "周说“周末先吃饭？谁先到谁先点菜。”",
+   "py": "Zhōu shuō “zhōumò xiān chīfàn? shéi xiān dào shéi xiān diǎn cài.”",
+   "en": "Zhou said, “Dinner first this weekend? Whoever gets there first can order first.”",
+   "audio": "a3560d73d3dc.mp3",
+   "words": [
+    {
+     "hz": "周",
+     "py": "Zhōu"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "周末",
+     "py": "zhōumò"
+    },
+    {
+     "hz": "先",
+     "py": "xiān"
+    },
+    {
+     "hz": "吃饭",
+     "py": "chīfàn"
+    },
+    {
+     "hz": "谁",
+     "py": "shéi"
+    },
+    {
+     "hz": "先",
+     "py": "xiān"
+    },
+    {
+     "hz": "到",
+     "py": "dào"
+    },
+    {
+     "hz": "谁",
+     "py": "shéi"
+    },
+    {
+     "hz": "先",
+     "py": "xiān"
+    },
+    {
+     "hz": "点菜",
+     "py": "diǎn cài"
+    }
+   ]
+  },
+  {
+   "hz": "邪修、活人感、硬控。",
+   "py": "xié xiū, huó rén gǎn, yìng kòng.",
+   "en": "Slang recap: 邪修 = an unorthodox shortcut or hack that weirdly works; 活人感 = a real-person feel; genuine, unscripted; 硬控 = to completely hook, to have someone transfixed",
+   "audio": "e1d603a84488.mp3",
+   "words": [
+    {
+     "hz": "邪修",
+     "py": "xié xiū"
+    },
+    {
+     "hz": "活人感",
+     "py": "huó rén gǎn"
+    },
+    {
+     "hz": "硬控",
+     "py": "yìng kòng"
+    }
+   ],
+   "recap": true
+  }
+ ]
+}
