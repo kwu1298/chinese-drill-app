@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-17",
+ "kind": "chengyu",
+ "title_py": "sài wēng shī mǎ",
+ "title_hz": "塞翁失马",
+ "tale": {
+  "hz": "塞翁失马",
+  "py": "sài wēng shī mǎ",
+  "en": "A loss can turn out to be a blessing (塞翁失马，焉知非福).",
+  "literal": "the old man at the frontier loses his horse"
+ },
+ "new": [
+  {
+   "hz": "塞翁失马",
+   "py": "sài wēng shī mǎ",
+   "en": "A loss can turn out to be a blessing (塞翁失马，焉知非福).",
+   "literal": "the old man at the frontier loses his horse"
+  },
+  {
+   "hz": "掉下",
+   "py": "diào xià",
+   "en": "to fall down"
+  },
+  {
+   "hz": "腿",
+   "py": "tuǐ",
+   "en": "leg"
+  },
+  {
+   "hz": "断了",
+   "py": "duàn le",
+   "en": "was broken"
+  }
+ ],
+ "sentences": [
+  {
+   "hz": "从前，边地有一个塞翁。",
+   "py": "Cóngqián, biāndì yǒu yí ge sài wēng",
+   "en": "Long ago, there was an old man named Sai Weng at the frontier",
+   "audio": "121d99bb74ea.mp3",
+   "words": [
+    {
+     "hz": "从前",
+     "py": "cóngqián"
+    },
+    {
+     "hz": "边地",
+     "py": "biāndì"
+    },
+    {
+     "hz": "有",
+     "py": "yǒu"
+    },
+    {
+     "hz": "一个",
+     "py": "yí ge"
+    },
+    {
+     "hz": "塞翁",
+     "py": "sài wēng"
+    }
+   ]
+  },
+  {
+   "hz": "一天，他的马不见了，边地的人来问他，他说，可能是好事。",
+   "py": "Yì tiān, tā de mǎ bú jiàn le, biāndì de rén lái wèn tā, tā shuō, kěnéng shì hǎoshì",
+   "en": "One day, his horse disappeared People at the frontier came to ask him, but he said it might be good luck",
+   "audio": "24cd7effe1e9.mp3",
+   "words": [
+    {
+     "hz": "一天",
+     "py": "yì tiān"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "的",
+     "py": "de"
+    },
+    {
+     "hz": "马",
+     "py": "mǎ"
+    },
+    {
+     "hz": "不见",
+     "py": "bú jiàn"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    },
+    {
+     "hz": "边地",
+     "py": "biāndì"
+    },
+    {
+     "hz": "的",
+     "py": "de"
+    },
+    {
+     "hz": "人",
+     "py": "rén"
+    },
+    {
+     "hz": "来",
+     "py": "lái"
+    },
+    {
+     "hz": "问",
+     "py": "wèn"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "可能",
+     "py": "kěnéng"
+    },
+    {
+     "hz": "是",
+     "py": "shì"
+    },
+    {
+     "hz": "好事",
+     "py": "hǎoshì"
+    }
+   ]
+  },
+  {
+   "hz": "几天后，马回来了，还带来好马。",
+   "py": "Jǐ tiān hòu, mǎ huí lái le, hái dài lái hǎo mǎ",
+   "en": "A few days later, the horse came back and brought a fine horse with it",
+   "audio": "88e4d1d9a8d3.mp3",
+   "words": [
+    {
+     "hz": "几天后",
+     "py": "jǐ tiān hòu"
+    },
+    {
+     "hz": "马",
+     "py": "mǎ"
+    },
+    {
+     "hz": "回来了",
+     "py": "huí lái le"
+    },
+    {
+     "hz": "还",
+     "py": "hái"
+    },
+    {
+     "hz": "带来",
+     "py": "dài lái"
+    },
+    {
+     "hz": "好马",
+     "py": "hǎo mǎ"
+    }
+   ]
+  },
+  {
+   "hz": "塞翁说，这也可能不是好事。",
+   "py": "Sài wēng shuō, zhè yě kěnéng bú shì hǎoshì",
+   "en": "Sai Weng said this might not be good luck either",
+   "audio": "74a0a6e3a6d2.mp3",
+   "words": [
+    {
+     "hz": "塞翁",
+     "py": "sài wēng"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "这",
+     "py": "zhè"
+    },
+    {
+     "hz": "也",
+     "py": "yě"
+    },
+    {
+     "hz": "可能",
+     "py": "kěnéng"
+    },
+    {
+     "hz": "不是",
+     "py": "bú shì"
+    },
+    {
+     "hz": "好事",
+     "py": "hǎoshì"
+    }
+   ]
+  },
+  {
+   "hz": "他的儿子爱马，多在马上，后来从马上掉下，腿断了。",
+   "py": "Tā de érzi ài mǎ, duō zài mǎ shàng, hòulái cóng mǎ shàng diào xià, tuǐ duàn le",
+   "en": "His son loved horses and often rode One day, he fell from the horse and broke his leg",
+   "audio": "3f0a5855223c.mp3",
+   "words": [
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "的",
+     "py": "de"
+    },
+    {
+     "hz": "儿子",
+     "py": "érzi"
+    },
+    {
+     "hz": "爱马",
+     "py": "ài mǎ"
+    },
+    {
+     "hz": "多",
+     "py": "duō"
+    },
+    {
+     "hz": "在",
+     "py": "zài"
+    },
+    {
+     "hz": "马上",
+     "py": "mǎ shàng"
+    },
+    {
+     "hz": "后来",
+     "py": "hòulái"
+    },
+    {
+     "hz": "从",
+     "py": "cóng"
+    },
+    {
+     "hz": "马上",
+     "py": "mǎ shàng"
+    },
+    {
+     "hz": "掉下",
+     "py": "diào xià"
+    },
+    {
+     "hz": "腿",
+     "py": "tuǐ"
+    },
+    {
+     "hz": "断了",
+     "py": "duàn le"
+    }
+   ]
+  },
+  {
+   "hz": "塞翁说，这也可能是好事。",
+   "py": "Sài wēng shuō, zhè yě kěnéng shì hǎoshì",
+   "en": "Sai Weng said this might be good luck too",
+   "audio": "0a5af24b5e3d.mp3",
+   "words": [
+    {
+     "hz": "塞翁",
+     "py": "sài wēng"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "这",
+     "py": "zhè"
+    },
+    {
+     "hz": "也",
+     "py": "yě"
+    },
+    {
+     "hz": "可能",
+     "py": "kěnéng"
+    },
+    {
+     "hz": "是",
+     "py": "shì"
+    },
+    {
+     "hz": "好事",
+     "py": "hǎoshì"
+    }
+   ]
+  },
+  {
+   "hz": "后来战事来了，大多的人去军中作战，没回来，他的儿子因为腿断了，不能去。",
+   "py": "Hòulái zhànshì lái le, dàduō de rén qù jūn zhōng zuòzhàn, méi huí lái, tā de érzi yīnwèi tuǐ duàn le, bù néng qù",
+   "en": "Later, war came Most people went to fight and did not return, but his son could not go because his leg was broken",
+   "audio": "25d23a443666.mp3",
+   "words": [
+    {
+     "hz": "后来",
+     "py": "hòulái"
+    },
+    {
+     "hz": "战事",
+     "py": "zhànshì"
+    },
+    {
+     "hz": "来了",
+     "py": "lái le"
+    },
+    {
+     "hz": "大多",
+     "py": "dàduō"
+    },
+    {
+     "hz": "的",
+     "py": "de"
+    },
+    {
+     "hz": "人",
+     "py": "rén"
+    },
+    {
+     "hz": "去",
+     "py": "qù"
+    },
+    {
+     "hz": "军中",
+     "py": "jūn zhōng"
+    },
+    {
+     "hz": "作战",
+     "py": "zuòzhàn"
+    },
+    {
+     "hz": "没回来",
+     "py": "méi huí lái"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "的",
+     "py": "de"
+    },
+    {
+     "hz": "儿子",
+     "py": "érzi"
+    },
+    {
+     "hz": "因为",
+     "py": "yīnwèi"
+    },
+    {
+     "hz": "腿",
+     "py": "tuǐ"
+    },
+    {
+     "hz": "断了",
+     "py": "duàn le"
+    },
+    {
+     "hz": "不能",
+     "py": "bù néng"
+    },
+    {
+     "hz": "去",
+     "py": "qù"
+    }
+   ]
+  },
+  {
+   "hz": "今天，塞翁失马是说，失去也可能是好事。",
+   "py": "Jīntiān, sài wēng shī mǎ shì shuō, shīqù yě kěnéng shì hǎoshì",
+   "en": "Today, 塞翁失马 means that a loss can turn out to be a blessing",
+   "audio": "86bcc688fa1a.mp3",
+   "words": [
+    {
+     "hz": "今天",
+     "py": "jīntiān"
+    },
+    {
+     "hz": "塞翁失马",
+     "py": "sài wēng shī mǎ"
+    },
+    {
+     "hz": "是说",
+     "py": "shì shuō"
+    },
+    {
+     "hz": "失去",
+     "py": "shīqù"
+    },
+    {
+     "hz": "也",
+     "py": "yě"
+    },
+    {
+     "hz": "可能",
+     "py": "kěnéng"
+    },
+    {
+     "hz": "是",
+     "py": "shì"
+    },
+    {
+     "hz": "好事",
+     "py": "hǎoshì"
+    }
+   ],
+   "moral": true
+  }
+ ]
+}

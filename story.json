@@ -1,383 +1,245 @@
 {
- "date": "2026-12-16",
- "kind": "slang",
- "title_py": "zhōumò ānpái",
- "title_hz": "周末安排",
- "new": [
-  {
-   "hz": "邪修",
-   "py": "xié xiū",
-   "en": "an unorthodox shortcut or hack that weirdly works",
-   "note": "From xianxia novels (heterodox cultivation). Now used half-admiringly for odd but effective methods in cooking, study or work: 邪修做法, 万物皆可邪修.",
-   "slang": true
-  },
-  {
-   "hz": "活人感",
-   "py": "huó rén gǎn",
-   "en": "a real-person feel; genuine, unscripted",
-   "note": "Praise for someone or something that feels authentically human (a blogger, a brand, an official account), the opposite of scripted or robotic (人机感).",
-   "slang": true
-  },
-  {
-   "hz": "硬控",
-   "py": "yìng kòng",
-   "en": "to completely hook, to have someone transfixed",
-   "note": "From games (a hard-control stun). Now used when a song, show or cute thing grabs you so hard you can't move on: 被XX硬控了.",
-   "slang": true
-  },
-  {
-   "hz": "安排",
-   "py": "ānpái",
-   "en": "arrangement; plan"
-  },
-  {
-   "hz": "表",
-   "py": "biǎo",
-   "en": ""
-  },
-  {
-   "hz": "真",
-   "py": "zhēn",
-   "en": ""
-  }
- ],
+ "date": "2026-12-18",
+ "kind": "scene",
+ "title_py": "Shí diǎn jiù shuì",
+ "title_hz": "十点就睡",
+ "chapter": "b3-12",
  "sentences": [
   {
-   "hz": "李说“周末去哪儿？这部戏硬控我到三点。”",
-   "py": "Lǐ shuō “zhōumò qù nǎr? zhè bù xì yìng kòng wǒ dào sān diǎn.”",
-   "en": "Li said, “Where are we going this weekend? This show had me hooked until three.”",
-   "audio": "ce64ad2a8d3d.mp3",
+   "hz": "今天太阳从西边出来了吗？",
+   "py": "Jīntiān tàiyáng cóng xībiān chūlái le ma？",
+   "en": "Did the sun rise in the west today?",
+   "audio": "5600a9360d5d.mp3",
    "words": [
-    {
-     "hz": "李",
-     "py": "Lǐ"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    },
-    {
-     "hz": "周末",
-     "py": "zhōumò"
-    },
-    {
-     "hz": "去",
-     "py": "qù"
-    },
-    {
-     "hz": "哪儿",
-     "py": "nǎr"
-    },
-    {
-     "hz": "这",
-     "py": "zhè"
-    },
-    {
-     "hz": "部",
-     "py": "bù"
-    },
-    {
-     "hz": "戏",
-     "py": "xì"
-    },
-    {
-     "hz": "硬控",
-     "py": "yìng kòng"
-    },
-    {
-     "hz": "我",
-     "py": "wǒ"
-    },
-    {
-     "hz": "到",
-     "py": "dào"
-    },
-    {
-     "hz": "三",
-     "py": "sān"
-    },
-    {
-     "hz": "点",
-     "py": "diǎn"
-    }
-   ]
-  },
-  {
-   "hz": "周说“我今天好多工作，老板还要我看表。”",
-   "py": "Zhōu shuō “wǒ jīntiān hǎoduō gōngzuò, lǎobǎn hái yào wǒ kàn biǎo.”",
-   "en": "Zhou said, “I have tons of work today, and the boss still wants me to check spreadsheets.”",
-   "audio": "b0d1dcc5380b.mp3",
-   "words": [
-    {
-     "hz": "周",
-     "py": "Zhōu"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    },
-    {
-     "hz": "我",
-     "py": "wǒ"
-    },
     {
      "hz": "今天",
      "py": "jīntiān"
     },
     {
-     "hz": "好多",
-     "py": "hǎoduō"
+     "hz": "太阳",
+     "py": "tàiyáng"
     },
     {
-     "hz": "工作",
-     "py": "gōngzuò"
+     "hz": "从",
+     "py": "cóng"
     },
     {
-     "hz": "老板",
-     "py": "lǎobǎn"
+     "hz": "西边",
+     "py": "xībiān"
     },
     {
-     "hz": "还要",
-     "py": "hái yào"
+     "hz": "出来",
+     "py": "chūlái"
     },
     {
-     "hz": "我",
-     "py": "wǒ"
+     "hz": "了",
+     "py": "le"
     },
     {
-     "hz": "看",
-     "py": "kàn"
-    },
-    {
-     "hz": "表",
-     "py": "biǎo"
+     "hz": "吗",
+     "py": "ma"
     }
    ]
   },
   {
-   "hz": "李说“我有邪修做法，先喝水吃饭，脑子就亮了。”",
-   "py": "Lǐ shuō “wǒ yǒu xié xiū zuòfǎ, xiān hē shuǐ chī fàn, nǎozi jiù liàng le.”",
-   "en": "Li said, “I have an unorthodox hack: drink water and eat first, and my brain lights up.”",
-   "audio": "432710213c7d.mp3",
+   "hz": "妈妈发现我十点就睡了。",
+   "py": "Māma fāxiàn wǒ shí diǎn jiù shuì le。",
+   "en": "Mom noticed that I had already gone to bed at ten.",
+   "audio": "be0be76e780f.mp3",
    "words": [
     {
-     "hz": "李",
-     "py": "Lǐ"
+     "hz": "妈妈",
+     "py": "māma"
     },
     {
-     "hz": "说",
-     "py": "shuō"
+     "hz": "发现",
+     "py": "fāxiàn"
     },
     {
      "hz": "我",
      "py": "wǒ"
     },
     {
-     "hz": "有",
-     "py": "yǒu"
-    },
-    {
-     "hz": "邪修",
-     "py": "xié xiū"
-    },
-    {
-     "hz": "做法",
-     "py": "zuòfǎ"
-    },
-    {
-     "hz": "先",
-     "py": "xiān"
-    },
-    {
-     "hz": "喝水",
-     "py": "hē shuǐ"
-    },
-    {
-     "hz": "吃饭",
-     "py": "chī fàn"
-    },
-    {
-     "hz": "脑子",
-     "py": "nǎozi"
+     "hz": "十点",
+     "py": "shí diǎn"
     },
     {
      "hz": "就",
      "py": "jiù"
     },
     {
-     "hz": "亮了",
-     "py": "liàng le"
+     "hz": "睡",
+     "py": "shuì"
+    },
+    {
+     "hz": "了",
+     "py": "le"
     }
    ]
   },
   {
-   "hz": "周说“这算休息吧？听着真有用。”",
-   "py": "Zhōu shuō “zhè suàn xiūxi ba? tīngzhe zhēn yǒuyòng.”",
-   "en": "Zhou said, “That counts as a break, right? Sounds like it really works.”",
-   "audio": "6e0eb7323f93.mp3",
+   "hz": "我说，明天八点前要到公司，老板生气了。",
+   "py": "Wǒ shuō，míngtiān bā diǎn qián yào dào gōngsī，lǎobǎn shēngqì le。",
+   "en": "I said that I had to get to the company before eight tomorrow, and the boss was angry.",
+   "audio": "e1e916789efc.mp3",
    "words": [
     {
-     "hz": "周",
-     "py": "Zhōu"
+     "hz": "我",
+     "py": "wǒ"
     },
     {
      "hz": "说",
      "py": "shuō"
     },
     {
-     "hz": "这",
-     "py": "zhè"
+     "hz": "明天",
+     "py": "míngtiān"
     },
     {
-     "hz": "算",
-     "py": "suàn"
+     "hz": "八点",
+     "py": "bā diǎn"
     },
     {
-     "hz": "休息",
-     "py": "xiūxi"
+     "hz": "前",
+     "py": "qián"
     },
     {
-     "hz": "吧",
-     "py": "ba"
-    },
-    {
-     "hz": "听着",
-     "py": "tīngzhe"
-    },
-    {
-     "hz": "真",
-     "py": "zhēn"
-    },
-    {
-     "hz": "有用",
-     "py": "yǒuyòng"
-    }
-   ]
-  },
-  {
-   "hz": "李说“那家店发的话真有活人感，不冷。”",
-   "py": "Lǐ shuō “nà jiā diàn fā de huà zhēn yǒu huó rén gǎn, bù lěng.”",
-   "en": "Li said, “What that shop posts really has a real-person feel—not cold.”",
-   "audio": "b6272c7e802d.mp3",
-   "words": [
-    {
-     "hz": "李",
-     "py": "Lǐ"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    },
-    {
-     "hz": "那家店",
-     "py": "nà jiā diàn"
-    },
-    {
-     "hz": "发",
-     "py": "fā"
-    },
-    {
-     "hz": "的",
-     "py": "de"
-    },
-    {
-     "hz": "话",
-     "py": "huà"
-    },
-    {
-     "hz": "真",
-     "py": "zhēn"
-    },
-    {
-     "hz": "有",
-     "py": "yǒu"
-    },
-    {
-     "hz": "活人感",
-     "py": "huó rén gǎn"
-    },
-    {
-     "hz": "不",
-     "py": "bù"
-    },
-    {
-     "hz": "冷",
-     "py": "lěng"
-    }
-   ]
-  },
-  {
-   "hz": "周说“周末先吃饭？谁先到谁先点菜。”",
-   "py": "Zhōu shuō “zhōumò xiān chīfàn? shéi xiān dào shéi xiān diǎn cài.”",
-   "en": "Zhou said, “Dinner first this weekend? Whoever gets there first can order first.”",
-   "audio": "a3560d73d3dc.mp3",
-   "words": [
-    {
-     "hz": "周",
-     "py": "Zhōu"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    },
-    {
-     "hz": "周末",
-     "py": "zhōumò"
-    },
-    {
-     "hz": "先",
-     "py": "xiān"
-    },
-    {
-     "hz": "吃饭",
-     "py": "chīfàn"
-    },
-    {
-     "hz": "谁",
-     "py": "shéi"
-    },
-    {
-     "hz": "先",
-     "py": "xiān"
+     "hz": "要",
+     "py": "yào"
     },
     {
      "hz": "到",
      "py": "dào"
     },
     {
-     "hz": "谁",
-     "py": "shéi"
+     "hz": "公司",
+     "py": "gōngsī"
     },
     {
-     "hz": "先",
-     "py": "xiān"
+     "hz": "老板",
+     "py": "lǎobǎn"
     },
     {
-     "hz": "点菜",
-     "py": "diǎn cài"
+     "hz": "生气",
+     "py": "shēngqì"
+    },
+    {
+     "hz": "了",
+     "py": "le"
     }
    ]
   },
   {
-   "hz": "邪修、活人感、硬控。",
-   "py": "xié xiū, huó rén gǎn, yìng kòng.",
-   "en": "Slang recap: 邪修 = an unorthodox shortcut or hack that weirdly works; 活人感 = a real-person feel; genuine, unscripted; 硬控 = to completely hook, to have someone transfixed",
-   "audio": "e1d603a84488.mp3",
+   "hz": "妈妈把我的衣服放进行李箱，又把饭和水给我。",
+   "py": "Māma bǎ wǒ de yīfu fàng jìn xínglǐxiāng，yòu bǎ fàn hé shuǐ gěi wǒ。",
+   "en": "Mom put my clothes in the suitcase, then gave me food and water.",
+   "audio": "b00aa718ae54.mp3",
    "words": [
     {
-     "hz": "邪修",
-     "py": "xié xiū"
+     "hz": "妈妈",
+     "py": "māma"
     },
     {
-     "hz": "活人感",
-     "py": "huó rén gǎn"
+     "hz": "把",
+     "py": "bǎ"
     },
     {
-     "hz": "硬控",
-     "py": "yìng kòng"
+     "hz": "我的",
+     "py": "wǒ de"
+    },
+    {
+     "hz": "衣服",
+     "py": "yīfu"
+    },
+    {
+     "hz": "放进",
+     "py": "fàng jìn"
+    },
+    {
+     "hz": "行李箱",
+     "py": "xínglǐxiāng"
+    },
+    {
+     "hz": "又",
+     "py": "yòu"
+    },
+    {
+     "hz": "把",
+     "py": "bǎ"
+    },
+    {
+     "hz": "饭",
+     "py": "fàn"
+    },
+    {
+     "hz": "和",
+     "py": "hé"
+    },
+    {
+     "hz": "水",
+     "py": "shuǐ"
+    },
+    {
+     "hz": "给",
+     "py": "gěi"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
     }
-   ],
-   "recap": true
+   ]
+  },
+  {
+   "hz": "她说，别生气，我把护照放在你的包里。",
+   "py": "Tā shuō，bié shēngqì，wǒ bǎ hùzhào fàng zài nǐ de bāo lǐ。",
+   "en": "She said, “Don't be angry, I put your passport in your bag.”",
+   "audio": "e635b85051e5.mp3",
+   "words": [
+    {
+     "hz": "她",
+     "py": "tā"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "别",
+     "py": "bié"
+    },
+    {
+     "hz": "生气",
+     "py": "shēngqì"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "把",
+     "py": "bǎ"
+    },
+    {
+     "hz": "护照",
+     "py": "hùzhào"
+    },
+    {
+     "hz": "放在",
+     "py": "fàng zài"
+    },
+    {
+     "hz": "你的",
+     "py": "nǐ de"
+    },
+    {
+     "hz": "包",
+     "py": "bāo"
+    },
+    {
+     "hz": "里",
+     "py": "lǐ"
+    }
+   ]
   }
  ]
 }
