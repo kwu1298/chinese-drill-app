@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-22",
+ "kind": "scene",
+ "title_py": "Zǎo diǎn shuì ba",
+ "title_hz": "早点睡吧",
+ "chapter": "b3-12",
+ "sentences": [
+  {
+   "hz": "今天太阳从西边出来了吗？",
+   "py": "Jīntiān tàiyáng cóng xībian chūlái le ma?",
+   "en": "Did the sun rise in the west today?",
+   "audio": "5600a9360d5d.mp3",
+   "words": [
+    {
+     "hz": "今天",
+     "py": "jīntiān"
+    },
+    {
+     "hz": "太阳",
+     "py": "tàiyáng"
+    },
+    {
+     "hz": "从",
+     "py": "cóng"
+    },
+    {
+     "hz": "西边",
+     "py": "xībian"
+    },
+    {
+     "hz": "出来",
+     "py": "chūlái"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    },
+    {
+     "hz": "吗",
+     "py": "ma"
+    }
+   ]
+  },
+  {
+   "hz": "小李以前十二点才睡，今天八点就睡了。",
+   "py": "Xiǎo Lǐ yǐqián shí’èr diǎn cái shuì, jīntiān bā diǎn jiù shuì le.",
+   "en": "Xiao Li used to sleep only at midnight, but today he went to bed at eight.",
+   "audio": "1bdd279d1c42.mp3",
+   "words": [
+    {
+     "hz": "小李",
+     "py": "Xiǎo Lǐ"
+    },
+    {
+     "hz": "以前",
+     "py": "yǐqián"
+    },
+    {
+     "hz": "十二点",
+     "py": "shí’èr diǎn"
+    },
+    {
+     "hz": "才",
+     "py": "cái"
+    },
+    {
+     "hz": "睡",
+     "py": "shuì"
+    },
+    {
+     "hz": "今天",
+     "py": "jīntiān"
+    },
+    {
+     "hz": "八点",
+     "py": "bā diǎn"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "睡",
+     "py": "shuì"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    }
+   ]
+  },
+  {
+   "hz": "妈妈问他怎么了，他说老板生气了，明天八点不到公司就不用来了。",
+   "py": "Māma wèn tā zěnme le, tā shuō lǎobǎn shēngqì le, míngtiān bā diǎn bú dào gōngsī jiù bù yòng lái le.",
+   "en": "His mother asked what was wrong. He said the boss was angry: if he was not at the company by eight tomorrow, he should not come anymore.",
+   "audio": "e2b90fbefadf.mp3",
+   "words": [
+    {
+     "hz": "妈妈",
+     "py": "māma"
+    },
+    {
+     "hz": "问",
+     "py": "wèn"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "怎么了",
+     "py": "zěnme le"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "老板",
+     "py": "lǎobǎn"
+    },
+    {
+     "hz": "生气",
+     "py": "shēngqì"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    },
+    {
+     "hz": "明天",
+     "py": "míngtiān"
+    },
+    {
+     "hz": "八点",
+     "py": "bā diǎn"
+    },
+    {
+     "hz": "不到",
+     "py": "bú dào"
+    },
+    {
+     "hz": "公司",
+     "py": "gōngsī"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "不用",
+     "py": "bù yòng"
+    },
+    {
+     "hz": "来了",
+     "py": "lái le"
+    }
+   ]
+  },
+  {
+   "hz": "妈妈把饭和水放进行李箱里，还说别生气。",
+   "py": "Māma bǎ fàn hé shuǐ fàng jìn xínglǐxiāng lǐ, hái shuō bié shēngqì.",
+   "en": "His mother put food and water into his suitcase and told him not to be angry.",
+   "audio": "0c0569db3a40.mp3",
+   "words": [
+    {
+     "hz": "妈妈",
+     "py": "māma"
+    },
+    {
+     "hz": "把",
+     "py": "bǎ"
+    },
+    {
+     "hz": "饭",
+     "py": "fàn"
+    },
+    {
+     "hz": "和",
+     "py": "hé"
+    },
+    {
+     "hz": "水",
+     "py": "shuǐ"
+    },
+    {
+     "hz": "放进",
+     "py": "fàng jìn"
+    },
+    {
+     "hz": "行李箱",
+     "py": "xínglǐxiāng"
+    },
+    {
+     "hz": "里",
+     "py": "lǐ"
+    },
+    {
+     "hz": "还",
+     "py": "hái"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "别生气",
+     "py": "bié shēngqì"
+    }
+   ]
+  },
+  {
+   "hz": "小李发现妈妈把照片放在包里，就放心地睡了。",
+   "py": "Xiǎo Lǐ fāxiàn māma bǎ zhàopiàn fàng zài bāo lǐ, jiù fàngxīn de shuì le.",
+   "en": "Xiao Li noticed that his mother had put a photo in his bag, so he went to sleep feeling at ease.",
+   "audio": "5c2b0ac2bfd8.mp3",
+   "words": [
+    {
+     "hz": "小李",
+     "py": "Xiǎo Lǐ"
+    },
+    {
+     "hz": "发现",
+     "py": "fāxiàn"
+    },
+    {
+     "hz": "妈妈",
+     "py": "māma"
+    },
+    {
+     "hz": "把",
+     "py": "bǎ"
+    },
+    {
+     "hz": "照片",
+     "py": "zhàopiàn"
+    },
+    {
+     "hz": "放在",
+     "py": "fàng zài"
+    },
+    {
+     "hz": "包里",
+     "py": "bāo lǐ"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "放心地",
+     "py": "fàngxīn de"
+    },
+    {
+     "hz": "睡",
+     "py": "shuì"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    }
+   ]
+  }
+ ]
+}

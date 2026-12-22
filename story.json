@@ -1,393 +1,269 @@
 {
- "date": "2026-12-21",
- "kind": "chengyu",
- "title_py": "wàng méi zhǐ kě",
- "title_hz": "望梅止渴",
- "tale": {
-  "hz": "望梅止渴",
-  "py": "wàng méi zhǐ kě",
-  "en": "Comforting yourself with hopes that are not real (yet).",
-  "literal": "quench thirst by thinking of plums"
- },
- "new": [
-  {
-   "hz": "望梅止渴",
-   "py": "wàng méi zhǐ kě",
-   "en": "Comforting yourself with hopes that are not real (yet).",
-   "literal": "quench thirst by thinking of plums"
-  },
-  {
-   "hz": "曹操",
-   "py": "Cáo Cāo",
-   "en": "Cao Cao"
-  },
-  {
-   "hz": "酸甜",
-   "py": "suān tián",
-   "en": "sweet and sour"
-  }
- ],
+ "date": "2026-12-22",
+ "kind": "scene",
+ "title_py": "Zǎo diǎn shuì ba",
+ "title_hz": "早点睡吧",
+ "chapter": "b3-12",
  "sentences": [
   {
-   "hz": "曹操带军在路上行，军中人都很渴，想喝水，可是一路没有水。",
-   "py": "Cáo Cāo dài jūn zài lù shàng xíng, jūn zhōng rén dōu hěn kě, xiǎng hē shuǐ, kěshì yí lù méi yǒu shuǐ.",
-   "en": "Cao Cao led his army along the road. Everyone was very thirsty and wanted water, but there was no water anywhere.",
-   "audio": "0dfb91c50769.mp3",
-   "words": [
-    {
-     "hz": "曹操",
-     "py": "Cáo Cāo"
-    },
-    {
-     "hz": "带",
-     "py": "dài"
-    },
-    {
-     "hz": "军",
-     "py": "jūn"
-    },
-    {
-     "hz": "在",
-     "py": "zài"
-    },
-    {
-     "hz": "路上",
-     "py": "lù shàng"
-    },
-    {
-     "hz": "行",
-     "py": "xíng"
-    },
-    {
-     "hz": "军中人",
-     "py": "jūn zhōng rén"
-    },
-    {
-     "hz": "都",
-     "py": "dōu"
-    },
-    {
-     "hz": "很",
-     "py": "hěn"
-    },
-    {
-     "hz": "渴",
-     "py": "kě"
-    },
-    {
-     "hz": "想",
-     "py": "xiǎng"
-    },
-    {
-     "hz": "喝水",
-     "py": "hē shuǐ"
-    },
-    {
-     "hz": "可是",
-     "py": "kěshì"
-    },
-    {
-     "hz": "一路",
-     "py": "yí lù"
-    },
-    {
-     "hz": "没有",
-     "py": "méi yǒu"
-    },
-    {
-     "hz": "水",
-     "py": "shuǐ"
-    }
-   ]
-  },
-  {
-   "hz": "他告诉大家，前面有大片梅树，树上有酸甜梅子。",
-   "py": "Tā gàosu dàjiā, qiánmiàn yǒu dà piàn méi shù, shù shàng yǒu suān tián méi zi.",
-   "en": "He told everyone that ahead there was a large grove of plum trees, with sweet and sour plums on them.",
-   "audio": "c11347a2e26e.mp3",
-   "words": [
-    {
-     "hz": "他",
-     "py": "tā"
-    },
-    {
-     "hz": "告诉",
-     "py": "gàosu"
-    },
-    {
-     "hz": "大家",
-     "py": "dàjiā"
-    },
-    {
-     "hz": "前面",
-     "py": "qiánmiàn"
-    },
-    {
-     "hz": "有",
-     "py": "yǒu"
-    },
-    {
-     "hz": "大片",
-     "py": "dà piàn"
-    },
-    {
-     "hz": "梅树",
-     "py": "méi shù"
-    },
-    {
-     "hz": "树上",
-     "py": "shù shàng"
-    },
-    {
-     "hz": "有",
-     "py": "yǒu"
-    },
-    {
-     "hz": "酸甜",
-     "py": "suān tián"
-    },
-    {
-     "hz": "梅子",
-     "py": "méi zi"
-    }
-   ]
-  },
-  {
-   "hz": "大家听了这话，口里有了水，都想吃梅子。",
-   "py": "Dàjiā tīng le zhè huà, kǒu lǐ yǒu le shuǐ, dōu xiǎng chī méi zi.",
-   "en": "After hearing this, their mouths watered, and they all wanted to eat plums.",
-   "audio": "ddb7b3e31740.mp3",
-   "words": [
-    {
-     "hz": "大家",
-     "py": "dàjiā"
-    },
-    {
-     "hz": "听了",
-     "py": "tīng le"
-    },
-    {
-     "hz": "这话",
-     "py": "zhè huà"
-    },
-    {
-     "hz": "口里",
-     "py": "kǒu lǐ"
-    },
-    {
-     "hz": "有了",
-     "py": "yǒu le"
-    },
-    {
-     "hz": "水",
-     "py": "shuǐ"
-    },
-    {
-     "hz": "都",
-     "py": "dōu"
-    },
-    {
-     "hz": "想",
-     "py": "xiǎng"
-    },
-    {
-     "hz": "吃",
-     "py": "chī"
-    },
-    {
-     "hz": "梅子",
-     "py": "méi zi"
-    }
-   ]
-  },
-  {
-   "hz": "他们就快快向前行，一直行到前面。",
-   "py": "Tāmen jiù kuài kuài xiàng qián xíng, yìzhí xíng dào qiánmiàn.",
-   "en": "They then marched quickly forward, continuing toward the front.",
-   "audio": "a987efa0b387.mp3",
-   "words": [
-    {
-     "hz": "他们",
-     "py": "tāmen"
-    },
-    {
-     "hz": "就",
-     "py": "jiù"
-    },
-    {
-     "hz": "快快",
-     "py": "kuài kuài"
-    },
-    {
-     "hz": "向前",
-     "py": "xiàng qián"
-    },
-    {
-     "hz": "行",
-     "py": "xíng"
-    },
-    {
-     "hz": "一直",
-     "py": "yìzhí"
-    },
-    {
-     "hz": "行到",
-     "py": "xíng dào"
-    },
-    {
-     "hz": "前面",
-     "py": "qiánmiàn"
-    }
-   ]
-  },
-  {
-   "hz": "后来，他们见到了水，大家都很高兴。",
-   "py": "Hòulái, tāmen jiàn dào le shuǐ, dàjiā dōu hěn gāoxìng.",
-   "en": "Later, they found water, and everyone was very happy.",
-   "audio": "220a0010bae3.mp3",
-   "words": [
-    {
-     "hz": "后来",
-     "py": "hòulái"
-    },
-    {
-     "hz": "他们",
-     "py": "tāmen"
-    },
-    {
-     "hz": "见到",
-     "py": "jiàn dào"
-    },
-    {
-     "hz": "了",
-     "py": "le"
-    },
-    {
-     "hz": "水",
-     "py": "shuǐ"
-    },
-    {
-     "hz": "大家",
-     "py": "dàjiā"
-    },
-    {
-     "hz": "都",
-     "py": "dōu"
-    },
-    {
-     "hz": "很",
-     "py": "hěn"
-    },
-    {
-     "hz": "高兴",
-     "py": "gāoxìng"
-    }
-   ]
-  },
-  {
-   "hz": "人们后来用“望梅止渴”说，用还没有的好事使自己好过。",
-   "py": "Rénmen hòulái yòng “wàng méi zhǐ kě” shuō, yòng hái méiyǒu de hǎo shì shǐ zìjǐ hǎo guò.",
-   "en": "Later, people used “望梅止渴” to describe using a good thing that does not yet exist to make yourself feel better.",
-   "audio": "bdcfc7b74e2e.mp3",
-   "words": [
-    {
-     "hz": "人们",
-     "py": "rénmen"
-    },
-    {
-     "hz": "后来",
-     "py": "hòulái"
-    },
-    {
-     "hz": "用",
-     "py": "yòng"
-    },
-    {
-     "hz": "望梅止渴",
-     "py": "wàng méi zhǐ kě"
-    },
-    {
-     "hz": "说",
-     "py": "shuō"
-    },
-    {
-     "hz": "用",
-     "py": "yòng"
-    },
-    {
-     "hz": "还没有",
-     "py": "hái méiyǒu"
-    },
-    {
-     "hz": "的",
-     "py": "de"
-    },
-    {
-     "hz": "好事",
-     "py": "hǎo shì"
-    },
-    {
-     "hz": "使",
-     "py": "shǐ"
-    },
-    {
-     "hz": "自己",
-     "py": "zìjǐ"
-    },
-    {
-     "hz": "好过",
-     "py": "hǎo guò"
-    }
-   ]
-  },
-  {
-   "hz": "今天，“望梅止渴”是用还没有的好事使自己好过。",
-   "py": "Jīntiān, “wàng méi zhǐ kě” shì yòng hái méiyǒu de hǎo shì shǐ zìjǐ hǎo guò.",
-   "en": "Today, “望梅止渴” means comforting yourself with hopes that are not real yet.",
-   "audio": "e3231bb944e1.mp3",
+   "hz": "今天太阳从西边出来了吗？",
+   "py": "Jīntiān tàiyáng cóng xībian chūlái le ma?",
+   "en": "Did the sun rise in the west today?",
+   "audio": "5600a9360d5d.mp3",
    "words": [
     {
      "hz": "今天",
      "py": "jīntiān"
     },
     {
-     "hz": "望梅止渴",
-     "py": "wàng méi zhǐ kě"
+     "hz": "太阳",
+     "py": "tàiyáng"
     },
     {
-     "hz": "是",
-     "py": "shì"
+     "hz": "从",
+     "py": "cóng"
     },
     {
-     "hz": "用",
-     "py": "yòng"
+     "hz": "西边",
+     "py": "xībian"
     },
     {
-     "hz": "还没有",
-     "py": "hái méiyǒu"
+     "hz": "出来",
+     "py": "chūlái"
     },
     {
-     "hz": "的",
-     "py": "de"
+     "hz": "了",
+     "py": "le"
     },
     {
-     "hz": "好事",
-     "py": "hǎo shì"
-    },
-    {
-     "hz": "使",
-     "py": "shǐ"
-    },
-    {
-     "hz": "自己",
-     "py": "zìjǐ"
-    },
-    {
-     "hz": "好过",
-     "py": "hǎo guò"
+     "hz": "吗",
+     "py": "ma"
     }
-   ],
-   "moral": true
+   ]
+  },
+  {
+   "hz": "小李以前十二点才睡，今天八点就睡了。",
+   "py": "Xiǎo Lǐ yǐqián shí’èr diǎn cái shuì, jīntiān bā diǎn jiù shuì le.",
+   "en": "Xiao Li used to sleep only at midnight, but today he went to bed at eight.",
+   "audio": "1bdd279d1c42.mp3",
+   "words": [
+    {
+     "hz": "小李",
+     "py": "Xiǎo Lǐ"
+    },
+    {
+     "hz": "以前",
+     "py": "yǐqián"
+    },
+    {
+     "hz": "十二点",
+     "py": "shí’èr diǎn"
+    },
+    {
+     "hz": "才",
+     "py": "cái"
+    },
+    {
+     "hz": "睡",
+     "py": "shuì"
+    },
+    {
+     "hz": "今天",
+     "py": "jīntiān"
+    },
+    {
+     "hz": "八点",
+     "py": "bā diǎn"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "睡",
+     "py": "shuì"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    }
+   ]
+  },
+  {
+   "hz": "妈妈问他怎么了，他说老板生气了，明天八点不到公司就不用来了。",
+   "py": "Māma wèn tā zěnme le, tā shuō lǎobǎn shēngqì le, míngtiān bā diǎn bú dào gōngsī jiù bù yòng lái le.",
+   "en": "His mother asked what was wrong. He said the boss was angry: if he was not at the company by eight tomorrow, he should not come anymore.",
+   "audio": "e2b90fbefadf.mp3",
+   "words": [
+    {
+     "hz": "妈妈",
+     "py": "māma"
+    },
+    {
+     "hz": "问",
+     "py": "wèn"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "怎么了",
+     "py": "zěnme le"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "老板",
+     "py": "lǎobǎn"
+    },
+    {
+     "hz": "生气",
+     "py": "shēngqì"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    },
+    {
+     "hz": "明天",
+     "py": "míngtiān"
+    },
+    {
+     "hz": "八点",
+     "py": "bā diǎn"
+    },
+    {
+     "hz": "不到",
+     "py": "bú dào"
+    },
+    {
+     "hz": "公司",
+     "py": "gōngsī"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "不用",
+     "py": "bù yòng"
+    },
+    {
+     "hz": "来了",
+     "py": "lái le"
+    }
+   ]
+  },
+  {
+   "hz": "妈妈把饭和水放进行李箱里，还说别生气。",
+   "py": "Māma bǎ fàn hé shuǐ fàng jìn xínglǐxiāng lǐ, hái shuō bié shēngqì.",
+   "en": "His mother put food and water into his suitcase and told him not to be angry.",
+   "audio": "0c0569db3a40.mp3",
+   "words": [
+    {
+     "hz": "妈妈",
+     "py": "māma"
+    },
+    {
+     "hz": "把",
+     "py": "bǎ"
+    },
+    {
+     "hz": "饭",
+     "py": "fàn"
+    },
+    {
+     "hz": "和",
+     "py": "hé"
+    },
+    {
+     "hz": "水",
+     "py": "shuǐ"
+    },
+    {
+     "hz": "放进",
+     "py": "fàng jìn"
+    },
+    {
+     "hz": "行李箱",
+     "py": "xínglǐxiāng"
+    },
+    {
+     "hz": "里",
+     "py": "lǐ"
+    },
+    {
+     "hz": "还",
+     "py": "hái"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "别生气",
+     "py": "bié shēngqì"
+    }
+   ]
+  },
+  {
+   "hz": "小李发现妈妈把照片放在包里，就放心地睡了。",
+   "py": "Xiǎo Lǐ fāxiàn māma bǎ zhàopiàn fàng zài bāo lǐ, jiù fàngxīn de shuì le.",
+   "en": "Xiao Li noticed that his mother had put a photo in his bag, so he went to sleep feeling at ease.",
+   "audio": "5c2b0ac2bfd8.mp3",
+   "words": [
+    {
+     "hz": "小李",
+     "py": "Xiǎo Lǐ"
+    },
+    {
+     "hz": "发现",
+     "py": "fāxiàn"
+    },
+    {
+     "hz": "妈妈",
+     "py": "māma"
+    },
+    {
+     "hz": "把",
+     "py": "bǎ"
+    },
+    {
+     "hz": "照片",
+     "py": "zhàopiàn"
+    },
+    {
+     "hz": "放在",
+     "py": "fàng zài"
+    },
+    {
+     "hz": "包里",
+     "py": "bāo lǐ"
+    },
+    {
+     "hz": "就",
+     "py": "jiù"
+    },
+    {
+     "hz": "放心地",
+     "py": "fàngxīn de"
+    },
+    {
+     "hz": "睡",
+     "py": "shuì"
+    },
+    {
+     "hz": "了",
+     "py": "le"
+    }
+   ]
   }
  ]
 }
