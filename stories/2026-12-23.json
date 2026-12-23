@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-23",
+ "kind": "parable",
+ "title_py": "bá miáo zhù zhǎng",
+ "title_hz": "拔苗助长",
+ "tale": {
+  "hz": "拔苗助长",
+  "py": "bá miáo zhù zhǎng",
+  "en": "Spoiling things by impatience; trying to rush what needs time.",
+  "literal": "pull up seedlings to help them grow"
+ },
+ "new": [
+  {
+   "hz": "拔苗助长",
+   "py": "bá miáo zhù zhǎng",
+   "en": "Spoiling things by impatience; trying to rush what needs time.",
+   "literal": "pull up seedlings to help them grow"
+  },
+  {
+   "hz": "很累",
+   "py": "hěn lèi",
+   "en": "very tired"
+  },
+  {
+   "hz": "枯了",
+   "py": "kū le",
+   "en": "withered"
+  },
+  {
+   "hz": "要等",
+   "py": "yào děng",
+   "en": "must wait"
+  }
+ ],
+ "sentences": [
+  {
+   "hz": "一人见地中苗长得不快，很想苗快长。",
+   "py": "Yī rén jiàn dì zhōng miáo zhǎng de bù kuài hěn xiǎng miáo kuài zhǎng",
+   "en": "A man saw that the seedlings in the ground were not growing fast and wanted them to grow quickly",
+   "audio": "2fc71e7155f4.mp3",
+   "words": [
+    {
+     "hz": "一人",
+     "py": "yī rén"
+    },
+    {
+     "hz": "见",
+     "py": "jiàn"
+    },
+    {
+     "hz": "地中",
+     "py": "dì zhōng"
+    },
+    {
+     "hz": "苗",
+     "py": "miáo"
+    },
+    {
+     "hz": "长得",
+     "py": "zhǎng de"
+    },
+    {
+     "hz": "不快",
+     "py": "bù kuài"
+    },
+    {
+     "hz": "很想",
+     "py": "hěn xiǎng"
+    },
+    {
+     "hz": "苗",
+     "py": "miáo"
+    },
+    {
+     "hz": "快长",
+     "py": "kuài zhǎng"
+    }
+   ]
+  },
+  {
+   "hz": "一日，他到地中，把苗一一向上拔了一点。",
+   "py": "Yī rì tā dào dì zhōng bǎ miáo yī yī xiàng shàng bá le yì diǎn",
+   "en": "One day he went to the ground and pulled each seedling upward a little",
+   "audio": "ff03cc1bd9cc.mp3",
+   "words": [
+    {
+     "hz": "一日",
+     "py": "yī rì"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "到",
+     "py": "dào"
+    },
+    {
+     "hz": "地中",
+     "py": "dì zhōng"
+    },
+    {
+     "hz": "把",
+     "py": "bǎ"
+    },
+    {
+     "hz": "苗",
+     "py": "miáo"
+    },
+    {
+     "hz": "一一",
+     "py": "yī yī"
+    },
+    {
+     "hz": "向上",
+     "py": "xiàng shàng"
+    },
+    {
+     "hz": "拔了",
+     "py": "bá le"
+    },
+    {
+     "hz": "一点",
+     "py": "yì diǎn"
+    }
+   ]
+  },
+  {
+   "hz": "回家时，他很累，对家人说“我帮苗长大了”。",
+   "py": "Huí jiā shí tā hěn lèi duì jiā rén shuō wǒ bāng miáo zhǎng dà le",
+   "en": "When he returned home he was very tired and told his family I helped the seedlings grow big",
+   "audio": "645e9964f030.mp3",
+   "words": [
+    {
+     "hz": "回家时",
+     "py": "huí jiā shí"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "很累",
+     "py": "hěn lèi"
+    },
+    {
+     "hz": "对",
+     "py": "duì"
+    },
+    {
+     "hz": "家人",
+     "py": "jiā rén"
+    },
+    {
+     "hz": "说",
+     "py": "shuō"
+    },
+    {
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "帮",
+     "py": "bāng"
+    },
+    {
+     "hz": "苗",
+     "py": "miáo"
+    },
+    {
+     "hz": "长大了",
+     "py": "zhǎng dà le"
+    }
+   ]
+  },
+  {
+   "hz": "其子听了，快到地中，看见苗全枯了。",
+   "py": "Qí zǐ tīng le kuài dào dì zhōng kàn jiàn miáo quán kū le",
+   "en": "His son heard this and quickly went to the ground and saw that all the seedlings had withered",
+   "audio": "431c60a00acc.mp3",
+   "words": [
+    {
+     "hz": "其子",
+     "py": "qí zǐ"
+    },
+    {
+     "hz": "听了",
+     "py": "tīng le"
+    },
+    {
+     "hz": "快到",
+     "py": "kuài dào"
+    },
+    {
+     "hz": "地中",
+     "py": "dì zhōng"
+    },
+    {
+     "hz": "看见",
+     "py": "kàn jiàn"
+    },
+    {
+     "hz": "苗",
+     "py": "miáo"
+    },
+    {
+     "hz": "全",
+     "py": "quán"
+    },
+    {
+     "hz": "枯了",
+     "py": "kū le"
+    }
+   ]
+  },
+  {
+   "hz": "这事告诉人做事不能只想快，有些事要等。",
+   "py": "Zhè shì gào sù rén zuò shì bù néng zhǐ xiǎng kuài yǒu xiē shì yào děng",
+   "en": "This teaches people that they must not only seek speed and that some things require waiting",
+   "audio": "7b3f47913fa4.mp3",
+   "words": [
+    {
+     "hz": "这事",
+     "py": "zhè shì"
+    },
+    {
+     "hz": "告诉",
+     "py": "gào sù"
+    },
+    {
+     "hz": "人",
+     "py": "rén"
+    },
+    {
+     "hz": "做事",
+     "py": "zuò shì"
+    },
+    {
+     "hz": "不能",
+     "py": "bù néng"
+    },
+    {
+     "hz": "只想",
+     "py": "zhǐ xiǎng"
+    },
+    {
+     "hz": "快",
+     "py": "kuài"
+    },
+    {
+     "hz": "有些事",
+     "py": "yǒu xiē shì"
+    },
+    {
+     "hz": "要等",
+     "py": "yào děng"
+    }
+   ]
+  },
+  {
+   "hz": "做事不能只想快，有些事要等",
+   "py": "Zuò shì bù néng zhǐ xiǎng kuài yǒu xiē shì yào děng",
+   "en": "Do not only seek speed in doing things because some things require waiting",
+   "audio": "f635ba91b4cc.mp3",
+   "words": [
+    {
+     "hz": "做事",
+     "py": "zuò shì"
+    },
+    {
+     "hz": "不能",
+     "py": "bù néng"
+    },
+    {
+     "hz": "只想",
+     "py": "zhǐ xiǎng"
+    },
+    {
+     "hz": "快",
+     "py": "kuài"
+    },
+    {
+     "hz": "有些事",
+     "py": "yǒu xiē shì"
+    },
+    {
+     "hz": "要等",
+     "py": "yào děng"
+    }
+   ],
+   "moral": true
+  }
+ ]
+}

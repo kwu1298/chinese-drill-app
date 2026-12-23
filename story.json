@@ -1,269 +1,294 @@
 {
- "date": "2026-12-22",
- "kind": "scene",
- "title_py": "Zǎo diǎn shuì ba",
- "title_hz": "早点睡吧",
- "chapter": "b3-12",
+ "date": "2026-12-23",
+ "kind": "parable",
+ "title_py": "bá miáo zhù zhǎng",
+ "title_hz": "拔苗助长",
+ "tale": {
+  "hz": "拔苗助长",
+  "py": "bá miáo zhù zhǎng",
+  "en": "Spoiling things by impatience; trying to rush what needs time.",
+  "literal": "pull up seedlings to help them grow"
+ },
+ "new": [
+  {
+   "hz": "拔苗助长",
+   "py": "bá miáo zhù zhǎng",
+   "en": "Spoiling things by impatience; trying to rush what needs time.",
+   "literal": "pull up seedlings to help them grow"
+  },
+  {
+   "hz": "很累",
+   "py": "hěn lèi",
+   "en": "very tired"
+  },
+  {
+   "hz": "枯了",
+   "py": "kū le",
+   "en": "withered"
+  },
+  {
+   "hz": "要等",
+   "py": "yào děng",
+   "en": "must wait"
+  }
+ ],
  "sentences": [
   {
-   "hz": "今天太阳从西边出来了吗？",
-   "py": "Jīntiān tàiyáng cóng xībian chūlái le ma?",
-   "en": "Did the sun rise in the west today?",
-   "audio": "5600a9360d5d.mp3",
+   "hz": "一人见地中苗长得不快，很想苗快长。",
+   "py": "Yī rén jiàn dì zhōng miáo zhǎng de bù kuài hěn xiǎng miáo kuài zhǎng",
+   "en": "A man saw that the seedlings in the ground were not growing fast and wanted them to grow quickly",
+   "audio": "2fc71e7155f4.mp3",
    "words": [
     {
-     "hz": "今天",
-     "py": "jīntiān"
+     "hz": "一人",
+     "py": "yī rén"
     },
     {
-     "hz": "太阳",
-     "py": "tàiyáng"
+     "hz": "见",
+     "py": "jiàn"
     },
     {
-     "hz": "从",
-     "py": "cóng"
+     "hz": "地中",
+     "py": "dì zhōng"
     },
     {
-     "hz": "西边",
-     "py": "xībian"
+     "hz": "苗",
+     "py": "miáo"
     },
     {
-     "hz": "出来",
-     "py": "chūlái"
+     "hz": "长得",
+     "py": "zhǎng de"
     },
     {
-     "hz": "了",
-     "py": "le"
+     "hz": "不快",
+     "py": "bù kuài"
     },
     {
-     "hz": "吗",
-     "py": "ma"
+     "hz": "很想",
+     "py": "hěn xiǎng"
+    },
+    {
+     "hz": "苗",
+     "py": "miáo"
+    },
+    {
+     "hz": "快长",
+     "py": "kuài zhǎng"
     }
    ]
   },
   {
-   "hz": "小李以前十二点才睡，今天八点就睡了。",
-   "py": "Xiǎo Lǐ yǐqián shí’èr diǎn cái shuì, jīntiān bā diǎn jiù shuì le.",
-   "en": "Xiao Li used to sleep only at midnight, but today he went to bed at eight.",
-   "audio": "1bdd279d1c42.mp3",
+   "hz": "一日，他到地中，把苗一一向上拔了一点。",
+   "py": "Yī rì tā dào dì zhōng bǎ miáo yī yī xiàng shàng bá le yì diǎn",
+   "en": "One day he went to the ground and pulled each seedling upward a little",
+   "audio": "ff03cc1bd9cc.mp3",
    "words": [
     {
-     "hz": "小李",
-     "py": "Xiǎo Lǐ"
-    },
-    {
-     "hz": "以前",
-     "py": "yǐqián"
-    },
-    {
-     "hz": "十二点",
-     "py": "shí’èr diǎn"
-    },
-    {
-     "hz": "才",
-     "py": "cái"
-    },
-    {
-     "hz": "睡",
-     "py": "shuì"
-    },
-    {
-     "hz": "今天",
-     "py": "jīntiān"
-    },
-    {
-     "hz": "八点",
-     "py": "bā diǎn"
-    },
-    {
-     "hz": "就",
-     "py": "jiù"
-    },
-    {
-     "hz": "睡",
-     "py": "shuì"
-    },
-    {
-     "hz": "了",
-     "py": "le"
-    }
-   ]
-  },
-  {
-   "hz": "妈妈问他怎么了，他说老板生气了，明天八点不到公司就不用来了。",
-   "py": "Māma wèn tā zěnme le, tā shuō lǎobǎn shēngqì le, míngtiān bā diǎn bú dào gōngsī jiù bù yòng lái le.",
-   "en": "His mother asked what was wrong. He said the boss was angry: if he was not at the company by eight tomorrow, he should not come anymore.",
-   "audio": "e2b90fbefadf.mp3",
-   "words": [
-    {
-     "hz": "妈妈",
-     "py": "māma"
-    },
-    {
-     "hz": "问",
-     "py": "wèn"
+     "hz": "一日",
+     "py": "yī rì"
     },
     {
      "hz": "他",
      "py": "tā"
     },
     {
-     "hz": "怎么了",
-     "py": "zěnme le"
+     "hz": "到",
+     "py": "dào"
+    },
+    {
+     "hz": "地中",
+     "py": "dì zhōng"
+    },
+    {
+     "hz": "把",
+     "py": "bǎ"
+    },
+    {
+     "hz": "苗",
+     "py": "miáo"
+    },
+    {
+     "hz": "一一",
+     "py": "yī yī"
+    },
+    {
+     "hz": "向上",
+     "py": "xiàng shàng"
+    },
+    {
+     "hz": "拔了",
+     "py": "bá le"
+    },
+    {
+     "hz": "一点",
+     "py": "yì diǎn"
+    }
+   ]
+  },
+  {
+   "hz": "回家时，他很累，对家人说“我帮苗长大了”。",
+   "py": "Huí jiā shí tā hěn lèi duì jiā rén shuō wǒ bāng miáo zhǎng dà le",
+   "en": "When he returned home he was very tired and told his family I helped the seedlings grow big",
+   "audio": "645e9964f030.mp3",
+   "words": [
+    {
+     "hz": "回家时",
+     "py": "huí jiā shí"
     },
     {
      "hz": "他",
      "py": "tā"
     },
     {
-     "hz": "说",
-     "py": "shuō"
+     "hz": "很累",
+     "py": "hěn lèi"
     },
     {
-     "hz": "老板",
-     "py": "lǎobǎn"
+     "hz": "对",
+     "py": "duì"
     },
     {
-     "hz": "生气",
-     "py": "shēngqì"
-    },
-    {
-     "hz": "了",
-     "py": "le"
-    },
-    {
-     "hz": "明天",
-     "py": "míngtiān"
-    },
-    {
-     "hz": "八点",
-     "py": "bā diǎn"
-    },
-    {
-     "hz": "不到",
-     "py": "bú dào"
-    },
-    {
-     "hz": "公司",
-     "py": "gōngsī"
-    },
-    {
-     "hz": "就",
-     "py": "jiù"
-    },
-    {
-     "hz": "不用",
-     "py": "bù yòng"
-    },
-    {
-     "hz": "来了",
-     "py": "lái le"
-    }
-   ]
-  },
-  {
-   "hz": "妈妈把饭和水放进行李箱里，还说别生气。",
-   "py": "Māma bǎ fàn hé shuǐ fàng jìn xínglǐxiāng lǐ, hái shuō bié shēngqì.",
-   "en": "His mother put food and water into his suitcase and told him not to be angry.",
-   "audio": "0c0569db3a40.mp3",
-   "words": [
-    {
-     "hz": "妈妈",
-     "py": "māma"
-    },
-    {
-     "hz": "把",
-     "py": "bǎ"
-    },
-    {
-     "hz": "饭",
-     "py": "fàn"
-    },
-    {
-     "hz": "和",
-     "py": "hé"
-    },
-    {
-     "hz": "水",
-     "py": "shuǐ"
-    },
-    {
-     "hz": "放进",
-     "py": "fàng jìn"
-    },
-    {
-     "hz": "行李箱",
-     "py": "xínglǐxiāng"
-    },
-    {
-     "hz": "里",
-     "py": "lǐ"
-    },
-    {
-     "hz": "还",
-     "py": "hái"
+     "hz": "家人",
+     "py": "jiā rén"
     },
     {
      "hz": "说",
      "py": "shuō"
     },
     {
-     "hz": "别生气",
-     "py": "bié shēngqì"
+     "hz": "我",
+     "py": "wǒ"
+    },
+    {
+     "hz": "帮",
+     "py": "bāng"
+    },
+    {
+     "hz": "苗",
+     "py": "miáo"
+    },
+    {
+     "hz": "长大了",
+     "py": "zhǎng dà le"
     }
    ]
   },
   {
-   "hz": "小李发现妈妈把照片放在包里，就放心地睡了。",
-   "py": "Xiǎo Lǐ fāxiàn māma bǎ zhàopiàn fàng zài bāo lǐ, jiù fàngxīn de shuì le.",
-   "en": "Xiao Li noticed that his mother had put a photo in his bag, so he went to sleep feeling at ease.",
-   "audio": "5c2b0ac2bfd8.mp3",
+   "hz": "其子听了，快到地中，看见苗全枯了。",
+   "py": "Qí zǐ tīng le kuài dào dì zhōng kàn jiàn miáo quán kū le",
+   "en": "His son heard this and quickly went to the ground and saw that all the seedlings had withered",
+   "audio": "431c60a00acc.mp3",
    "words": [
     {
-     "hz": "小李",
-     "py": "Xiǎo Lǐ"
+     "hz": "其子",
+     "py": "qí zǐ"
     },
     {
-     "hz": "发现",
-     "py": "fāxiàn"
+     "hz": "听了",
+     "py": "tīng le"
     },
     {
-     "hz": "妈妈",
-     "py": "māma"
+     "hz": "快到",
+     "py": "kuài dào"
     },
     {
-     "hz": "把",
-     "py": "bǎ"
+     "hz": "地中",
+     "py": "dì zhōng"
     },
     {
-     "hz": "照片",
-     "py": "zhàopiàn"
+     "hz": "看见",
+     "py": "kàn jiàn"
     },
     {
-     "hz": "放在",
-     "py": "fàng zài"
+     "hz": "苗",
+     "py": "miáo"
     },
     {
-     "hz": "包里",
-     "py": "bāo lǐ"
+     "hz": "全",
+     "py": "quán"
     },
     {
-     "hz": "就",
-     "py": "jiù"
-    },
-    {
-     "hz": "放心地",
-     "py": "fàngxīn de"
-    },
-    {
-     "hz": "睡",
-     "py": "shuì"
-    },
-    {
-     "hz": "了",
-     "py": "le"
+     "hz": "枯了",
+     "py": "kū le"
     }
    ]
+  },
+  {
+   "hz": "这事告诉人做事不能只想快，有些事要等。",
+   "py": "Zhè shì gào sù rén zuò shì bù néng zhǐ xiǎng kuài yǒu xiē shì yào děng",
+   "en": "This teaches people that they must not only seek speed and that some things require waiting",
+   "audio": "7b3f47913fa4.mp3",
+   "words": [
+    {
+     "hz": "这事",
+     "py": "zhè shì"
+    },
+    {
+     "hz": "告诉",
+     "py": "gào sù"
+    },
+    {
+     "hz": "人",
+     "py": "rén"
+    },
+    {
+     "hz": "做事",
+     "py": "zuò shì"
+    },
+    {
+     "hz": "不能",
+     "py": "bù néng"
+    },
+    {
+     "hz": "只想",
+     "py": "zhǐ xiǎng"
+    },
+    {
+     "hz": "快",
+     "py": "kuài"
+    },
+    {
+     "hz": "有些事",
+     "py": "yǒu xiē shì"
+    },
+    {
+     "hz": "要等",
+     "py": "yào děng"
+    }
+   ]
+  },
+  {
+   "hz": "做事不能只想快，有些事要等",
+   "py": "Zuò shì bù néng zhǐ xiǎng kuài yǒu xiē shì yào děng",
+   "en": "Do not only seek speed in doing things because some things require waiting",
+   "audio": "f635ba91b4cc.mp3",
+   "words": [
+    {
+     "hz": "做事",
+     "py": "zuò shì"
+    },
+    {
+     "hz": "不能",
+     "py": "bù néng"
+    },
+    {
+     "hz": "只想",
+     "py": "zhǐ xiǎng"
+    },
+    {
+     "hz": "快",
+     "py": "kuài"
+    },
+    {
+     "hz": "有些事",
+     "py": "yǒu xiē shì"
+    },
+    {
+     "hz": "要等",
+     "py": "yào děng"
+    }
+   ],
+   "moral": true
   }
  ]
 }
