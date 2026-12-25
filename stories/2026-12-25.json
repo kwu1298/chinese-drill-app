@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-25",
+ "kind": "chengyu",
+ "title_py": "duì niú tán qín",
+ "title_hz": "对牛弹琴",
+ "tale": {
+  "hz": "对牛弹琴",
+  "py": "duì niú tán qín",
+  "en": "Talking to the wrong audience; wasting words on someone who cannot appreciate them.",
+  "literal": "play the qin to a cow"
+ },
+ "new": [
+  {
+   "hz": "对牛弹琴",
+   "py": "duì niú tán qín",
+   "en": "Talking to the wrong audience; wasting words on someone who cannot appreciate them.",
+   "literal": "play the qin to a cow"
+  },
+  {
+   "hz": "公明仪",
+   "py": "Gōngmíng Yí",
+   "en": "Gongming Yi"
+  },
+  {
+   "hz": "琴声",
+   "py": "qín shēng",
+   "en": "qin sound"
+  },
+  {
+   "hz": "吃草",
+   "py": "chī cǎo",
+   "en": "eat grass"
+  },
+  {
+   "hz": "牛尾",
+   "py": "niú wěi",
+   "en": "ox tail"
+  },
+  {
+   "hz": "耳朵",
+   "py": "ěr duo",
+   "en": "ears"
+  }
+ ],
+ "sentences": [
+  {
+   "hz": "以前，公明仪是很会弹琴的人。",
+   "py": "Yǐqián, Gōngmíng Yí shì hěn huì tán qín de rén.",
+   "en": "Long ago, Gongming Yi was a person who was very good at playing the qin.",
+   "audio": "e132a9cbd222.mp3",
+   "words": [
+    {
+     "hz": "以前",
+     "py": "yǐqián"
+    },
+    {
+     "hz": "公明仪",
+     "py": "Gōngmíng Yí"
+    },
+    {
+     "hz": "是",
+     "py": "shì"
+    },
+    {
+     "hz": "很",
+     "py": "hěn"
+    },
+    {
+     "hz": "会",
+     "py": "huì"
+    },
+    {
+     "hz": "弹琴",
+     "py": "tán qín"
+    },
+    {
+     "hz": "的",
+     "py": "de"
+    },
+    {
+     "hz": "人",
+     "py": "rén"
+    }
+   ]
+  },
+  {
+   "hz": "一天，他在地上对着一头牛弹琴。",
+   "py": "Yì tiān, tā zài dì shàng duì zhe yì tóu niú tán qín.",
+   "en": "One day, he played the qin toward an ox on the ground.",
+   "audio": "76f2f30bec18.mp3",
+   "words": [
+    {
+     "hz": "一天",
+     "py": "yì tiān"
+    },
+    {
+     "hz": "他",
+     "py": "tā"
+    },
+    {
+     "hz": "在",
+     "py": "zài"
+    },
+    {
+     "hz": "地上",
+     "py": "dì shàng"
+    },
+    {
+     "hz": "对着",
+     "py": "duì zhe"
+    },
+    {
+     "hz": "一头",
+     "py": "yì tóu"
+    },
+    {
+     "hz": "牛",
+     "py": "niú"
+    },
+    {
+     "hz": "弹琴",
+     "py": "tán qín"
+    }
+   ]
+  },
+  {
+   "hz": "琴声很好听，牛头向下吃草，一点也不听。",
+   "py": "Qín shēng hěn hǎo tīng, niú tóu xiàng xià chī cǎo, yì diǎn yě bù tīng.",
+   "en": "The qin sounded beautiful, but the ox kept its head down eating grass and did not listen at all.",
+   "audio": "864cbf747bb7.mp3",
+   "words": [
+    {
+     "hz": "琴声",
+     "py": "qín shēng"
+    },
+    {
+     "hz": "很好听",
+     "py": "hěn hǎo tīng"
+    },
+    {
+     "hz": "牛头",
+     "py": "niú tóu"
+    },
+    {
+     "hz": "向下",
+     "py": "xiàng xià"
+    },
+    {
+     "hz": "吃草",
+     "py": "chī cǎo"
+    },
+    {
+     "hz": "一点",
+     "py": "yì diǎn"
+    },
+    {
+     "hz": "也",
+     "py": "yě"
+    },
+    {
+     "hz": "不",
+     "py": "bù"
+    },
+    {
+     "hz": "听",
+     "py": "tīng"
+    }
+   ]
+  },
+  {
+   "hz": "公明仪没有生气，又弹小声，还学小牛叫妈。",
+   "py": "Gōngmíng Yí méiyǒu shēng qì, yòu tán xiǎo shēng, hái xué xiǎo niú jiào mā.",
+   "en": "Gongming Yi was not angry; he played small sounds and imitated a calf calling for its mother.",
+   "audio": "f097590e221b.mp3",
+   "words": [
+    {
+     "hz": "公明仪",
+     "py": "Gōngmíng Yí"
+    },
+    {
+     "hz": "没有",
+     "py": "méiyǒu"
+    },
+    {
+     "hz": "生气",
+     "py": "shēng qì"
+    },
+    {
+     "hz": "又",
+     "py": "yòu"
+    },
+    {
+     "hz": "弹",
+     "py": "tán"
+    },
+    {
+     "hz": "小声",
+     "py": "xiǎo shēng"
+    },
+    {
+     "hz": "还",
+     "py": "hái"
+    },
+    {
+     "hz": "学",
+     "py": "xué"
+    },
+    {
+     "hz": "小牛",
+     "py": "xiǎo niú"
+    },
+    {
+     "hz": "叫妈",
+     "py": "jiào mā"
+    }
+   ]
+  },
+  {
+   "hz": "牛尾动了，耳朵也动了，牛不吃了，只听琴。",
+   "py": "Niú wěi dòng le, ěr duo yě dòng le, niú bù chī le, zhǐ tīng qín.",
+   "en": "The ox moved its tail and ears; it stopped eating and only listened to the qin.",
+   "audio": "f2d192814c57.mp3",
+   "words": [
+    {
+     "hz": "牛尾",
+     "py": "niú wěi"
+    },
+    {
+     "hz": "动了",
+     "py": "dòng le"
+    },
+    {
+     "hz": "耳朵",
+     "py": "ěr duo"
+    },
+    {
+     "hz": "也",
+     "py": "yě"
+    },
+    {
+     "hz": "动了",
+     "py": "dòng le"
+    },
+    {
+     "hz": "牛",
+     "py": "niú"
+    },
+    {
+     "hz": "不吃了",
+     "py": "bù chī le"
+    },
+    {
+     "hz": "只",
+     "py": "zhǐ"
+    },
+    {
+     "hz": "听琴",
+     "py": "tīng qín"
+    }
+   ]
+  },
+  {
+   "hz": "后来，人们用“对牛弹琴”来说，对着不会喜欢的人说话，没有用。",
+   "py": "Hòulái, rénmen yòng “duì niú tán qín” lái shuō, duì zhe bú huì xǐ huan de rén shuō huà, méi yǒu yòng.",
+   "en": "Later, people used “playing the qin to a cow” to mean that speaking to people who cannot appreciate it is useless.",
+   "audio": "ad520f15f65a.mp3",
+   "words": [
+    {
+     "hz": "后来",
+     "py": "hòulái"
+    },
+    {
+     "hz": "人们",
+     "py": "rénmen"
+    },
+    {
+     "hz": "用",
+     "py": "yòng"
+    },
+    {
+     "hz": "对牛弹琴",
+     "py": "duì niú tán qín"
+    },
+    {
+     "hz": "来说",
+     "py": "lái shuō"
+    },
+    {
+     "hz": "对着",
+     "py": "duì zhe"
+    },
+    {
+     "hz": "不会",
+     "py": "bú huì"
+    },
+    {
+     "hz": "喜欢",
+     "py": "xǐ huan"
+    },
+    {
+     "hz": "的",
+     "py": "de"
+    },
+    {
+     "hz": "人",
+     "py": "rén"
+    },
+    {
+     "hz": "说话",
+     "py": "shuō huà"
+    },
+    {
+     "hz": "没有",
+     "py": "méi yǒu"
+    },
+    {
+     "hz": "用",
+     "py": "yòng"
+    }
+   ]
+  },
+  {
+   "hz": "今天，“对牛弹琴”是对着不会喜欢的人说话，没有用。",
+   "py": "Jīntiān, “duì niú tán qín” shì duì zhe bú huì xǐ huan de rén shuō huà, méi yǒu yòng.",
+   "en": "Today, “playing the qin to a cow” means wasting words on people who cannot appreciate them.",
+   "audio": "f8c3bff3d797.mp3",
+   "words": [
+    {
+     "hz": "今天",
+     "py": "jīntiān"
+    },
+    {
+     "hz": "对牛弹琴",
+     "py": "duì niú tán qín"
+    },
+    {
+     "hz": "是",
+     "py": "shì"
+    },
+    {
+     "hz": "对着",
+     "py": "duì zhe"
+    },
+    {
+     "hz": "不会",
+     "py": "bú huì"
+    },
+    {
+     "hz": "喜欢",
+     "py": "xǐ huan"
+    },
+    {
+     "hz": "的",
+     "py": "de"
+    },
+    {
+     "hz": "人",
+     "py": "rén"
+    },
+    {
+     "hz": "说话",
+     "py": "shuō huà"
+    },
+    {
+     "hz": "没有",
+     "py": "méi yǒu"
+    },
+    {
+     "hz": "用",
+     "py": "yòng"
+    }
+   ],
+   "moral": true
+  }
+ ]
+}

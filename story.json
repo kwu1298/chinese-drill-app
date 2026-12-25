@@ -1,291 +1,373 @@
 {
- "date": "2026-12-23",
- "kind": "parable",
- "title_py": "bá miáo zhù zhǎng",
- "title_hz": "拔苗助长",
+ "date": "2026-12-25",
+ "kind": "chengyu",
+ "title_py": "duì niú tán qín",
+ "title_hz": "对牛弹琴",
  "tale": {
-  "hz": "拔苗助长",
-  "py": "bá miáo zhù zhǎng",
-  "en": "Spoiling things by impatience; trying to rush what needs time.",
-  "literal": "pull up seedlings to help them grow"
+  "hz": "对牛弹琴",
+  "py": "duì niú tán qín",
+  "en": "Talking to the wrong audience; wasting words on someone who cannot appreciate them.",
+  "literal": "play the qin to a cow"
  },
  "new": [
   {
-   "hz": "拔苗助长",
-   "py": "bá miáo zhù zhǎng",
-   "en": "Spoiling things by impatience; trying to rush what needs time.",
-   "literal": "pull up seedlings to help them grow"
+   "hz": "对牛弹琴",
+   "py": "duì niú tán qín",
+   "en": "Talking to the wrong audience; wasting words on someone who cannot appreciate them.",
+   "literal": "play the qin to a cow"
   },
   {
-   "hz": "很累",
-   "py": "hěn lèi",
-   "en": "very tired"
+   "hz": "公明仪",
+   "py": "Gōngmíng Yí",
+   "en": "Gongming Yi"
   },
   {
-   "hz": "枯了",
-   "py": "kū le",
-   "en": "withered"
+   "hz": "琴声",
+   "py": "qín shēng",
+   "en": "qin sound"
   },
   {
-   "hz": "要等",
-   "py": "yào děng",
-   "en": "must wait"
+   "hz": "吃草",
+   "py": "chī cǎo",
+   "en": "eat grass"
+  },
+  {
+   "hz": "牛尾",
+   "py": "niú wěi",
+   "en": "ox tail"
+  },
+  {
+   "hz": "耳朵",
+   "py": "ěr duo",
+   "en": "ears"
   }
  ],
  "sentences": [
   {
-   "hz": "一人见地中苗长得不快，很想苗快长。",
-   "py": "Yī rén jiàn dì zhōng miáo zhǎng de bù kuài hěn xiǎng miáo kuài zhǎng",
-   "en": "A man saw that the seedlings in the ground were not growing fast and wanted them to grow quickly",
-   "audio": "2fc71e7155f4.mp3",
+   "hz": "以前，公明仪是很会弹琴的人。",
+   "py": "Yǐqián, Gōngmíng Yí shì hěn huì tán qín de rén.",
+   "en": "Long ago, Gongming Yi was a person who was very good at playing the qin.",
+   "audio": "e132a9cbd222.mp3",
    "words": [
     {
-     "hz": "一人",
-     "py": "yī rén"
+     "hz": "以前",
+     "py": "yǐqián"
     },
     {
-     "hz": "见",
-     "py": "jiàn"
+     "hz": "公明仪",
+     "py": "Gōngmíng Yí"
     },
     {
-     "hz": "地中",
-     "py": "dì zhōng"
+     "hz": "是",
+     "py": "shì"
     },
     {
-     "hz": "苗",
-     "py": "miáo"
+     "hz": "很",
+     "py": "hěn"
     },
     {
-     "hz": "长得",
-     "py": "zhǎng de"
+     "hz": "会",
+     "py": "huì"
     },
     {
-     "hz": "不快",
-     "py": "bù kuài"
+     "hz": "弹琴",
+     "py": "tán qín"
     },
     {
-     "hz": "很想",
-     "py": "hěn xiǎng"
+     "hz": "的",
+     "py": "de"
     },
     {
-     "hz": "苗",
-     "py": "miáo"
-    },
-    {
-     "hz": "快长",
-     "py": "kuài zhǎng"
+     "hz": "人",
+     "py": "rén"
     }
    ]
   },
   {
-   "hz": "一日，他到地中，把苗一一向上拔了一点。",
-   "py": "Yī rì tā dào dì zhōng bǎ miáo yī yī xiàng shàng bá le yì diǎn",
-   "en": "One day he went to the ground and pulled each seedling upward a little",
-   "audio": "ff03cc1bd9cc.mp3",
+   "hz": "一天，他在地上对着一头牛弹琴。",
+   "py": "Yì tiān, tā zài dì shàng duì zhe yì tóu niú tán qín.",
+   "en": "One day, he played the qin toward an ox on the ground.",
+   "audio": "76f2f30bec18.mp3",
    "words": [
     {
-     "hz": "一日",
-     "py": "yī rì"
+     "hz": "一天",
+     "py": "yì tiān"
     },
     {
      "hz": "他",
      "py": "tā"
     },
     {
-     "hz": "到",
-     "py": "dào"
+     "hz": "在",
+     "py": "zài"
     },
     {
-     "hz": "地中",
-     "py": "dì zhōng"
+     "hz": "地上",
+     "py": "dì shàng"
     },
     {
-     "hz": "把",
-     "py": "bǎ"
+     "hz": "对着",
+     "py": "duì zhe"
     },
     {
-     "hz": "苗",
-     "py": "miáo"
+     "hz": "一头",
+     "py": "yì tóu"
     },
     {
-     "hz": "一一",
-     "py": "yī yī"
+     "hz": "牛",
+     "py": "niú"
     },
     {
-     "hz": "向上",
-     "py": "xiàng shàng"
+     "hz": "弹琴",
+     "py": "tán qín"
+    }
+   ]
+  },
+  {
+   "hz": "琴声很好听，牛头向下吃草，一点也不听。",
+   "py": "Qín shēng hěn hǎo tīng, niú tóu xiàng xià chī cǎo, yì diǎn yě bù tīng.",
+   "en": "The qin sounded beautiful, but the ox kept its head down eating grass and did not listen at all.",
+   "audio": "864cbf747bb7.mp3",
+   "words": [
+    {
+     "hz": "琴声",
+     "py": "qín shēng"
     },
     {
-     "hz": "拔了",
-     "py": "bá le"
+     "hz": "很好听",
+     "py": "hěn hǎo tīng"
+    },
+    {
+     "hz": "牛头",
+     "py": "niú tóu"
+    },
+    {
+     "hz": "向下",
+     "py": "xiàng xià"
+    },
+    {
+     "hz": "吃草",
+     "py": "chī cǎo"
     },
     {
      "hz": "一点",
      "py": "yì diǎn"
+    },
+    {
+     "hz": "也",
+     "py": "yě"
+    },
+    {
+     "hz": "不",
+     "py": "bù"
+    },
+    {
+     "hz": "听",
+     "py": "tīng"
     }
    ]
   },
   {
-   "hz": "回家时，他很累，对家人说“我帮苗长大了”。",
-   "py": "Huí jiā shí tā hěn lèi duì jiā rén shuō wǒ bāng miáo zhǎng dà le",
-   "en": "When he returned home he was very tired and told his family I helped the seedlings grow big",
-   "audio": "645e9964f030.mp3",
+   "hz": "公明仪没有生气，又弹小声，还学小牛叫妈。",
+   "py": "Gōngmíng Yí méiyǒu shēng qì, yòu tán xiǎo shēng, hái xué xiǎo niú jiào mā.",
+   "en": "Gongming Yi was not angry; he played small sounds and imitated a calf calling for its mother.",
+   "audio": "f097590e221b.mp3",
    "words": [
     {
-     "hz": "回家时",
-     "py": "huí jiā shí"
+     "hz": "公明仪",
+     "py": "Gōngmíng Yí"
     },
     {
-     "hz": "他",
-     "py": "tā"
+     "hz": "没有",
+     "py": "méiyǒu"
     },
     {
-     "hz": "很累",
-     "py": "hěn lèi"
+     "hz": "生气",
+     "py": "shēng qì"
     },
     {
-     "hz": "对",
-     "py": "duì"
+     "hz": "又",
+     "py": "yòu"
     },
     {
-     "hz": "家人",
-     "py": "jiā rén"
+     "hz": "弹",
+     "py": "tán"
     },
     {
-     "hz": "说",
-     "py": "shuō"
+     "hz": "小声",
+     "py": "xiǎo shēng"
     },
     {
-     "hz": "我",
-     "py": "wǒ"
+     "hz": "还",
+     "py": "hái"
     },
     {
-     "hz": "帮",
-     "py": "bāng"
+     "hz": "学",
+     "py": "xué"
     },
     {
-     "hz": "苗",
-     "py": "miáo"
+     "hz": "小牛",
+     "py": "xiǎo niú"
     },
     {
-     "hz": "长大了",
-     "py": "zhǎng dà le"
+     "hz": "叫妈",
+     "py": "jiào mā"
     }
    ]
   },
   {
-   "hz": "其子听了，快到地中，看见苗全枯了。",
-   "py": "Qí zǐ tīng le kuài dào dì zhōng kàn jiàn miáo quán kū le",
-   "en": "His son heard this and quickly went to the ground and saw that all the seedlings had withered",
-   "audio": "431c60a00acc.mp3",
+   "hz": "牛尾动了，耳朵也动了，牛不吃了，只听琴。",
+   "py": "Niú wěi dòng le, ěr duo yě dòng le, niú bù chī le, zhǐ tīng qín.",
+   "en": "The ox moved its tail and ears; it stopped eating and only listened to the qin.",
+   "audio": "f2d192814c57.mp3",
    "words": [
     {
-     "hz": "其子",
-     "py": "qí zǐ"
+     "hz": "牛尾",
+     "py": "niú wěi"
     },
     {
-     "hz": "听了",
-     "py": "tīng le"
+     "hz": "动了",
+     "py": "dòng le"
     },
     {
-     "hz": "快到",
-     "py": "kuài dào"
+     "hz": "耳朵",
+     "py": "ěr duo"
     },
     {
-     "hz": "地中",
-     "py": "dì zhōng"
+     "hz": "也",
+     "py": "yě"
     },
     {
-     "hz": "看见",
-     "py": "kàn jiàn"
+     "hz": "动了",
+     "py": "dòng le"
     },
     {
-     "hz": "苗",
-     "py": "miáo"
+     "hz": "牛",
+     "py": "niú"
     },
     {
-     "hz": "全",
-     "py": "quán"
+     "hz": "不吃了",
+     "py": "bù chī le"
     },
     {
-     "hz": "枯了",
-     "py": "kū le"
+     "hz": "只",
+     "py": "zhǐ"
+    },
+    {
+     "hz": "听琴",
+     "py": "tīng qín"
     }
    ]
   },
   {
-   "hz": "这事告诉人做事不能只想快，有些事要等。",
-   "py": "Zhè shì gào sù rén zuò shì bù néng zhǐ xiǎng kuài yǒu xiē shì yào děng",
-   "en": "This teaches people that they must not only seek speed and that some things require waiting",
-   "audio": "7b3f47913fa4.mp3",
+   "hz": "后来，人们用“对牛弹琴”来说，对着不会喜欢的人说话，没有用。",
+   "py": "Hòulái, rénmen yòng “duì niú tán qín” lái shuō, duì zhe bú huì xǐ huan de rén shuō huà, méi yǒu yòng.",
+   "en": "Later, people used “playing the qin to a cow” to mean that speaking to people who cannot appreciate it is useless.",
+   "audio": "ad520f15f65a.mp3",
    "words": [
     {
-     "hz": "这事",
-     "py": "zhè shì"
+     "hz": "后来",
+     "py": "hòulái"
     },
     {
-     "hz": "告诉",
-     "py": "gào sù"
+     "hz": "人们",
+     "py": "rénmen"
+    },
+    {
+     "hz": "用",
+     "py": "yòng"
+    },
+    {
+     "hz": "对牛弹琴",
+     "py": "duì niú tán qín"
+    },
+    {
+     "hz": "来说",
+     "py": "lái shuō"
+    },
+    {
+     "hz": "对着",
+     "py": "duì zhe"
+    },
+    {
+     "hz": "不会",
+     "py": "bú huì"
+    },
+    {
+     "hz": "喜欢",
+     "py": "xǐ huan"
+    },
+    {
+     "hz": "的",
+     "py": "de"
     },
     {
      "hz": "人",
      "py": "rén"
     },
     {
-     "hz": "做事",
-     "py": "zuò shì"
+     "hz": "说话",
+     "py": "shuō huà"
     },
     {
-     "hz": "不能",
-     "py": "bù néng"
+     "hz": "没有",
+     "py": "méi yǒu"
     },
     {
-     "hz": "只想",
-     "py": "zhǐ xiǎng"
-    },
-    {
-     "hz": "快",
-     "py": "kuài"
-    },
-    {
-     "hz": "有些事",
-     "py": "yǒu xiē shì"
-    },
-    {
-     "hz": "要等",
-     "py": "yào děng"
+     "hz": "用",
+     "py": "yòng"
     }
    ]
   },
   {
-   "hz": "做事不能只想快，有些事要等",
-   "py": "Zuò shì bù néng zhǐ xiǎng kuài yǒu xiē shì yào děng",
-   "en": "Do not only seek speed in doing things because some things require waiting",
-   "audio": "f635ba91b4cc.mp3",
+   "hz": "今天，“对牛弹琴”是对着不会喜欢的人说话，没有用。",
+   "py": "Jīntiān, “duì niú tán qín” shì duì zhe bú huì xǐ huan de rén shuō huà, méi yǒu yòng.",
+   "en": "Today, “playing the qin to a cow” means wasting words on people who cannot appreciate them.",
+   "audio": "f8c3bff3d797.mp3",
    "words": [
     {
-     "hz": "做事",
-     "py": "zuò shì"
+     "hz": "今天",
+     "py": "jīntiān"
     },
     {
-     "hz": "不能",
-     "py": "bù néng"
+     "hz": "对牛弹琴",
+     "py": "duì niú tán qín"
     },
     {
-     "hz": "只想",
-     "py": "zhǐ xiǎng"
+     "hz": "是",
+     "py": "shì"
     },
     {
-     "hz": "快",
-     "py": "kuài"
+     "hz": "对着",
+     "py": "duì zhe"
     },
     {
-     "hz": "有些事",
-     "py": "yǒu xiē shì"
+     "hz": "不会",
+     "py": "bú huì"
     },
     {
-     "hz": "要等",
-     "py": "yào děng"
+     "hz": "喜欢",
+     "py": "xǐ huan"
+    },
+    {
+     "hz": "的",
+     "py": "de"
+    },
+    {
+     "hz": "人",
+     "py": "rén"
+    },
+    {
+     "hz": "说话",
+     "py": "shuō huà"
+    },
+    {
+     "hz": "没有",
+     "py": "méi yǒu"
+    },
+    {
+     "hz": "用",
+     "py": "yòng"
     }
    ],
    "moral": true
